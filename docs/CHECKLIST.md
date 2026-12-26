@@ -40,8 +40,6 @@ These need a phone or an outside account.
 ## Not checked
 
 - [ ] The people list against an outside source. The entries were written from general knowledge and sampled by hand. Facts from 2025 and 2026 are the least certain
-- [ ] Your prototype site, which the build machine could not open
-- [ ] Google's own policy pages, for the same reason. Items that depend on them are marked **(check)** in `store/google-play.md`
 
 ## Waiting for you
 

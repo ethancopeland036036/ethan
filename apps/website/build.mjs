@@ -40,7 +40,7 @@ const inline = (s) => esc(s).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').
 const html = (b) => b.map((x, i) => x.t === 'h' ? `<h2>${inline(x.s)}</h2>` : x.t === 'p' ? `<p>${inline(x.s)}</p>`
   : `${b[i - 1]?.t === 'li' ? '' : '<ul>'}<li>${inline(x.s)}</li>${b[i + 1]?.t === 'li' ? '' : '</ul>'}`).join('\n');
 
-const PAGES = { privacy: 'Privacy', terms: 'Terms', 'acceptable-use': 'Content rules', copyright: 'Copyright', advertising: 'Ads', support: 'Help' };
+const PAGES = { privacy: 'Privacy', terms: 'Terms', 'acceptable-use': 'Content rules', copyright: 'Copyright', advertising: 'Ads', 'delete-data': 'Delete my data', support: 'Help' };
 const docs = Object.fromEntries(Object.keys(PAGES).map((k) => [k, parse(readFileSync(join(root, 'legal', `${k}.md`), 'utf8'))]));
 writeFileSync(join(root, 'apps/mobile/src/config/legal.json'), `${JSON.stringify(docs, null, 1)}\n`);
 

@@ -16,7 +16,7 @@ const SETS = [
   { dir: 'ios-iphone-6.9', w: 1320, h: 2868, view: [440, 956], pad: true },
   { dir: 'ios-ipad-13', w: 2064, h: 2752, view: [820, 1080], pad: false },
   { dir: 'play-phone', w: 1080, h: 1920, view: [390, 760], pad: true },
-  { dir: 'play-tablet', w: 1600, h: 2560, view: [820, 1240], pad: false },
+  { dir: 'play-tablet', w: 1440, h: 2560, view: [740, 1180], pad: false },
 ];
 const PEOPLE = ['Harriet Tubman', 'Sherlock Holmes', 'Cleopatra', 'Abraham Lincoln', 'Robin Hood', 'Joan of Arc'];
 const font = readFileSync('node_modules/@expo-google-fonts/barlow-condensed/700Bold/BarlowCondensed_700Bold.ttf').toString('base64');

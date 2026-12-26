@@ -1,6 +1,6 @@
 # Put it in the stores
 
-Store rules change. The Apple facts here were read from Apple's own pages on 26 December 2026. Google's help pages could not be opened from the build machine, so check the items marked **(check)** in Play Console.
+Store rules change. The Apple facts here were read from Apple's own pages on 26 December 2026. The Google facts come from Google's help pages, read the same day.
 
 Keep two separate Supabase projects: one for development, one for players. Never run tests against the live one.
 

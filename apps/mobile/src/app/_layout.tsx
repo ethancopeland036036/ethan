@@ -13,6 +13,7 @@ import { StatusBar } from 'expo-status-bar';
 import * as SystemUI from 'expo-system-ui';
 import { useEffect, useState } from 'react';
 import { AppState } from 'react-native';
+import { useReducedMotion } from 'react-native-reanimated';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { AdHost } from '@/features/ads/AdHost';
 import { useDecks } from '@/features/decks/store';
@@ -47,6 +48,7 @@ function useReady(): boolean {
 export default function RootLayout() {
   const ready = useReady();
   const theme = useTheme();
+  const still = useReducedMotion();
   useEffect(() => { void SystemUI.setBackgroundColorAsync(theme.bg).catch(() => {}); }, [theme.bg]);
   useEffect(() => {
     if (!ready) return;
@@ -60,7 +62,7 @@ export default function RootLayout() {
   return (
     <SafeAreaProvider style={{ backgroundColor: theme.bg }}>
       <StatusBar style={theme.mode === 'dark' ? 'light' : 'dark'} />
-      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: theme.bg }, animation: 'fade_from_bottom', animationDuration: 180 }}>
+      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: theme.bg }, animation: still ? 'none' : 'fade_from_bottom', animationDuration: 180 }}>
         <Stack.Screen name="quick/play" options={{ gestureEnabled: false }} />
         <Stack.Screen name="room/index" options={{ gestureEnabled: false }} />
       </Stack>

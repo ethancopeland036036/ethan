@@ -71,7 +71,7 @@ Tracking: **No** for everything.
 | User ID (random guest id) | App functionality | No |
 | Other user content (nickname, shared decks, reports) | App functionality | No |
 | Purchase history (RevenueCat), if Premium is on | App functionality | No |
-| With AdMob on: coarse location, device ID, product interaction, advertising data, crash and performance data | Third-party advertising, analytics | **Follow Google's current AdMob disclosure page.** It could not be opened from the build machine |
+| With AdMob on: coarse location, device ID, product interaction, advertising data, crash data, performance data, other diagnostic data | Third-party advertising, analytics | Crash data: No. Others: Yes, because [Google](https://developers.google.com/admob/ios/privacy/data-disclosure) calls them user-associated. Confirm against the privacy report Xcode makes for the final build |
 
 ## Notes for the reviewer
 

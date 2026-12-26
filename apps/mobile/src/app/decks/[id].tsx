@@ -7,6 +7,7 @@ import { exportFile, pickTextFile } from '@/features/decks/files';
 import { useDecks } from '@/features/decks/store';
 import { useFeature } from '@/features/premium/store';
 import { useConfig } from '@/features/remote/store';
+import { OnlineTerms } from '@/features/room/OnlineTerms';
 import { newId } from '@/lib/random';
 import { Button, Chip, Chips, confirm, Dialog, Empty, Field, IconButton, Screen, Text, toast } from '@/ui/kit';
 import { radius, space, useTheme } from '@/ui/theme';
@@ -87,6 +88,7 @@ export default function DeckScreen() {
       </Dialog>
       <Dialog visible={menu} title={deck.name} onClose={() => setMenu(false)}>
         {sharing ? <Button label={deck.shareCode ? 'Share the latest version' : 'Share with friends'} icon="share" disabled={!deck.cards.length} onPress={doShare} /> : null}
+        {sharing ? <OnlineTerms sharing onOpen={() => setMenu(false)} /> : null}
         {shareError ? <Text v="small" color={t.danger}>{shareError}</Text> : null}
         {deck.shareCode ? <Button label={`Stop sharing ${deck.shareCode}`} onPress={async () => { try { await unshare(deck); toast('No longer shared'); setMenu(false); } catch (e) { setShareError(roomErrorText((e as { code?: string }).code)); } }} /> : null}
         <Button label="Rename" onPress={() => { setMenu(false); setRename(deck.name); }} />

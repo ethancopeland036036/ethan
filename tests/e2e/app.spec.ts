@@ -153,6 +153,7 @@ test('custom decks: build, share, import, and play in a room', async ({ browser 
   await a.id('add').click();
   await expect(a.text('3 people')).toBeVisible();
   await a.tap('Deck options');
+  await expect(a.text('By sharing you agree', { exact: false })).toBeVisible();
   await a.tap('Share with friends');
   const toast = a.page.getByText(/Deck code: \w{10}/);
   await expect(toast).toBeVisible();
