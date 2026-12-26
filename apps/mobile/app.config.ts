@@ -61,7 +61,7 @@ const config: ExpoConfig = {
     'expo-font',
     'expo-image',
     'expo-video',
-    'expo-secure-store',
+    ['expo-secure-store', { faceIDPermission: false }],
     'expo-sharing',
     'expo-web-browser',
     'expo-screen-orientation',
