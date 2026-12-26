@@ -13,10 +13,11 @@ export default defineConfig({
   expect: { timeout: 10_000 },
   reporter: [['list']],
   use: { baseURL: 'http://127.0.0.1:8090', trace: 'retain-on-failure', ...devices['Pixel 7'] },
-  webServer: { command: `node tests/e2e/serve.mjs ${process.env.E2E_DIR ?? 'apps/mobile/dist'} 8090`, cwd: '../..', url: 'http://127.0.0.1:8090', reuseExistingServer: true },
+  webServer: [{ command: 'node tests/e2e/serve.mjs apps/admin/dist 8092', cwd: '../..', url: 'http://127.0.0.1:8092', reuseExistingServer: true }, { command: `node tests/e2e/serve.mjs ${process.env.E2E_DIR ?? 'apps/mobile/dist'} 8090`, cwd: '../..', url: 'http://127.0.0.1:8090', reuseExistingServer: true }],
   projects: [
-    { name: 'app', testIgnore: /ads\.spec/ },
-    // Turns advertising on for everyone, so it runs alone after the rest.
+    { name: 'app', testIgnore: /(ads|admin)\.spec/ },
+    // These change settings for everyone, so they run one after the other once the rest is done.
     { name: 'ads', testMatch: /ads\.spec/, dependencies: ['app'] },
+    { name: 'admin', testMatch: /admin\.spec/, dependencies: ['ads'] },
   ],
 });

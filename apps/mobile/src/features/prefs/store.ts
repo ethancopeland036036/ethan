@@ -22,7 +22,8 @@ interface Prefs {
   nickname: string;
   display: DisplayPrefs;
   selection: ContentSelection;
-  rules: Rules;
+  /** Last rules used, or null to follow the owner's default rules. */
+  rules: Rules | null;
   presets: RulePreset[];
   dismissedAnnouncement: string;
   /** Premium display styles are open until this time after a rewarded ad. */
@@ -38,7 +39,7 @@ export const usePrefs = create<Prefs>()(
       nickname: '',
       display: { mode: 'text', orientation: 'auto', scale: 1, font: 'condensed', styleId: 'black', maxBrightness: true, countdown: 3, hideOn: 'tap', haptics: true },
       selection: { categoryIds: ['all_athletes', 'actors', 'all_musicians', 'all_fictional'], difficulties: ['easy'], deckIds: [] },
-      rules: DEFAULT_RULES,
+      rules: null,
       presets: [],
       dismissedAnnouncement: '',
       rewardUntil: 0,
@@ -49,7 +50,7 @@ export const usePrefs = create<Prefs>()(
       name: `${PREFIX}prefs`, storage: jsonStorage, version: 1,
       merge: (saved, current) => {
         const s = (saved ?? {}) as Partial<Prefs>;
-        return { ...current, ...s, display: { ...current.display, ...s.display }, rules: { ...current.rules, ...s.rules } };
+        return { ...current, ...s, display: { ...current.display, ...s.display }, rules: s.rules ? { ...DEFAULT_RULES, ...s.rules } : null };
       },
     },
   ),

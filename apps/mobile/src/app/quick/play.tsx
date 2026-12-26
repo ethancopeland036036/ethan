@@ -67,7 +67,7 @@ export default function QuickPlayScreen() {
             <Text v="small" center>You were</Text>
             <Text v="title" center testID="was" style={{ marginBottom: space.m }}>{last}</Text>
             <Button testID="next-person" label="Next person" kind="primary" big onPress={() => { q.next(); }} />
-            {hasBackend ? <Button label="Report this card" kind="plain" onPress={() => reportCard(last!)} /> : null}
+            {hasBackend ? <Button label="Report this card" kind="quiet" onPress={() => reportCard(last!)} /> : null}
           </View>
         )}
       </Screen>

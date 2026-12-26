@@ -6,7 +6,7 @@ These terms are between you and {{owner}} ("we"). By using {{appName}} you agree
 
 ## The app
 
-We give you a personal, non-transferable licence to use the app for play. Do not copy, resell, attack or interfere with it, or use automated tools to join rooms or collect data. On Apple devices, [Apple's standard licence agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
+We give you a personal, non-transferable license to use the app for play. Do not copy, resell, attack or interfere with it, or use automated tools to join rooms or collect data. On Apple devices, [Apple's standard license agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
 
 ## People and characters in the game
 

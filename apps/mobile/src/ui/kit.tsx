@@ -1,11 +1,15 @@
 import { router } from 'expo-router';
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { AccessibilityInfo, ActivityIndicator, Animated, KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, Text as RNText, TextInput, View, type StyleProp, type TextInputProps, type TextProps, type ViewStyle } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { create } from 'zustand';
 import { tick } from './haptics';
 import { Icon, type IconName } from './Icon';
 import { font, MAX_WIDTH, radius, space, useTheme } from './theme';
+
+/** Controls use one step lighter inside a dialog, so they stand out from its panel. */
+const InDialog = createContext(false);
+const useFill = () => { const t = useTheme(); return useContext(InDialog) ? t.raised : t.surface; };
 
 type Variant = 'title' | 'heading' | 'body' | 'strong' | 'small' | 'label';
 const VARIANTS = {
@@ -62,14 +66,15 @@ export function IconButton({ icon, label, onPress, color, style }: { icon: IconN
 }
 
 export function Button({ label, onPress, kind = 'secondary', icon, disabled, busy, big, testID }: {
-  label: string; onPress: () => void | Promise<unknown>; kind?: 'primary' | 'secondary' | 'plain' | 'danger'; icon?: IconName; disabled?: boolean; busy?: boolean; big?: boolean; testID?: string;
+  label: string; onPress: () => void | Promise<unknown>; kind?: 'primary' | 'secondary' | 'plain' | 'quiet' | 'danger'; icon?: IconName; disabled?: boolean; busy?: boolean; big?: boolean; testID?: string;
 }) {
   const t = useTheme();
   const [working, setWorking] = useState(false);
   const alive = useRef(true);
   useEffect(() => { alive.current = true; return () => { alive.current = false; }; }, []);
   const off = disabled || working || busy;
-  const fg = kind === 'primary' ? t.onGold : kind === 'danger' ? t.danger : kind === 'plain' ? t.goldText : t.text;
+  const fg = kind === 'primary' ? t.onGold : kind === 'danger' ? t.danger : kind === 'plain' ? t.goldText : kind === 'quiet' ? t.muted : t.text;
+  const fill = useFill();
   const press = () => {
     tick();
     const r = onPress();
@@ -79,7 +84,7 @@ export function Button({ label, onPress, kind = 'secondary', icon, disabled, bus
     <Pressable testID={testID} accessibilityRole="button" accessibilityLabel={label} accessibilityState={{ disabled: !!off, busy: working || busy }} disabled={off} onPress={press}
       style={({ pressed }) => ({
         minHeight: big ? 72 : 52, paddingHorizontal: space.xl, paddingVertical: space.s, borderRadius: radius.pill, alignItems: 'center', justifyContent: 'center', flexDirection: 'row', gap: space.s,
-        backgroundColor: kind === 'primary' ? (pressed ? t.goldSoft : t.gold) : kind === 'secondary' ? (pressed ? t.raised : t.surface) : pressed ? t.surface : 'transparent',
+        backgroundColor: kind === 'primary' ? (pressed ? t.goldSoft : t.gold) : kind === 'secondary' ? (pressed ? t.line : fill) : pressed ? fill : 'transparent',
         opacity: disabled ? 0.4 : 1, transform: [{ scale: pressed ? 0.985 : 1 }],
       })}>
       {working || busy ? <ActivityIndicator color={fg} /> : icon ? <Icon name={icon} color={fg} /> : null}
@@ -90,11 +95,12 @@ export function Button({ label, onPress, kind = 'secondary', icon, disabled, bus
 
 export function Chip({ label, on, onPress, role = 'checkbox', locked }: { label: string; on: boolean; onPress: () => void; role?: 'checkbox' | 'radio'; locked?: boolean }) {
   const t = useTheme();
+  const fill = useFill();
   return (
     <Pressable accessibilityRole={role} aria-checked={on} accessibilityState={{ checked: on }} accessibilityLabel={locked ? `${label}, Premium` : label} onPress={() => { tick(); onPress(); }}
       style={({ pressed }) => ({
         minHeight: 44, paddingHorizontal: space.l, borderRadius: radius.pill, justifyContent: 'center', flexDirection: 'row', alignItems: 'center', gap: 6,
-        backgroundColor: on ? t.gold : t.surface, opacity: pressed ? 0.7 : 1,
+        backgroundColor: on ? t.gold : fill, opacity: pressed ? 0.7 : 1,
       })}>
       <RNText maxFontSizeMultiplier={1.6} style={{ fontFamily: on ? font.bold : font.medium, fontSize: 16, color: on ? t.onGold : t.text }}>{label}</RNText>
       {locked ? <Icon name="crown" size={15} color={on ? t.onGold : t.goldText} /> : null}
@@ -180,7 +186,7 @@ export function Dialog({ visible, title, message, children, onClose }: { visible
         <Pressable accessible={false} accessibilityViewIsModal style={{ backgroundColor: t.surface, borderRadius: 24, padding: space.xl, gap: space.m, width: '100%', maxWidth: 420, maxHeight: '92%' }}>
           <Text v="heading">{title}</Text>
           {message ? <Text color={t.muted}>{message}</Text> : null}
-          {children}
+          <InDialog.Provider value>{children}</InDialog.Provider>
         </Pressable>
       </Pressable>
     </Modal>

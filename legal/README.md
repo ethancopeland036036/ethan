@@ -11,7 +11,7 @@ Change these pages whenever the app's behaviour changes, especially when you add
 | File | Page |
 | --- | --- |
 | privacy.md | Privacy Policy |
-| terms.md | Terms of Use (includes the licence, premium and ads terms) |
+| terms.md | Terms of Use (includes the license, premium and ads terms) |
 | acceptable-use.md | Content rules and how to report |
 | copyright.md | Copyright and other rights complaints |
 | advertising.md | How ads work, and rules for sponsors |

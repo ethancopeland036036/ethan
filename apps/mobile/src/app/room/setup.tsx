@@ -1,11 +1,12 @@
 import { router } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { View } from 'react-native';
-import { describeRules, roomErrorText } from '@tpg/core';
+import { describeRules, roomErrorText, rulesEqual } from '@tpg/core';
 import { ContentPicker, usePool } from '@/features/room/ContentPicker';
 import { openDraft, useDraft } from '@/features/room/draft';
 import { OnlineTerms } from '@/features/room/OnlineTerms';
 import { useRoom } from '@/features/room/store';
+import { useConfig } from '@/features/remote/store';
 import { usePrefs } from '@/features/prefs/store';
 import { Button, Field, Row, Screen, Text } from '@/ui/kit';
 import { space, useTheme } from '@/ui/theme';
@@ -28,7 +29,8 @@ export default function RoomSetup() {
     try {
       if (editing) await useRoom.getState().updateSetup(rules, selection, decksChanged);
       else await useRoom.getState().create(nickname.trim(), rules, selection);
-      usePrefs.getState().set(editing ? { rules, selection } : { rules, selection, nickname: nickname.trim() });
+      const keep = { selection, rules: rulesEqual(rules, useConfig.getState().config.defaultRules) ? null : rules };
+      usePrefs.getState().set(editing ? keep : { ...keep, nickname: nickname.trim() });
       if (editing) router.back(); else router.replace('/room');
     } catch (e) { setError(roomErrorText((e as { code?: string }).code)); }
   };

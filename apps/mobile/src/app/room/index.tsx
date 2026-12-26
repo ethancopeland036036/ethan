@@ -113,7 +113,9 @@ function Round({ room, onShow }: { room: RoomState; onShow: () => void }) {
   const me = room.players.find((p) => p.isMe)!;
   const r = me.round!;
   const { rules } = room;
-  const roundLeft = useCountdown(room.roundEndsAt);
+  // The server adds a few seconds so everyone can reveal; the clock waits at the full time meanwhile.
+  const roundRaw = useCountdown(room.roundEndsAt);
+  const roundLeft = roundRaw === null ? null : Math.min(roundRaw, rules.roundSeconds || roundRaw);
   const mineLeft = useCountdown(r.deadline);
   const [hints, setHints] = useState<{ hints: string[]; total: number } | null>(null);
   const myKey = `${room.roundId}:${r.skips}`;
@@ -163,7 +165,7 @@ function Round({ room, onShow }: { room: RoomState; onShow: () => void }) {
           </>
         ) : r.status === 'pending' ? <Text v="title" center>Waiting for the host to confirm</Text>
           : r.status === 'guessed' ? (
-            <View><Text v="small" center>You were</Text><Text v="title" center testID="was">{r.identity}</Text>{rules.scoring ? <Text v="heading" center color={t.goldText}>+{r.points}</Text> : null}<Button label="Report this card" kind="plain" onPress={() => reportCard(r.identity!)} /><Confetti key={myKey} /></View>
+            <View><Text v="small" center>You were</Text><Text v="title" center testID="was">{r.identity}</Text>{rules.scoring ? <Text v="heading" center color={t.goldText}>+{r.points}</Text> : null}<Button label="Report this card" kind="quiet" onPress={() => reportCard(r.identity!)} /><Confetti key={myKey} /></View>
           ) : r.status === 'out' ? (
             <View><Text v="title" center>{rules.guessLimit && r.wrongGuesses >= rules.guessLimit ? 'Out of guesses' : 'Time is up'}</Text>{mine ? <Text v="body" center>You were {mine.name}</Text> : null}</View>
           ) : <Text v="title" center>You are in the next round</Text>}
