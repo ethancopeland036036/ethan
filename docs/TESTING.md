@@ -10,7 +10,7 @@ Last full run: 26 December 2026, on Linux, against a local Supabase created from
 | End to end, whole games in a browser | 18 of 18 passed | `npm run test:e2e` |
 | iPhone and Android JavaScript bundles | Both built | `npx expo export` |
 | Native project generation | Both built. Android targets API 36, iPhone needs iOS 16.4 | `npx expo prebuild` |
-| Expo Doctor | 18 of 20 passed. The other two need Expo's servers, which were blocked | `npx expo-doctor` |
+| Expo Doctor | 19 of 20 passed. The last one looks packages up on reactnative.directory, which was blocked | `npx expo-doctor` |
 
 **No native app has been compiled or run.** That needs a Mac with Xcode, the Android SDK, or EAS. The end-to-end tests run the app's web version, which shares its screens, game logic and networking with the phone apps but not their native parts.
 
@@ -36,13 +36,13 @@ Last full run: 26 December 2026, on Linux, against a local Supabase created from
 | Rate limits, expiry, deletion | Database |
 | Block and report | End to end |
 
-Problems these tests found and that are now fixed: an extra tap when hiding the card could press the button underneath; default rules set in the dashboard did not reach new players; leaving a room left a second home screen behind; the tails of letters such as g were cut off on the card.
+Problems these tests found and that are now fixed: an extra tap when hiding the card could press the button underneath; default rules set in the dashboard did not reach new players; leaving a room left a second home screen behind; two copies of React were installed, which can crash a native build; the tails of letters such as g were cut off on the card.
 
 ## Known limits
 
 - Load beyond one full room has not been measured.
 - `npm audit` lists 8 advisories in packages that Expo and `react-native-svg` bring in, with no compatible fix at the time. They concern build tools and parsing of untrusted SVG styles, which the app does not do. Run it again before release.
-- The people list has not been checked against an outside source.
+- The people list was compared with Wikidata: 4,110 of 4,242 names matched an entry. Occupations were compared for real people in the main categories, and lifetimes with the decades and years given. No real conflicts were found. The other 132 names are spelled differently there, mostly missing accents or characters listed under another name, and were read through by hand. The wording of each hint was **not** checked fact by fact.
 - Store screenshots come from the web version.
 
 ## Phone test list

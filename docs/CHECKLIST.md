@@ -24,6 +24,7 @@ Updated 26 December 2026. Test details: [TESTING.md](TESTING.md).
 
 These need a phone or an outside account.
 
+- [ ] Compiling the Android app. The tools need Google's Android SDK license accepted, which is yours to approve
 - [ ] The app running on a real iPhone or Android phone. Only the web version has been run
 - [ ] Vibration, brightness, keep-awake, rotation lock, file picking and saving on a phone
 - [ ] Google ads and the consent form
@@ -39,7 +40,7 @@ These need a phone or an outside account.
 
 ## Not checked
 
-- [ ] The people list against an outside source. The entries were written from general knowledge and sampled by hand. Facts from 2025 and 2026 are the least certain
+- [ ] The wording of each hint. The names, jobs and dates were compared with Wikidata, see [TESTING.md](TESTING.md). Hints about 2025 and 2026 are the least certain
 
 ## Waiting for you
 
@@ -52,7 +53,7 @@ These need a phone or an outside account.
 | Price of Premium | None |
 | What Premium includes | No ads, all colors, detailed stats, unlimited presets, bulk deck editing |
 | Minimum age | 13 |
-| Ads at launch | Off |
+| Ads at launch | Off. The lobby ad is a policy grey area on Google Play: see [ADS.md](ADS.md) |
 | Legal name, support email, address, governing law, domain | Empty in `site.config.json` |
 | People to add or remove | See below |
 
