@@ -28,6 +28,38 @@ export function resolveCategories(ids: readonly string[], categories: readonly C
   return out;
 }
 
+/**
+ * Selects or clears a category the way ticking boxes should feel: clearing NBA while "Mixed" is on
+ * leaves everything except the NBA, and ticking the last missing sport turns "All athletes" on.
+ */
+export function toggleCategory(selected: readonly string[], id: string, categories: readonly Category[]): string[] {
+  const now = resolveCategories(selected, categories);
+  const branch = resolveCategories([id], categories);
+  if (now.has(id)) {
+    branch.forEach((b) => now.delete(b));
+    for (const c of categories) if (c.includes && [...resolveCategories([c.id], categories)].some((x) => branch.has(x))) now.delete(c.id);
+  } else {
+    branch.forEach((b) => now.add(b));
+    for (const c of categories) {
+      if (c.includes && !now.has(c.id) && [...resolveCategories([c.id], categories)].every((x) => x === c.id || now.has(x) || categories.find((k) => k.id === x)?.includes)) now.add(c.id);
+    }
+  }
+  return categories.filter((c) => now.has(c.id)).map((c) => c.id);
+}
+
+/** Short label for a selection: whole groups are named once instead of listing every member. */
+export function describeCategories(selected: readonly string[], categories: readonly Category[]): string {
+  const now = resolveCategories(selected, categories);
+  const covered = new Set<string>();
+  const labels: string[] = [];
+  for (const c of [...categories].sort((a, b) => (b.includes ? resolveCategories([b.id], categories).size : 0) - (a.includes ? resolveCategories([a.id], categories).size : 0))) {
+    if (!now.has(c.id) || covered.has(c.id)) continue;
+    resolveCategories([c.id], categories).forEach((x) => covered.add(x));
+    labels.push(c.label);
+  }
+  return labels.length <= 3 ? labels.join(', ') : `${labels.slice(0, 2).join(', ')} and ${labels.length - 2} more`;
+}
+
 function decadeCategory(decade: number): string {
   return `d${decade}`;
 }
@@ -39,7 +71,7 @@ export function matchesCategories(identity: Identity, wanted: Set<string>): bool
 }
 
 export function identityToCard(i: Identity): Card {
-  return { key: nameKey(i.name), name: i.name, difficulty: i.difficulty, hint: i.hint, source: 'identity', cats: i.cats };
+  return { key: nameKey(i.name), name: i.name, difficulty: i.difficulty, hint: i.hint, image: i.image, source: 'identity', cats: i.cats };
 }
 
 /** Every distinct card a selection can produce. An empty difficulty list means "Mixed". */

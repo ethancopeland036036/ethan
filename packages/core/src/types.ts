@@ -17,6 +17,8 @@ export interface Identity {
   cats: string[];
   decades: number[];
   hint: string;
+  /** Licensed pictures only, added in the dashboard. The credit is always shown with it. */
+  image?: { url: string; credit: string } | null;
 }
 
 export interface DeckCard {
@@ -49,6 +51,7 @@ export interface Card {
   name: string;
   difficulty: Difficulty;
   hint: string;
+  image?: { url: string; credit: string } | null;
   source: 'identity' | 'deck';
   cats: string[];
 }

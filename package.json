@@ -23,9 +23,11 @@
     "test": "vitest run --project unit",
     "test:backend": "vitest run --project backend",
     "test:e2e": "playwright test --config tests/e2e/playwright.config.ts",
-    "test:all": "npm run typecheck && npm test && npm run test:backend && npm run test:e2e"
+    "test:all": "npm run typecheck && npm test && npm run test:backend && npm run test:e2e:build && npm run test:e2e",
+    "test:e2e:build": "EXPO_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321 EXPO_PUBLIC_SUPABASE_KEY=sb_publishable_ACJWlzQHlZjBrEguHvfOxg_3BJgxAaH npm run export:web -w @tpg/mobile"
   },
   "devDependencies": {
+    "@playwright/test": "^1.63.0",
     "@supabase/supabase-js": "^2.121.0",
     "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",

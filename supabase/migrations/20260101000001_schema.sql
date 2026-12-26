@@ -39,10 +39,14 @@ create table public.identities (
   difficulty text not null references public.difficulties (id),
   decades int[] not null default '{}',
   hint text not null default '' check (length(hint) <= 160),
+  -- Only pictures you hold a licence for. The credit is required and is shown with the picture.
+  image_url text check (image_url ~ '^https://'),
+  image_credit text check (length(image_credit) between 1 and 160),
   active boolean not null default true,
   -- true once changed in the dashboard, so re-seeding never overwrites the owner's edits
   edited boolean not null default false,
-  updated_at timestamptz not null default now()
+  updated_at timestamptz not null default now(),
+  check (image_url is null or image_credit is not null)
 );
 create unique index identities_name_key on public.identities (name_key);
 create index identities_difficulty on public.identities (difficulty) where active;
@@ -156,6 +160,8 @@ create table public.round_players (
   name text not null,
   difficulty text not null,
   hints text[] not null default '{}',
+  image_url text,
+  image_credit text,
   status text not null default 'hidden' check (status in ('hidden', 'revealed', 'pending', 'guessed', 'out')),
   rank int,
   questions int not null default 0,

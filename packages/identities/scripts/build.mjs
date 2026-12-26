@@ -8,7 +8,10 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const checkOnly = process.argv.includes('--check');
 const categories = JSON.parse(readFileSync(join(root, 'categories.json'), 'utf8'));
-const catIds = new Set(categories.map((c) => c.id));
+// Aggregates such as "All athletes" are never stored on a person: they are worked out from `includes`.
+const catIds = new Set(categories.filter((c) => !c.includes).map((c) => c.id));
+const ALIAS = { all_athletes: 'more_sports', all_musicians: 'more_music' };
+const read = (s) => s.split(',').map((x) => x.trim()).filter(Boolean).map((x) => ALIAS[x] ?? x);
 const DIFF = { e: 'easy', m: 'medium', h: 'hard' };
 const RANK = { easy: 0, medium: 1, hard: 2 };
 const DECADES = new Set([1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020]);
@@ -27,14 +30,14 @@ for (const file of readdirSync(join(root, 'data')).filter((f) => f.endsWith('.tx
     const bad = (m) => errors.push(`${file}:${i + 1} ${m}: ${line}`);
     if (!line || line.startsWith('#')) return;
     if (line.startsWith('@')) {
-      base = line.slice(1).split(',').map((s) => s.trim()).filter(Boolean);
+      base = read(line.slice(1));
       base.filter((c) => !catIds.has(c)).forEach((c) => bad(`unknown category ${c}`));
       return;
     }
     const p = line.split('|').map((s) => s.trim());
     if (p.length !== 5) return bad(`expected 5 columns, got ${p.length}`);
     const [name, d, extra, dec, hint] = p;
-    const cats = [...new Set([...base, ...extra.split(',').map((s) => s.trim()).filter(Boolean)])];
+    const cats = [...new Set([...base, ...read(extra)])];
     const decades = dec.split(',').filter(Boolean).map(Number);
     if (!DIFF[d]) return bad('difficulty must be e, m or h');
     cats.filter((c) => !catIds.has(c)).forEach((c) => bad(`unknown category ${c}`));
@@ -58,12 +61,12 @@ list.forEach((r) => { r.decades.sort(); r.cats.sort(); });
 const ids = new Set();
 for (const r of list) { if (ids.has(r.id)) errors.push(`duplicate id ${r.id}`); ids.add(r.id); }
 
-const direct = categories.filter((c) => !c.id.startsWith('d1') && !c.id.startsWith('d2') && c.id !== 'mixed' && c.id !== 'all_fictional');
+const direct = categories.filter((c) => !c.id.startsWith('d1') && !c.id.startsWith('d2') && !c.includes);
 const count = (id) => list.filter((r) => r.cats.includes(id)).length;
 console.log(`${lines} lines, ${list.length} distinct identities`);
 console.log(Object.keys(RANK).map((d) => `${d}: ${list.filter((r) => r.difficulty === d).length}`).join('  '));
 console.log(direct.map((c) => `${c.id}: ${count(c.id)}`).join('  '));
-for (const c of direct) if (!c.includes && count(c.id) < 20) errors.push(`category ${c.id} has only ${count(c.id)} identities (minimum 20, one full room)`);
+for (const c of direct) if (count(c.id) < 20) errors.push(`category ${c.id} has only ${count(c.id)} identities (minimum 20, one full room)`);
 if (list.length < 2000) errors.push(`only ${list.length} identities`);
 if (errors.length) { console.error(`\n${errors.length} problem(s):\n${errors.slice(0, 60).join('\n')}`); process.exit(1); }
 if (checkOnly) process.exit(0);

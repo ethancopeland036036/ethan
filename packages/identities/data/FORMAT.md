@@ -26,9 +26,9 @@ name must be written differently.
 
 Category ids:
 nba wnba nfl mlb nhl college_basketball college_football soccer golf tennis olympics combat
-all_athletes(only for sports with no category of their own, e.g. racing, skateboarding)
+more_sports (racing, skateboarding and other sports with no category of their own)
 actors movie_stars tv_personalities movie_characters tv_characters comedians reality_tv
-pop rappers country rock groups all_musicians(only for musicians with no category of their own)
+pop rappers country rock groups more_music (jazz, classical, DJs)
 youtubers influencers streamers social_media entrepreneurs public_figures
 historical presidents world_leaders scientists inventors
 fictional disney video_games superheroes cartoons

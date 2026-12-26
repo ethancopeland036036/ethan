@@ -125,18 +125,18 @@ language sql stable security definer set search_path = '' as $$
 $$;
 
 create or replace function private.pool(p_room public.rooms)
-returns table (name_key text, name text, difficulty text, hints text[])
+returns table (name_key text, name text, difficulty text, hints text[], image_url text, image_credit text)
 language sql stable security definer set search_path = '' as $$
   with cats as (select private.expand_categories(p_room.category_ids) as ids),
   cards as (
-    select c.name_key, c.name, c.difficulty, case when c.hint = '' then array['From a custom deck'] else array['From a custom deck', c.hint] end as hints
+    select c.name_key, c.name, c.difficulty, case when c.hint = '' then array['From a custom deck'] else array['From a custom deck', c.hint] end as hints, null::text as image_url, null::text as image_credit
     from public.room_cards c where c.room_id = p_room.id
   ),
   builtin as (
     select i.name_key, i.name, i.difficulty,
       array_remove(array[
         (select string_agg(c.label, ', ' order by c.sort) from public.identity_categories ic join public.categories c on c.id = ic.category_id where ic.identity_id = i.id),
-        nullif(i.hint, '')], null) as hints
+        nullif(i.hint, '')], null) as hints, i.image_url, i.image_credit
     from public.identities i, cats
     where i.active
       and (exists (select 1 from public.identity_categories ic where ic.identity_id = i.id and ic.category_id = any (cats.ids))
@@ -160,11 +160,11 @@ begin
   ), numbered as (select f.*, row_number() over () as n from fresh f),
   who as (select id, row_number() over (order by gen_random_uuid()) as n from unnest(p_players) id),
   put as (
-    insert into public.round_players (round_id, player_id, name_key, name, difficulty, hints)
-    select p_round, w.id, f.name_key, f.name, f.difficulty, f.hints from who w join numbered f using (n)
+    insert into public.round_players (round_id, player_id, name_key, name, difficulty, hints, image_url, image_credit)
+    select p_round, w.id, f.name_key, f.name, f.difficulty, f.hints, f.image_url, f.image_credit from who w join numbered f using (n)
     where (select count(*) from numbered) = cardinality(p_players)
     on conflict (round_id, player_id) do update
-      set name_key = excluded.name_key, name = excluded.name, difficulty = excluded.difficulty, hints = excluded.hints,
+      set name_key = excluded.name_key, name = excluded.name, difficulty = excluded.difficulty, hints = excluded.hints, image_url = excluded.image_url, image_credit = excluded.image_credit,
           status = 'hidden', hints_used = 0, skips = public.round_players.skips + 1
     returning name_key
   ), used as (
@@ -633,7 +633,7 @@ begin
     where round_id = p_round_id and player_id = me.id;
     perform private.bump(p_room);
   end if;
-  return jsonb_build_object('name', x.name, 'skips', x.skips);
+  return jsonb_build_object('name', x.name, 'skips', x.skips, 'difficulty', x.difficulty, 'imageUrl', x.image_url, 'imageCredit', x.image_credit);
 end $$;
 
 -- p_skips is how many skips the phone knew about: a resend cannot skip twice.
@@ -836,6 +836,7 @@ language sql stable security definer set search_path = '' as $$
     'version', (select last_value from private.identity_version),
     'categories', (select jsonb_agg(jsonb_build_object('id', id, 'label', label, 'group', grp, 'includes', includes) order by sort) from public.categories where active),
     'identities', (select jsonb_agg(jsonb_build_object('id', i.id, 'name', i.name, 'difficulty', i.difficulty, 'decades', i.decades, 'hint', i.hint,
+        'image', case when i.image_url is not null then jsonb_build_object('url', i.image_url, 'credit', i.image_credit) end,
         'cats', (select coalesce(jsonb_agg(ic.category_id), '[]') from public.identity_categories ic where ic.identity_id = i.id)))
       from public.identities i where i.active));
 $$;

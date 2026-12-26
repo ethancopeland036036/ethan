@@ -1,25 +1,24 @@
 export interface FitOptions {
   width: number;
   height: number;
-  /** Average glyph width as a fraction of the font size (upper bound for the chosen font). */
-  charWidth?: number;
+  /** Letter widths as a fraction of the font size, e.g. { A: 0.52 }. Unknown letters count as 0.75. */
+  widths?: Readonly<Record<string, number>>;
   lineHeight?: number;
   maxFont?: number;
   minFont?: number;
 }
 export interface Fit { fontSize: number; lines: string[] }
 
-const NARROW = new Set([..."iIl.,'!|:;jtf1 -"]);
-const WIDE = new Set([...'MWmw@%']);
-
-export function textWidth(s: string, charWidth: number): number {
+const UNKNOWN = 0.75;
+/** Without a table, assumes a wide typeface so text is never cut off. */
+export function textWidth(s: string, widths: Readonly<Record<string, number>> = {}): number {
   let w = 0;
-  for (const ch of s) w += NARROW.has(ch) ? 0.62 : WIDE.has(ch) ? 1.42 : 1;
-  return w * charWidth;
+  for (const ch of s) w += widths[ch] ?? UNKNOWN;
+  return w;
 }
 
 /** Splits words into at most `count` lines with the shortest possible longest line. */
-function balance(words: string[], count: number, cw: number): string[] {
+function balance(words: string[], count: number, cw: Readonly<Record<string, number>> | undefined): string[] {
   if (count === 1) return [words.join(' ')];
   let best: string[] = [];
   let bestW = Infinity;
@@ -37,7 +36,7 @@ function balance(words: string[], count: number, cw: number): string[] {
  * A name must be readable from across a room, so breaking inside a word is never allowed.
  */
 export function fitText(text: string, o: FitOptions): Fit {
-  const cw = o.charWidth ?? 0.56;
+  const cw = o.widths;
   const lh = o.lineHeight ?? 1.02;
   const words = text.trim().split(/\s+/).slice(0, 12);
   let best: Fit = { fontSize: 0, lines: [text] };

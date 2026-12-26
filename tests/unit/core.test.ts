@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest';
+import metrics from '../../apps/mobile/src/features/display/fontMetrics.json';
 import data from '../../packages/identities/generated/identities.json';
 import {
   addCards, applyStat, assignUnique, buildLink, buildPool, combineDecks, createDeck, deckToCsv, decksFromBackup, decksToBackup,
   DEFAULT_CONFIG, DEFAULT_RULES, describeRules, drawCard, duplicateDeck, EMPTY_STATS, fitText, nameKey, parseInvite, parseNames, removeCard,
-  resolveCategories, sanitizeConfig, sanitizeRules, seededRng, textWidth, turnPoints, updateCard, versionLess, type Category, type Identity,
+  describeCategories, resolveCategories, toggleCategory, sanitizeConfig, sanitizeRules, seededRng, textWidth, turnPoints, updateCard, versionLess, type Category, type Identity,
 } from '../../packages/core/src';
 
 const cats = data.categories as Category[];
@@ -47,6 +48,18 @@ describe('filtering', () => {
     expect(names).not.toContain('Abraham Lincoln');
   });
   it('mixed covers every identity', () => expect(buildPool(sel(['mixed']), ids, cats, []).length).toBe(ids.length));
+  it('unticks one category out of Mixed and ticks it back', () => {
+    const all = toggleCategory([], 'mixed', cats);
+    const noNba = toggleCategory(all, 'nba', cats);
+    expect(noNba).not.toContain('mixed');
+    expect(noNba).not.toContain('all_athletes');
+    expect(noNba).toEqual(expect.arrayContaining(['nfl', 'all_musicians', 'rappers', 'disney']));
+    expect(toggleCategory(noNba, 'nba', cats)).toContain('mixed');
+    expect(toggleCategory(toggleCategory([], 'nba', cats), 'nba', cats)).toEqual([]);
+    expect(describeCategories(all, cats)).toBe('Mixed');
+    expect(describeCategories(['nba', 'pop'], cats)).toBe('NBA, Pop singers');
+    expect(describeCategories(toggleCategory([], 'all_athletes', cats), cats)).toBe('All athletes');
+  });
   it('is empty when nothing is chosen', () => expect(buildPool(sel([]), ids, cats, [])).toEqual([]));
   it('lists a person once when a deck repeats a built-in name', () => {
     const deck = addCards(createDeck('D', newId, 0), [{ name: 'lebron  JAMES' }, { name: 'Aunt Carol' }], 'medium', newId, 0).deck;
@@ -177,10 +190,11 @@ describe('invitations', () => {
 describe('identity display', () => {
   it('fits every name on phone screens without breaking a word', () => {
     for (const [width, height] of [[320, 420], [390, 640], [780, 300]] as const) {
-      for (const i of ids) {
-        const f = fitText(i.name, { width, height });
+      for (const widths of Object.values(metrics)) for (const i of ids) {
+        expect([...i.name].every((c) => c in widths), i.name).toBe(true);
+        const f = fitText(i.name, { width, height, widths });
         expect(f.lines.join(' ')).toBe(i.name.trim().split(/\s+/).join(' '));
-        for (const l of f.lines) expect(textWidth(l, 0.56) * f.fontSize, i.name).toBeLessThanOrEqual(width + 1);
+        for (const l of f.lines) expect(textWidth(l, widths) * f.fontSize, i.name).toBeLessThanOrEqual(width + 1);
         expect(f.lines.length * 1.02 * f.fontSize).toBeLessThanOrEqual(height + 1);
         expect(f.fontSize, i.name).toBeGreaterThan(24);
       }

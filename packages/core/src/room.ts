@@ -74,6 +74,10 @@ export const ROOM_ERRORS: Record<string, string> = {
   STALE: 'The game has moved on.',
   DECK_NOT_FOUND: 'No deck with that code, or it has expired.',
   DECK_INVALID: 'This deck cannot be shared. It needs a name and at least one person.',
+  ROUND_ACTIVE: 'Finish this round first.',
+  MULTIPLAYER_OFF: 'Rooms are unavailable right now. Quick Play still works.',
+  SHARING_OFF: 'Deck sharing is unavailable right now.',
+  NOT_CONFIGURED: 'Rooms are not set up in this build. Quick Play still works.',
   TARGET_NOT_IN_ROOM: 'That player has left.',
 };
 

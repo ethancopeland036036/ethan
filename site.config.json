@@ -1,0 +1,16 @@
+{
+  "appName": "The Podcast Game",
+  "tagline": "Everyone gets a secret identity. Hold your phone to your forehead and find out who you are.",
+  "scheme": "podcastgame",
+  "updated": "26 December 2026",
+  "owner": "",
+  "supportEmail": "",
+  "webBase": "",
+  "address": "",
+  "law": "",
+  "appStoreUrl": "",
+  "playStoreUrl": "",
+  "appleTeamId": "",
+  "bundleId": "com.thepodcastgame.app",
+  "androidCertSha256": []
+}
