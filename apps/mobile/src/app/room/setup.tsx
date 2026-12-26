@@ -1,12 +1,14 @@
 import { router } from 'expo-router';
 import { useEffect, useState } from 'react';
+import { View } from 'react-native';
 import { describeRules, roomErrorText } from '@tpg/core';
 import { ContentPicker, usePool } from '@/features/room/ContentPicker';
 import { openDraft, useDraft } from '@/features/room/draft';
+import { OnlineTerms } from '@/features/room/OnlineTerms';
 import { useRoom } from '@/features/room/store';
 import { usePrefs } from '@/features/prefs/store';
 import { Button, Field, Row, Screen, Text } from '@/ui/kit';
-import { useTheme } from '@/ui/theme';
+import { space, useTheme } from '@/ui/theme';
 
 /** Creates a room, or changes the current one between rounds. */
 export default function RoomSetup() {
@@ -39,7 +41,7 @@ export default function RoomSetup() {
         <Button testID="save-room" label={count < 2 ? 'Choose a category' : editing ? 'Save' : 'Create Room'} kind="primary" big disabled={count < 2 || (!editing && !nickname.trim())} onPress={save} />
       </>
     }>
-      {editing ? null : <Field label="Your nickname" value={nickname} onChangeText={setNickname} maxLength={20} autoCorrect={false} autoCapitalize="words" returnKeyType="done" testID="nickname" />}
+      {editing ? null : <View style={{ gap: space.s }}><Field label="Your nickname" value={nickname} onChangeText={setNickname} maxLength={20} autoCorrect={false} autoCapitalize="words" returnKeyType="done" testID="nickname" /><OnlineTerms /></View>}
       <Row testID="edit-rules" title="Game rules" detail={changed.length ? changed.slice(0, 3).join(' · ') + (changed.length > 3 ? ` · ${changed.length - 3} more` : '') : 'No timer, unlimited questions'} onPress={() => router.push('/room/rules')} />
       <ContentPicker value={selection} extraCards={kept} onChange={(s) => useDraft.setState({ selection: s, decksChanged: decksChanged || s.deckIds !== selection.deckIds })} />
     </Screen>

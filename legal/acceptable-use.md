@@ -14,11 +14,11 @@ You can add your own names to {{appName}}: friends, teachers, your dog. Keep it 
 
 ## Report something
 
-- **A player:** tap their name in the room, then Report. The host can also remove them.
-- **A card:** choose Report this card after a round.
+- **A player:** open the menu next to their name in the room, then Report player. You can also block them, which hides their nickname on your phone. The host can remove them.
+- **A card:** choose Report this card once it has been guessed.
 - **A shared deck:** choose Report before you add it.
 - **An ad:** tap Report on the ad.
-- **Anything else:** open Settings, Report a problem, or write to {{supportEmail}}.
+- **Anything else:** write to {{supportEmail}}.
 
 You do not need to give your name.
 

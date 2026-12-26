@@ -8,7 +8,7 @@ import { OWNER } from '@/config/owner';
 import { adBreak } from '@/features/ads/manager';
 import { IdentityDisplay } from '@/features/display/IdentityDisplay';
 import { useIdentities } from '@/features/identities/store';
-import { RoomPlayers, run } from '@/features/room/RoomPlayers';
+import { reportCard, RoomPlayers, run } from '@/features/room/RoomPlayers';
 import { useRoom } from '@/features/room/store';
 import { clock, useCountdown } from '@/features/room/useCountdown';
 import { Confetti } from '@/ui/Confetti';
@@ -23,7 +23,7 @@ export default function RoomScreen() {
   const [showing, setShowing] = useState<string | null>(null);
   const [menu, setMenu] = useState(false);
   const gone = !room;
-  useEffect(() => { if (gone) router.replace('/'); }, [gone]);
+  useEffect(() => { if (gone) router.dismissTo('/'); }, [gone]);
   if (!room) return null;
 
   const me = room.players.find((p) => p.isMe)!;
@@ -163,7 +163,7 @@ function Round({ room, onShow }: { room: RoomState; onShow: () => void }) {
           </>
         ) : r.status === 'pending' ? <Text v="title" center>Waiting for the host to confirm</Text>
           : r.status === 'guessed' ? (
-            <View><Text v="small" center>You were</Text><Text v="title" center testID="was">{r.identity}</Text>{rules.scoring ? <Text v="heading" center color={t.goldText}>+{r.points}</Text> : null}<Confetti key={myKey} /></View>
+            <View><Text v="small" center>You were</Text><Text v="title" center testID="was">{r.identity}</Text>{rules.scoring ? <Text v="heading" center color={t.goldText}>+{r.points}</Text> : null}<Button label="Report this card" kind="plain" onPress={() => reportCard(r.identity!)} /><Confetti key={myKey} /></View>
           ) : r.status === 'out' ? (
             <View><Text v="title" center>{rules.guessLimit && r.wrongGuesses >= rules.guessLimit ? 'Out of guesses' : 'Time is up'}</Text>{mine ? <Text v="body" center>You were {mine.name}</Text> : null}</View>
           ) : <Text v="title" center>You are in the next round</Text>}

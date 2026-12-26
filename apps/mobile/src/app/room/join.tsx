@@ -1,6 +1,7 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { parseInvite, roomErrorText, ROOM_CODE_LENGTH } from '@tpg/core';
+import { OnlineTerms } from '@/features/room/OnlineTerms';
 import { useRoom } from '@/features/room/store';
 import { usePrefs } from '@/features/prefs/store';
 import { Button, Field, Screen, Text } from '@/ui/kit';
@@ -40,6 +41,7 @@ export default function JoinRoom() {
     }>
       <Field testID="code" label="Room code" value={code} onChangeText={change} autoCapitalize="characters" autoCorrect={false} autoFocus={!params.code} style={{ fontFamily: font.display, fontSize: 40, letterSpacing: 6, minHeight: 76 }} />
       <Field testID="nickname" label="Your nickname" value={nickname} onChangeText={(v) => { setNickname(v); setError(null); }} maxLength={20} autoCorrect={false} autoCapitalize="words" returnKeyType="join" onSubmitEditing={join} />
+      <OnlineTerms />
     </Screen>
   );
 }

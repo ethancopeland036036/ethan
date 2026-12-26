@@ -26,7 +26,7 @@ export function Text({ v = 'body', color, center, style, ...p }: TextProps & { v
 
 export function Screen({ title, children, footer, onBack, right, scroll = true }: { title?: string; children: ReactNode; footer?: ReactNode; onBack?: (() => void) | null; right?: ReactNode; scroll?: boolean }) {
   const t = useTheme();
-  const back = onBack === undefined ? () => (router.canGoBack() ? router.back() : router.replace('/')) : onBack;
+  const back = onBack === undefined ? () => (router.canGoBack() ? router.back() : router.dismissTo('/')) : onBack;
   const col: ViewStyle = { width: '100%', maxWidth: MAX_WIDTH, alignSelf: 'center', paddingHorizontal: space.l };
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: t.bg }}>

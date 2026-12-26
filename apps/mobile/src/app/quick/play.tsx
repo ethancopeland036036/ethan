@@ -1,6 +1,8 @@
 import { router } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { View } from 'react-native';
+import { reportCard } from '@/features/room/RoomPlayers';
+import { hasBackend } from '@/config/owner';
 import { useIdentities } from '@/features/identities/store';
 import { adBreak, setRoundActive } from '@/features/ads/manager';
 import { IdentityDisplay } from '@/features/display/IdentityDisplay';
@@ -65,6 +67,7 @@ export default function QuickPlayScreen() {
             <Text v="small" center>You were</Text>
             <Text v="title" center testID="was" style={{ marginBottom: space.m }}>{last}</Text>
             <Button testID="next-person" label="Next person" kind="primary" big onPress={() => { q.next(); }} />
+            {hasBackend ? <Button label="Report this card" kind="plain" onPress={() => reportCard(last!)} /> : null}
           </View>
         )}
       </Screen>

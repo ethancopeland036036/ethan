@@ -17,6 +17,8 @@ const STATUS: Record<NonNullable<RoomPlayer['round']>['status'], string> = {
   hidden: 'Not revealed yet', revealed: 'Guessing', pending: 'Says they got it', guessed: 'Got it', out: 'Out this round', waiting: 'In next round',
 };
 
+export const reportCard = (name: string) => router.push({ pathname: '/report', params: { kind: 'card', target: '', content: name } });
+
 export function RoomPlayers({ room, showScores }: { room: RoomState; showScores: boolean }) {
   const t = useTheme();
   const [menu, setMenu] = useState<RoomPlayer | null>(null);
@@ -60,7 +62,12 @@ export function RoomPlayers({ room, showScores }: { room: RoomState; showScores:
           const name = menu?.nickname; setMenu(null);
           if (await confirm({ title: `Remove ${name}?`, message: 'They will not be able to rejoin this room.', yes: 'Remove', danger: true })) await run('remove_player', target);
         }} /> : null}
-        <Button label="Report" onPress={() => { const p = menu; setMenu(null); router.push({ pathname: '/report', params: { kind: 'player', target: p?.id, content: p?.nickname } }); }} />
+        {menu && menu.nickname !== 'Blocked player' ? <Button label="Block" onPress={async () => {
+          const p = menu; setMenu(null);
+          if (await confirm({ title: `Block ${p.nickname}?`, message: 'You will no longer see their nickname. Leave the room or ask the host to remove them if you do not want to play with them.', yes: 'Block', danger: true })) useRoom.getState().block(p.id);
+        }} /> : null}
+        {menu?.round?.identity ? <Button label="Report this card" onPress={() => { const name = menu.round!.identity!; setMenu(null); reportCard(name); }} /> : null}
+        <Button label="Report player" onPress={() => { const p = menu; setMenu(null); router.push({ pathname: '/report', params: { kind: 'player', target: p?.id, content: p?.nickname } }); }} />
         <Button label="Close" kind="plain" onPress={() => setMenu(null)} />
       </Dialog>
     </View>

@@ -1,12 +1,13 @@
 import type { ExpoConfig } from 'expo/config';
+import site from '../../site.config.json';
 
 /**
  * Two installable variants: "development" lives next to the store version on the same phone.
  * Bundle ids are permanent once an app is published. Confirm them before the first store build.
  */
 const dev = process.env.APP_VARIANT === 'development';
-const id = `${process.env.APP_BUNDLE_ID ?? 'com.thepodcastgame.app'}${dev ? '.dev' : ''}`;
-const web = process.env.EXPO_PUBLIC_WEB_BASE ?? '';
+const id = `${site.bundleId}${dev ? '.dev' : ''}`;
+const web = site.webBase;
 const domain = web ? new URL(web).host : '';
 
 // Google's public sample app ids. They only ever serve test ads; the build guide says to replace them.
@@ -14,11 +15,11 @@ const ADMOB_IOS = process.env.ADMOB_IOS_APP_ID ?? 'ca-app-pub-3940256099942544~1
 const ADMOB_ANDROID = process.env.ADMOB_ANDROID_APP_ID ?? 'ca-app-pub-3940256099942544~3347511713';
 
 const config: ExpoConfig = {
-  name: dev ? 'Podcast Game Dev' : 'The Podcast Game',
+  name: dev ? 'Podcast Game Dev' : site.appName,
   slug: 'the-podcast-game',
   owner: process.env.EXPO_OWNER,
   version: '1.0.0',
-  scheme: 'podcastgame',
+  scheme: site.scheme,
   orientation: 'default',
   icon: './assets/icon.png',
   userInterfaceStyle: 'automatic',

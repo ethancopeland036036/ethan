@@ -28,7 +28,7 @@ Open it again and tap **Return**. Your person and score are still there.
 
 ## Can I add my own people?
 
-Yes. Open **Custom Decks**, make a deck and paste a list of names, or import a .txt or .csv file. Decks stay on your phone unless you share one. Use **Back up decks** before you change phones.
+Yes. Open **Custom Decks**, make a deck and paste a list of names, or import a .txt or .csv file. Decks stay on your phone unless you share one. Use **Back up all decks** before you change phones.
 
 ## The name is hard to read
 
@@ -44,7 +44,7 @@ No. It never uses the microphone.
 
 ## A fact is wrong, or someone should not be in the game
 
-Choose **Report this card** after a round, or write to us.
+Choose **Report this card** once it has been guessed, or write to us.
 
 ## How do I delete my data?
 

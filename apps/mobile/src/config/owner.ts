@@ -1,14 +1,17 @@
+import site from '../../../../site.config.json';
+
 /**
  * Owner settings that ship inside the app. Changing anything here needs a new build (or an EAS
  * Update for the parts that are not store settings). Settings you can change without a release
  * live in the dashboard: see docs/CUSTOMIZING.md.
  */
 export const OWNER = {
-  appName: 'The Podcast Game',
+  // Name, website, support email and link scheme come from site.config.json in the repository root.
+  appName: site.appName,
   /** Your website, e.g. https://thepodcastgame.com. Empty until you have a domain. */
-  webBase: process.env.EXPO_PUBLIC_WEB_BASE ?? '',
-  supportEmail: process.env.EXPO_PUBLIC_SUPPORT_EMAIL ?? '',
-  scheme: 'podcastgame',
+  webBase: site.webBase,
+  supportEmail: site.supportEmail,
+  scheme: site.scheme,
 
   supabaseUrl: process.env.EXPO_PUBLIC_SUPABASE_URL ?? '',
   /** The publishable key. It is meant to be public: access is controlled in the database. */

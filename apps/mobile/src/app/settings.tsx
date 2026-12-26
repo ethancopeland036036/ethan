@@ -16,7 +16,7 @@ export default function Settings() {
   const { ads, features } = useConfig((s) => s.config);
   const wipe = async () => {
     if (!(await confirm({ title: 'Delete my data?', message: 'Removes your decks, stats and settings from this phone, and your guest session, rooms and shared decks from our servers. This cannot be undone. Purchases are kept.', yes: 'Delete everything', danger: true }))) return;
-    try { await deleteMyData(); toast('Your data was deleted'); router.replace('/'); } catch { toast('Could not reach the server, so nothing was deleted. Try again when you are online.'); }
+    try { await deleteMyData(); toast('Your data was deleted'); router.dismissTo('/'); } catch { toast('Could not reach the server, so nothing was deleted. Try again when you are online.'); }
   };
   const restore = async () => {
     const r = await usePremiumStore.getState().restore();

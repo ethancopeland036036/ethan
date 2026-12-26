@@ -1,1 +1,588 @@
-{}
+{
+ "privacy": {
+  "title": "Privacy Policy",
+  "blocks": [
+   {
+    "t": "p",
+    "s": "Last updated: 26 December 2026"
+   },
+   {
+    "t": "p",
+    "s": "The Podcast Game is a party game made by [your name or company]. You play as a guest: there is no account, and we do not ask for your name, email, phone number, contacts, photos or location."
+   },
+   {
+    "t": "p",
+    "s": "**The game does not use your microphone and does not record conversations.** It does not ask for microphone or camera permission."
+   },
+   {
+    "t": "h",
+    "s": "What stays on your phone"
+   },
+   {
+    "t": "li",
+    "s": "Your settings, saved rules, custom decks, scores and statistics"
+   },
+   {
+    "t": "li",
+    "s": "The list of people used in Quick Play"
+   },
+   {
+    "t": "li",
+    "s": "How many ads this phone has seen today, so we can limit them"
+   },
+   {
+    "t": "p",
+    "s": "We cannot see any of this. Exported decks go only where you send them."
+   },
+   {
+    "t": "h",
+    "s": "What we store when you play with friends"
+   },
+   {
+    "t": "li",
+    "s": "A random guest ID created on your phone's first online use"
+   },
+   {
+    "t": "li",
+    "s": "The nickname you type, which others in the room can see"
+   },
+   {
+    "t": "li",
+    "s": "The room: its code, rules, scores, whose turn it is, and who each player was given"
+   },
+   {
+    "t": "li",
+    "s": "Names from a custom deck, if the host chooses that deck for the room"
+   },
+   {
+    "t": "li",
+    "s": "A deck you choose to share, until you stop sharing it or it expires"
+   },
+   {
+    "t": "li",
+    "s": "Reports you send us"
+   },
+   {
+    "t": "p",
+    "s": "We use this only to run the game, keep it fair, prevent abuse and handle reports. To limit abuse, our server also keeps a scrambled form of your internet address for up to a day. Our hosting provider processes your internet address to deliver the service and may keep it in short-term security logs."
+   },
+   {
+    "t": "h",
+    "s": "How long we keep it"
+   },
+   {
+    "t": "li",
+    "s": "Rooms: deleted about 6 hours after the last activity, or 1 hour after the host ends them"
+   },
+   {
+    "t": "li",
+    "s": "Guest IDs: deleted after 30 days without online play"
+   },
+   {
+    "t": "li",
+    "s": "Shared decks: 90 days"
+   },
+   {
+    "t": "li",
+    "s": "Reports: 180 days after we resolve them"
+   },
+   {
+    "t": "p",
+    "s": "Backups made by our hosting provider may hold deleted data for a short time longer."
+   },
+   {
+    "t": "h",
+    "s": "Ads"
+   },
+   {
+    "t": "p",
+    "s": "The free version may show ads. Ads from our own sponsors come from our server, and we count only totals: how often an ad was shown, finished or opened. We do not record who saw it."
+   },
+   {
+    "t": "p",
+    "s": "Other ads come from Google AdMob. We ask Google for **non-personalized ads** only. Google still receives some information from your phone to show ads, limit repeats, measure results and prevent fraud. This can include your internet address (which gives an approximate location), device identifiers, app interactions and crash data. See [how Google uses information from apps](https://policies.google.com/technologies/partner-sites). Where the law requires it, you are asked for consent first, and you can change your choice in Settings."
+   },
+   {
+    "t": "p",
+    "s": "We do not track you across other companies' apps and websites."
+   },
+   {
+    "t": "h",
+    "s": "Purchases"
+   },
+   {
+    "t": "p",
+    "s": "Apple or Google takes payment. We never see your card. RevenueCat, a purchase service, confirms what was bought using a random ID and the store's receipt, so that Premium can be restored."
+   },
+   {
+    "t": "h",
+    "s": "Who handles data for us"
+   },
+   {
+    "t": "li",
+    "s": "Supabase: database and hosting"
+   },
+   {
+    "t": "li",
+    "s": "Google AdMob: ads"
+   },
+   {
+    "t": "li",
+    "s": "RevenueCat: purchase status"
+   },
+   {
+    "t": "li",
+    "s": "Apple and Google: app downloads, payments and crash reports you agree to share with them"
+   },
+   {
+    "t": "p",
+    "s": "These companies may process data in countries other than yours. We do not sell personal information."
+   },
+   {
+    "t": "h",
+    "s": "Delete your data"
+   },
+   {
+    "t": "p",
+    "s": "Open **Settings, Delete my data**. This removes your guest ID, shared decks and room records from our server, and everything the app stored on your phone. Purchases stay with your Apple or Google account. You can also write to us at [support email]; tell us your room code or deck code, because we cannot identify guests by name."
+   },
+   {
+    "t": "p",
+    "s": "Depending on where you live, you may have rights to see, correct, delete or object to the use of your data, and to complain to your data protection authority. Write to us and we will help."
+   },
+   {
+    "t": "h",
+    "s": "Children"
+   },
+   {
+    "t": "p",
+    "s": "The Podcast Game is made for a general audience aged 13 and over and is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you think a child has given us some, contact us and we will delete it."
+   },
+   {
+    "t": "h",
+    "s": "Changes and contact"
+   },
+   {
+    "t": "p",
+    "s": "We will update this page if what we do changes, and tell you in the app about important changes."
+   },
+   {
+    "t": "p",
+    "s": "[your name or company], [postal address], [support email]"
+   }
+  ]
+ },
+ "terms": {
+  "title": "Terms of Use",
+  "blocks": [
+   {
+    "t": "p",
+    "s": "Last updated: 26 December 2026"
+   },
+   {
+    "t": "p",
+    "s": "These terms are between you and [your name or company] (\"we\"). By using The Podcast Game you agree to them. If you do not agree, please do not use the app. If you are under 18, a parent or guardian must agree for you."
+   },
+   {
+    "t": "h",
+    "s": "The app"
+   },
+   {
+    "t": "p",
+    "s": "We give you a personal, non-transferable licence to use the app for play. Do not copy, resell, attack or interfere with it, or use automated tools to join rooms or collect data. On Apple devices, [Apple's standard licence agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies."
+   },
+   {
+    "t": "h",
+    "s": "People and characters in the game"
+   },
+   {
+    "t": "p",
+    "s": "The game names real people and fictional characters so that players can guess them. None of them, and no team, studio, label or publisher, sponsors or endorses the game. All names and trademarks belong to their owners. We try to keep facts right, but the game is entertainment and hints may be out of date."
+   },
+   {
+    "t": "h",
+    "s": "What you add"
+   },
+   {
+    "t": "p",
+    "s": "Your decks and nicknames stay yours. You let us store and show them only as needed to run rooms and shared decks. You are responsible for what you add. Follow the [Content rules](/acceptable-use). We may remove content or block access when the rules are broken."
+   },
+   {
+    "t": "h",
+    "s": "Premium"
+   },
+   {
+    "t": "li",
+    "s": "Premium is optional. The game can be played free."
+   },
+   {
+    "t": "li",
+    "s": "Before you buy, the app shows the price, what you get, and whether it is a one-time purchase."
+   },
+   {
+    "t": "li",
+    "s": "Apple or Google charges your account. A one-time purchase does not renew."
+   },
+   {
+    "t": "li",
+    "s": "Restore it on another device that uses the same store account with **Restore purchases**."
+   },
+   {
+    "t": "li",
+    "s": "Refunds are handled by Apple or Google under their rules. Your legal rights are not affected."
+   },
+   {
+    "t": "li",
+    "s": "Premium benefits may be added to. We will not take away what you bought without a good reason, such as a legal or safety one."
+   },
+   {
+    "t": "p",
+    "s": "If we ever offer a subscription, the app will show its price, length and renewal terms before you buy, and how to cancel."
+   },
+   {
+    "t": "h",
+    "s": "Ads"
+   },
+   {
+    "t": "p",
+    "s": "The free version may show ads. They never appear while your card is showing or during a round. See [How ads work](/advertising)."
+   },
+   {
+    "t": "h",
+    "s": "Play safely"
+   },
+   {
+    "t": "p",
+    "s": "Look where you are going. Do not play while driving. Hold your phone securely."
+   },
+   {
+    "t": "h",
+    "s": "No guarantees"
+   },
+   {
+    "t": "p",
+    "s": "We work to keep the game running, but it is provided \"as is\". Online play can be interrupted. As far as the law allows, we are not responsible for indirect losses, or for more than you paid us in the last 12 months. Nothing here limits rights that the law does not let us limit."
+   },
+   {
+    "t": "h",
+    "s": "Ending and changes"
+   },
+   {
+    "t": "p",
+    "s": "You can stop at any time and delete your data in Settings. We may change or end the service, and will give notice in the app where we can. If we change these terms in an important way, we will tell you in the app."
+   },
+   {
+    "t": "h",
+    "s": "Law"
+   },
+   {
+    "t": "p",
+    "s": "These terms follow the laws of [governing law], without taking away protections you have where you live."
+   },
+   {
+    "t": "p",
+    "s": "Questions: [support email]"
+   }
+  ]
+ },
+ "acceptable-use": {
+  "title": "Content rules",
+  "blocks": [
+   {
+    "t": "p",
+    "s": "Last updated: 26 December 2026"
+   },
+   {
+    "t": "p",
+    "s": "You can add your own names to The Podcast Game: friends, teachers, your dog. Keep it kind. Do not use nicknames, decks or rooms for:"
+   },
+   {
+    "t": "li",
+    "s": "Harassing, humiliating or threatening anyone"
+   },
+   {
+    "t": "li",
+    "s": "Hate based on race, ethnicity, religion, disability, sex, gender identity, sexual orientation or similar"
+   },
+   {
+    "t": "li",
+    "s": "Sexual content, and anything sexual involving minors"
+   },
+   {
+    "t": "li",
+    "s": "Private information such as addresses, phone numbers or ID numbers"
+   },
+   {
+    "t": "li",
+    "s": "Promoting violence, self-harm or crime"
+   },
+   {
+    "t": "li",
+    "s": "Pretending to be someone else in order to deceive"
+   },
+   {
+    "t": "li",
+    "s": "Content you have no right to share, or spam"
+   },
+   {
+    "t": "h",
+    "s": "Report something"
+   },
+   {
+    "t": "li",
+    "s": "**A player:** open the menu next to their name in the room, then Report player. You can also block them, which hides their nickname on your phone. The host can remove them."
+   },
+   {
+    "t": "li",
+    "s": "**A card:** choose Report this card once it has been guessed."
+   },
+   {
+    "t": "li",
+    "s": "**A shared deck:** choose Report before you add it."
+   },
+   {
+    "t": "li",
+    "s": "**An ad:** tap Report on the ad."
+   },
+   {
+    "t": "li",
+    "s": "**Anything else:** write to [support email]."
+   },
+   {
+    "t": "p",
+    "s": "You do not need to give your name."
+   },
+   {
+    "t": "h",
+    "s": "What we do"
+   },
+   {
+    "t": "p",
+    "s": "We aim to look at reports within 24 hours. We may remove content, hide a shared deck or block access to online play. A deck reported by several people is hidden until we check it. We report sexual content involving minors to the authorities."
+   },
+   {
+    "t": "p",
+    "s": "If you think we made a mistake, write to [support email] and a person will look again."
+   }
+  ]
+ },
+ "copyright": {
+  "title": "Copyright and other rights",
+  "blocks": [
+   {
+    "t": "p",
+    "s": "Last updated: 26 December 2026"
+   },
+   {
+    "t": "p",
+    "s": "If you believe something in The Podcast Game infringes your copyright, trademark, privacy or publicity rights, write to [support email] with the subject \"Rights complaint\". Please include:"
+   },
+   {
+    "t": "li",
+    "s": "Who you are, and whether you act for someone else"
+   },
+   {
+    "t": "li",
+    "s": "The work or right concerned"
+   },
+   {
+    "t": "li",
+    "s": "Exactly what in the app you object to: the name on the card, the picture, or the deck code"
+   },
+   {
+    "t": "li",
+    "s": "How we can reach you"
+   },
+   {
+    "t": "li",
+    "s": "A statement that you believe in good faith that the use is not allowed"
+   },
+   {
+    "t": "li",
+    "s": "A statement that your notice is accurate and, for copyright, that under penalty of perjury you are the owner or may act for the owner"
+   },
+   {
+    "t": "li",
+    "s": "Your signature (typing your name is enough)"
+   },
+   {
+    "t": "p",
+    "s": "We look at every complaint and remove or correct content where appropriate. If your shared deck was removed by mistake, you can reply with your reasons and we will review it. Repeat infringers lose access to deck sharing."
+   },
+   {
+    "t": "p",
+    "s": "Knowingly false claims can have legal consequences."
+   }
+  ]
+ },
+ "advertising": {
+  "title": "How ads work",
+  "blocks": [
+   {
+    "t": "p",
+    "s": "Last updated: 26 December 2026"
+   },
+   {
+    "t": "p",
+    "s": "The Podcast Game is free because of ads. We keep them out of the way:"
+   },
+   {
+    "t": "li",
+    "s": "They appear only between things: while you wait in a lobby or after a game."
+   },
+   {
+    "t": "li",
+    "s": "They never appear while your card is showing, during the countdown or in a round."
+   },
+   {
+    "t": "li",
+    "s": "They do not play in the background."
+   },
+   {
+    "t": "li",
+    "s": "Every ad can be closed. Our own sponsor ads last at most 30 seconds and can be skipped after 5 seconds or sooner."
+   },
+   {
+    "t": "li",
+    "s": "There is a limit on how many you see in a day."
+   },
+   {
+    "t": "li",
+    "s": "If an ad does not load, the game carries on."
+   },
+   {
+    "t": "li",
+    "s": "With Premium they are gone, except optional ones you choose to watch for a reward."
+   },
+   {
+    "t": "p",
+    "s": "Ads are labelled **Advertisement**. Sponsors do not influence who appears on the cards. Ads from Google are non-personalized: see the [Privacy Policy](/privacy)."
+   },
+   {
+    "t": "h",
+    "s": "Seen a bad ad?"
+   },
+   {
+    "t": "p",
+    "s": "Tap **Report** on a sponsor ad. For a Google ad, use the small mark in its corner, or write to [support email] with a screenshot."
+   },
+   {
+    "t": "h",
+    "s": "For sponsors"
+   },
+   {
+    "t": "p",
+    "s": "We review every campaign before it runs. It must be suitable for a general audience aged 13 and over, truthful, and yours to use. We do not run ads for gambling, alcohol, tobacco, drugs, weapons, adult content, political campaigns or misleading health and money offers. No sound recording, tracking codes or scripts: only an image or a short video, and a link."
+   },
+   {
+    "t": "p",
+    "s": "Write to [support email]."
+   }
+  ]
+ },
+ "support": {
+  "title": "Help",
+  "blocks": [
+   {
+    "t": "p",
+    "s": "Write to [support email]. We read every message."
+   },
+   {
+    "t": "h",
+    "s": "How do I play?"
+   },
+   {
+    "t": "p",
+    "s": "Everyone gets a secret person. Tap **Reveal My Person**, hold the phone to your forehead with the screen facing out, and ask yes-or-no questions until you work out who you are."
+   },
+   {
+    "t": "h",
+    "s": "Do we need the internet?"
+   },
+   {
+    "t": "p",
+    "s": "Not for **Quick Play**. For **Create Room** and **Join Room**, each phone needs a connection. If yours drops during a round, a person you have already revealed stays available, and the app reconnects by itself."
+   },
+   {
+    "t": "h",
+    "s": "Can two people get the same person?"
+   },
+   {
+    "t": "p",
+    "s": "Not in a room: everyone is different. In Quick Play the phones do not talk to each other, so it can happen now and then. Use Skip if it does."
+   },
+   {
+    "t": "h",
+    "s": "How do friends join?"
+   },
+   {
+    "t": "p",
+    "s": "The host shares the link, the QR code or the six-character room code. iPhone and Android can play together. A room holds 2 to 20 players."
+   },
+   {
+    "t": "h",
+    "s": "What if the host leaves?"
+   },
+   {
+    "t": "p",
+    "s": "Another player becomes the host automatically after about 45 seconds. The host can also hand over from the player list."
+   },
+   {
+    "t": "h",
+    "s": "I closed the app during a game"
+   },
+   {
+    "t": "p",
+    "s": "Open it again and tap **Return**. Your person and score are still there."
+   },
+   {
+    "t": "h",
+    "s": "Can I add my own people?"
+   },
+   {
+    "t": "p",
+    "s": "Yes. Open **Custom Decks**, make a deck and paste a list of names, or import a .txt or .csv file. Decks stay on your phone unless you share one. Use **Back up all decks** before you change phones."
+   },
+   {
+    "t": "h",
+    "s": "The name is hard to read"
+   },
+   {
+    "t": "p",
+    "s": "Open **Card appearance** to change the font, size and colours. **High visibility** has the strongest contrast."
+   },
+   {
+    "t": "h",
+    "s": "I bought Premium and it is missing"
+   },
+   {
+    "t": "p",
+    "s": "Open **Premium**, then **Restore purchases**, using the same Apple or Google account. If you need a refund, ask [Apple](https://support.apple.com/118223) or [Google Play](https://support.google.com/googleplay/answer/2479637)."
+   },
+   {
+    "t": "h",
+    "s": "Does the game listen to us?"
+   },
+   {
+    "t": "p",
+    "s": "No. It never uses the microphone."
+   },
+   {
+    "t": "h",
+    "s": "A fact is wrong, or someone should not be in the game"
+   },
+   {
+    "t": "p",
+    "s": "Choose **Report this card** once it has been guessed, or write to us."
+   },
+   {
+    "t": "h",
+    "s": "How do I delete my data?"
+   },
+   {
+    "t": "p",
+    "s": "Open **Settings, Delete my data**. More in the [Privacy Policy](/privacy)."
+   }
+  ]
+ }
+}

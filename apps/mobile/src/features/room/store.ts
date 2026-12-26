@@ -22,6 +22,9 @@ interface RoomStore {
   /** Only filled after "Reveal My Person". Kept in memory, never on disk. */
   mine: MyIdentity | null;
   clockOffset: number;
+  /** Players this phone has blocked. Their nicknames are never shown here. */
+  blocked: string[];
+  block: (playerId: string) => void;
   create: (nickname: string, rules: Rules, sel: ContentSelection) => Promise<void>;
   join: (code: string, nickname: string) => Promise<void>;
   resume: () => Promise<void>;
@@ -45,6 +48,8 @@ let again = false;
 let failures = 0;
 
 const FATAL = new Set(['REMOVED', 'ROOM_ENDED', 'ROOM_NOT_FOUND', 'NOT_IN_ROOM']);
+
+const mask = (r: RoomState, blocked: readonly string[]): RoomState => (blocked.length ? { ...r, players: r.players.map((p) => (blocked.includes(p.id) ? { ...p, nickname: 'Blocked player' } : p)) } : r);
 
 function deckCards(sel: ContentSelection, decks: readonly Deck[]) {
   return sel.deckIds.flatMap((id) => decks.find((d) => d.id === id)?.cards ?? []).map(({ name, difficulty, hint }) => ({ name, difficulty, hint: hint ?? '' })).slice(0, 2000);
@@ -74,8 +79,9 @@ export const useRoom = create<RoomStore>()(
       };
 
       /** Accepts a snapshot unless a newer one has already arrived. */
-      const apply = (next: RoomState) => {
+      const apply = (raw: RoomState) => {
         const prev = get().room;
+        const next = mask(raw, get().blocked);
         if (prev && prev.id === next.id && next.version < prev.version) return;
         failures = 0;
         const mine = get().mine;
@@ -139,7 +145,8 @@ export const useRoom = create<RoomStore>()(
       });
 
       return {
-        room: null, last: null, link: 'live', notice: null, mine: null, clockOffset: 0,
+        room: null, last: null, link: 'live', notice: null, mine: null, clockOffset: 0, blocked: [],
+        block: (id) => { const blocked = [...get().blocked, id].slice(-200); const r = get().room; set({ blocked, room: r && mask(r, blocked) }); },
         create: async (nickname, rules, sel) => {
           stop();
           const cards = deckCards(sel, useDecks.getState().decks);
@@ -226,6 +233,6 @@ export const useRoom = create<RoomStore>()(
         clearNotice: () => set({ notice: null }),
       };
     },
-    { name: `${PREFIX}room`, storage: jsonStorage, partialize: (s) => ({ last: s.last }) },
+    { name: `${PREFIX}room`, storage: jsonStorage, partialize: (s) => ({ last: s.last, blocked: s.blocked }) },
   ),
 );
