@@ -193,3 +193,24 @@ test('all data can be deleted, and every page opens', async ({ browser }) => {
     await expect(p.text(words), path).toBeVisible();
   }
 });
+
+test('players can block and report each other, and report a card', async ({ browser }) => {
+  const [host, bob] = (await party(browser, ['Host', 'Rude Bob'])) as [Phone, Phone];
+  await host.tap('Options for Rude Bob');
+  await host.tap('Report player');
+  await host.page.getByRole('radio', { name: 'Offensive' }).click();
+  await host.tap('Send report');
+  await expect(host.text('Thank you. We will review this.')).toBeVisible();
+  await host.tap('Options for Rude Bob');
+  await host.tap('Block');
+  await host.tap('Block');
+  await expect(host.id('player-Blocked player')).toBeVisible();
+  await expect(host.page.locator('body')).not.toContainText('Rude Bob');
+  await host.id('start').click();
+  await bob.reveal();
+  await bob.id('correct').click();
+  await bob.tap('Report this card');
+  await bob.page.getByRole('radio', { name: 'Misleading' }).click();
+  await bob.tap('Send report');
+  await expect(bob.text('Thank you. We will review this.')).toBeVisible();
+});
