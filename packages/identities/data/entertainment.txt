@@ -1,0 +1,712 @@
+# Actors, TV personalities, comedians and reality TV
+
+@ actors, movie_stars
+Tom Hanks | e |  | 1990,2000 | Star of Forrest Gump, Cast Away and Saving Private Ryan
+Tom Cruise | e |  | 1980,1990,2000,2010 | Top Gun and Mission: Impossible star who does his own stunts
+Will Smith | e |  | 1990,2000 | Fresh Prince of Bel-Air lead who starred in Men in Black
+Leonardo DiCaprio | e |  | 1990,2000,2010 | Titanic lead who won an Oscar for The Revenant
+Brad Pitt | e |  | 1990,2000,2010 | Fight Club, Ocean's Eleven and Troy leading man
+George Clooney | e |  | 1990,2000 | ER doctor turned Ocean's Eleven leading man
+Johnny Depp | e |  | 1990,2000 | Pirates of the Caribbean and Edward Scissorhands star
+Robert Downey Jr. | e |  | 2000,2010 | Played Iron Man and won an Oscar for Oppenheimer
+Chris Hemsworth | e |  | 2010 | Australian who plays Marvel's Thor
+Chris Evans | e |  | 2010 | Played Captain America in the Marvel movies
+Chris Pratt | e |  | 2010,2020 | Guardians of the Galaxy and Jurassic World leading man
+Chris Pine | m |  | 2010 | Captain Kirk in the rebooted Star Trek films
+Scarlett Johansson | e |  | 2000,2010 | Played Black Widow in the Marvel movies
+Mark Ruffalo | m |  | 2010 | Played the Hulk starting with The Avengers
+Jeremy Renner | m |  | 2010 | Hawkeye in the Avengers movies and Hurt Locker lead
+Dwayne Johnson | e | combat | 2000,2010 | Wrestler turned Jumanji and Fast & Furious star
+Vin Diesel | e |  | 2000,2010 | Dominic Toretto in the Fast & Furious films
+Paul Walker | e |  | 2000,2010 | Played Brian O'Conner in the Fast & Furious films
+Michelle Rodriguez | m |  | 2000,2010 | Plays Letty in the Fast & Furious films
+Jason Statham | e |  | 2000,2010 | British action star of The Transporter and The Meg
+Arnold Schwarzenegger | e | public_figures | 1980,1990 | Bodybuilder, Terminator star and former California governor
+Sylvester Stallone | e |  | 1970,1980 | Wrote and starred in Rocky and played Rambo
+Bruce Willis | e |  | 1980,1990 | Die Hard hero who also starred in The Sixth Sense
+Harrison Ford | e |  | 1970,1980,1990 | Played both Han Solo and Indiana Jones
+Keanu Reeves | e |  | 1990,2000,2010 | Star of The Matrix, Speed and John Wick
+Morgan Freeman | e |  | 1990,2000 | Deep-voiced Shawshank Redemption and Bruce Almighty actor
+Samuel L. Jackson | e |  | 1990,2000,2010 | Pulp Fiction hitman who later played Nick Fury
+Denzel Washington | e |  | 1990,2000 | Oscar winner for Glory and Training Day
+Jamie Foxx | e | comedians | 2000,2010 | Won an Oscar for playing Ray Charles
+Eddie Murphy | e | comedians | 1980,1990,2000 | Beverly Hills Cop star and voice of Donkey
+Jim Carrey | e | comedians | 1990,2000 | Rubber-faced star of The Mask and Ace Ventura
+Adam Sandler | e | comedians | 1990,2000,2010 | Happy Gilmore and Billy Madison funnyman
+Ben Stiller | e | comedians | 1990,2000 | Zoolander and Night at the Museum star
+Owen Wilson | e |  | 2000 | Wedding Crashers star and voice of Lightning McQueen
+Vince Vaughn | e | comedians | 2000 | Fast-talking star of Wedding Crashers and Dodgeball
+Will Ferrell | e | comedians | 2000 | Star of Elf, Anchorman and Step Brothers
+Jack Black | e | comedians | 2000,2010,2020 | School of Rock star and voice of Kung Fu Panda
+Kevin Hart | e | comedians | 2010 | Short stand-up star of Ride Along and Jumanji
+Ryan Reynolds | e |  | 2000,2010,2020 | Canadian who plays Deadpool and co-owns Wrexham soccer club
+Hugh Jackman | e |  | 2000,2010 | Australian who plays Wolverine and The Greatest Showman
+Matt Damon | e |  | 1990,2000,2010 | Good Will Hunting co-writer who played Jason Bourne
+Ben Affleck | e |  | 1990,2000,2010 | Boston-raised Argo director who played Batman
+Mark Wahlberg | e |  | 1990,2000,2010 | Former rapper who starred in Ted and The Departed
+Matthew McConaughey | e |  | 1990,2000,2010 | Texan Oscar winner for Dallas Buyers Club
+Christian Bale | m |  | 2000,2010 | Played Batman in The Dark Knight trilogy
+Heath Ledger | e |  | 2000 | Australian who won a posthumous Oscar as the Joker
+Joaquin Phoenix | m |  | 2000,2010 | Joker and Gladiator actor who played Johnny Cash
+Russell Crowe | m |  | 2000 | Gladiator and A Beautiful Mind star
+Mel Gibson | m |  | 1980,1990 | Braveheart director and star who played Mad Max
+Nicolas Cage | e |  | 1990,2000 | National Treasure, Face/Off and Con Air star
+John Travolta | e |  | 1970,1990 | Danced through Grease and Saturday Night Fever
+Robin Williams | e | comedians | 1980,1990 | Mrs. Doubtfire star and voice of Aladdin's Genie
+Bill Murray | e | comedians | 1980,1990 | Ghostbusters and Groundhog Day star
+Michael J. Fox | e |  | 1980 | Marty McFly in Back to the Future
+Al Pacino | e |  | 1970,1980 | Scarface and The Godfather star
+Robert De Niro | e |  | 1970,1980,1990 | Taxi Driver, Goodfellas and Meet the Parents star
+Joe Pesci | m |  | 1990 | Goodfellas gangster and Home Alone burglar
+Jack Nicholson | e |  | 1970,1980,1990 | Star of The Shining and longtime Lakers courtside fan
+Dustin Hoffman | m |  | 1960,1970,1980 | Star of The Graduate, Tootsie and Rain Man
+Clint Eastwood | e |  | 1960,1970,1980,1990 | Dirty Harry star, Western icon and Oscar-winning director
+Robert Redford | m |  | 1960,1970 | The Sundance Kid and founder of the Sundance festival
+Paul Newman | m |  | 1950,1960,1970 | Cool Hand Luke star with a salad dressing brand
+Sean Connery | m |  | 1960,1980 | Scottish actor who was the first film James Bond
+Pierce Brosnan | m |  | 1990 | Irish actor who played James Bond in GoldenEye
+Roger Moore | h |  | 1970,1980 | Played James Bond in seven films
+Daniel Craig | e |  | 2000,2010 | Casino Royale's James Bond and Knives Out detective
+Idris Elba | m |  | 2010 | British star of Luther and The Wire
+Benedict Cumberbatch | m |  | 2010 | British actor who plays Doctor Strange and Sherlock Holmes
+Tom Holland | e |  | 2010,2020 | British actor who plays Marvel's Spider-Man
+Tobey Maguire | e |  | 2000 | First Spider-Man of the 2000s film trilogy
+Andrew Garfield | m |  | 2010 | British-American star of The Amazing Spider-Man
+Zendaya | e |  | 2010,2020 | Euphoria, Dune and Spider-Man star from Disney Channel
+Timothée Chalamet | e |  | 2010,2020 | Star of Dune and Wonka who played Bob Dylan
+Margot Robbie | e |  | 2010,2020 | Australian who played Barbie and Harley Quinn
+Ryan Gosling | e |  | 2000,2010,2020 | Canadian star of The Notebook who played Ken
+Emma Stone | e |  | 2010,2020 | La La Land and Poor Things Oscar winner
+Jennifer Lawrence | e |  | 2010 | Played Katniss Everdeen in The Hunger Games
+Josh Hutcherson | m |  | 2010 | Played Peeta in The Hunger Games
+Liam Hemsworth | h |  | 2010 | Gale in The Hunger Games, from an Australian acting family
+Julia Roberts | e |  | 1990,2000 | Pretty Woman and Erin Brockovich star
+Sandra Bullock | e |  | 1990,2000,2010 | Star of Speed, Miss Congeniality and The Blind Side
+Angelina Jolie | e |  | 2000,2010 | Tomb Raider and Maleficent star and humanitarian
+Meryl Streep | e |  | 1980,2000 | The Devil Wears Prada star with record-setting Oscar nominations
+Anne Hathaway | e |  | 2000,2010 | Princess Diaries and Les Misérables star
+Natalie Portman | e |  | 1990,2000,2010 | Black Swan Oscar winner who played Padmé Amidala
+Reese Witherspoon | e |  | 2000,2010 | Legally Blonde star who runs a popular book club
+Cameron Diaz | e |  | 1990,2000 | Voice of Princess Fiona and Charlie's Angels star
+Drew Barrymore | e | tv_personalities | 1980,1990,2000,2020 | E.T. child star turned daytime talk show host
+Lucy Liu | m |  | 1990,2000 | Charlie's Angels and Kill Bill star
+Jennifer Aniston | e |  | 1990,2000,2010 | Played Rachel Green on Friends
+Halle Berry | e |  | 2000 | Catwoman and X-Men's Storm, Oscar winner for Monster's Ball
+Viola Davis | e |  | 2010,2020 | How to Get Away with Murder star and EGOT winner
+Octavia Spencer | m |  | 2010 | Oscar winner for The Help and Hidden Figures star
+Taraji P. Henson | m |  | 2010 | Cookie on Empire and Hidden Figures lead
+Lupita Nyong'o | m |  | 2010 | 12 Years a Slave Oscar winner and Us star
+Whoopi Goldberg | e | comedians, tv_personalities | 1980,1990,2000 | Sister Act star and longtime moderator of The View
+Queen Latifah | e | rappers | 1990,2000 | Rapper turned Chicago and The Equalizer star
+Jada Pinkett Smith | m | tv_personalities | 1990,2000,2010 | The Matrix sequels actress who hosted Red Table Talk
+Angela Bassett | m |  | 1990,2010 | Played Tina Turner and Black Panther's Queen Ramonda
+Chadwick Boseman | e |  | 2010 | Played Black Panther, Jackie Robinson and James Brown
+Michael B. Jordan | e |  | 2010,2020 | Star of Creed, Sinners and villain Killmonger
+Letitia Wright | h |  | 2010,2020 | Guyanese-British actress who plays Shuri in Black Panther
+Anthony Mackie | m |  | 2010,2020 | Marvel's Falcon who took up Captain America's shield
+Sebastian Stan | h |  | 2010 | Romanian-American who plays Marvel's Winter Soldier
+Paul Rudd | e |  | 1990,2000,2010 | Clueless star who plays Ant-Man
+Elizabeth Olsen | m |  | 2010,2020 | WandaVision star with famous twin sisters
+Brie Larson | m |  | 2010 | Captain Marvel star and Oscar winner for Room
+Gal Gadot | e |  | 2010 | Israeli star who plays Wonder Woman
+Jason Momoa | e |  | 2010,2020 | Long-haired Hawaiian who plays Aquaman
+Henry Cavill | m |  | 2010 | British Superman who also starred in The Witcher
+Amy Adams | m |  | 2000,2010 | Enchanted princess who also played Lois Lane
+Robert Pattinson | e |  | 2000,2020 | Twilight's Edward Cullen who later played Batman
+Kristen Stewart | e |  | 2000,2010 | Played Bella Swan in Twilight
+Taylor Lautner | e |  | 2000,2010 | Played werewolf Jacob Black in Twilight
+Daniel Radcliffe | e |  | 2000 | Played Harry Potter in all eight films
+Emma Watson | e |  | 2000,2010 | Hermione Granger who later played Disney's Belle
+Rupert Grint | m |  | 2000 | Played Ron Weasley in the Harry Potter films
+Alan Rickman | m |  | 1980,2000 | Played Severus Snape and Die Hard's Hans Gruber
+Maggie Smith | m |  | 1960,2000,2010 | Professor McGonagall and Downton Abbey's Dowager Countess
+Helena Bonham Carter | h |  | 1990,2000,2010 | Bellatrix Lestrange actress and frequent Tim Burton star
+Ralph Fiennes | h |  | 1990,2000 | Schindler's List actor who played Lord Voldemort
+Gary Oldman | m |  | 1990,2000,2010 | Sirius Black actor who won an Oscar playing Churchill
+Ian McKellen | m |  | 2000 | English actor who played Gandalf and Magneto
+Patrick Stewart | m |  | 1980,1990,2000 | Captain Picard and X-Men's Professor X
+Orlando Bloom | m |  | 2000 | Played Legolas and Pirates of the Caribbean's Will Turner
+Keira Knightley | m |  | 2000 | English star of Pirates of the Caribbean and Atonement
+Elijah Wood | m |  | 2000 | Played Frodo in The Lord of the Rings
+Viggo Mortensen | h |  | 2000 | Played Aragorn in The Lord of the Rings
+Cate Blanchett | m |  | 2000,2010 | Australian star of Tár who played elf Galadriel
+Nicole Kidman | e |  | 1990,2000,2010 | Tall Australian star of Moulin Rouge! and The Hours
+Naomi Watts | h |  | 2000 | Star of The Ring and the 2005 King Kong
+Charlize Theron | m |  | 2000,2010 | South African Oscar winner who played Furiosa
+Mark Hamill | e |  | 1970,1980 | Luke Skywalker actor who also voiced the Joker
+Carrie Fisher | m |  | 1970,1980 | Played Princess Leia in Star Wars
+James Earl Jones | m |  | 1970,1980,1990 | Voice of Darth Vader and Mufasa
+Ewan McGregor | m |  | 1990,2000 | Scottish actor who played Obi-Wan Kenobi
+Hayden Christensen | h |  | 2000 | Canadian who played Anakin Skywalker
+Liam Neeson | e |  | 1990,2000,2010 | Irish star of Taken and Schindler's List
+Pedro Pascal | e |  | 2010,2020 | The Mandalorian and The Last of Us star
+Daisy Ridley | h |  | 2010 | English actress who played Rey in Star Wars
+Adam Driver | m |  | 2010,2020 | Former Marine who played Kylo Ren
+John Boyega | h |  | 2010 | British actor who played Finn in Star Wars
+Oscar Isaac | h |  | 2010,2020 | Star Wars pilot Poe Dameron and Moon Knight star
+Jamie Lee Curtis | e |  | 1970,1980,2020 | Halloween scream queen and Freaky Friday mom
+Lindsay Lohan | e |  | 2000 | Star of Mean Girls and The Parent Trap
+Rachel McAdams | m |  | 2000 | Played Regina George and starred in The Notebook
+Amanda Seyfried | h |  | 2000,2010 | Mean Girls and Mamma Mia! actress
+Megan Fox | e |  | 2000 | Breakout star of the first Transformers movie
+Jessica Alba | m | entrepreneurs | 2000 | Fantastic Four star who founded The Honest Company
+Kate Winslet | e |  | 1990,2000 | Played Rose in Titanic
+Kate Hudson | m |  | 2000 | How to Lose a Guy in 10 Days star
+Goldie Hawn | m |  | 1960,1970,1980 | Private Benjamin star whose daughter is Kate Hudson
+Kurt Russell | m |  | 1980,1990 | Star of Escape from New York and Tombstone
+Jennifer Garner | m |  | 2000 | Alias and 13 Going on 30 star
+Hilary Swank | h |  | 1990,2000 | Million Dollar Baby and Boys Don't Cry Oscar winner
+Renée Zellweger | m |  | 1990,2000 | Bridget Jones star who also played Judy Garland
+Catherine Zeta-Jones | m |  | 1990,2000 | Welsh star of The Mask of Zorro and Chicago
+Antonio Banderas | m |  | 1990,2000 | Spanish star of Zorro and voice of Puss in Boots
+Penélope Cruz | m |  | 2000 | Spanish Oscar winner for Vicky Cristina Barcelona
+Salma Hayek | m |  | 1990,2000 | Mexican-born star who played Frida Kahlo
+Javier Bardem | h |  | 2000,2010 | Spanish villain of No Country for Old Men
+Michael Douglas | m |  | 1980,1990 | Wall Street and Fatal Attraction star
+Kirk Douglas | h |  | 1950,1960 | Star of Spartacus with a famous chin dimple
+Michael Caine | m |  | 1960,1980,2000 | Cockney actor who played Alfred in The Dark Knight
+Anthony Hopkins | m |  | 1990 | Welsh actor who played Hannibal Lecter
+Jodie Foster | m |  | 1970,1990 | The Silence of the Lambs and Contact star
+Sigourney Weaver | m |  | 1980 | Played Ripley in Alien and scientist Grace in Avatar
+Zoe Saldaña | m |  | 2000,2010,2020 | Plays Gamora in Guardians and Neytiri in Avatar
+Sam Worthington | h |  | 2000,2020 | Australian who plays Jake Sully in Avatar
+Jeff Goldblum | e |  | 1980,1990 | Quirky star of Jurassic Park and The Fly
+Laura Dern | h |  | 1990,2010 | Jurassic Park's Dr. Ellie Sattler
+Sam Neill | h |  | 1990 | New Zealander who played Jurassic Park's Dr. Alan Grant
+Bryce Dallas Howard | h |  | 2010 | Jurassic World star with a famous director father
+Sally Field | m |  | 1970,1980,1990 | Norma Rae star who played Forrest Gump's mother
+Diane Keaton | m |  | 1970,1990,2000 | Annie Hall star known for hats and menswear
+Susan Sarandon | h |  | 1980,1990 | Star of Thelma & Louise and Stepmom
+Geena Davis | h |  | 1980,1990 | A League of Their Own and Beetlejuice star
+Glenn Close | m |  | 1980,1990 | Fatal Attraction star who played Cruella de Vil
+Demi Moore | m |  | 1980,1990,2020 | Ghost and The Substance star
+Patrick Swayze | e |  | 1980,1990 | Dirty Dancing and Ghost star
+Michelle Pfeiffer | m |  | 1980,1990 | Scarface star who played Catwoman in Batman Returns
+Meg Ryan | m |  | 1980,1990 | When Harry Met Sally and Sleepless in Seattle star
+Billy Crystal | m | comedians | 1980,1990 | Frequent Oscars host and voice of Mike Wazowski
+Winona Ryder | m |  | 1980,1990,2010 | Beetlejuice and Stranger Things star
+Uma Thurman | m |  | 1990,2000 | Kill Bill and Pulp Fiction star
+Kevin Bacon | m |  | 1980,1990 | Footloose star linked to a six degrees game
+Kevin Costner | e |  | 1980,1990,2010 | Yellowstone and Dances with Wolves star
+Tommy Lee Jones | m |  | 1990,2000 | Craggy-faced Agent K in Men in Black
+Danny DeVito | e | comedians | 1980,1990,2000 | Short star of Taxi, Matilda and Always Sunny
+Danny Glover | m |  | 1980,1990 | Played Murtaugh in the Lethal Weapon films
+Danny Trejo | e |  | 1990,2000,2010 | Tattooed star of Machete who runs a taco chain
+Willem Dafoe | m |  | 1980,2000,2010 | Played the Green Goblin in Spider-Man
+Steve Buscemi | m |  | 1990,2000,2010 | Fargo actor and former New York firefighter
+John Goodman | m |  | 1980,1990 | Roseanne's TV husband and voice of Sulley
+Jeff Bridges | m |  | 1970,1990,2000 | The Dude in The Big Lebowski
+Woody Harrelson | m |  | 1980,1990,2010 | Cheers bartender and Hunger Games mentor Haymitch
+Wesley Snipes | m |  | 1990 | Blade and White Men Can't Jump star
+Laurence Fishburne | h |  | 1990 | Played Morpheus in The Matrix
+Forest Whitaker | h |  | 2000 | Oscar winner for The Last King of Scotland
+Don Cheadle | m |  | 2000,2010 | Hotel Rwanda star and Marvel's War Machine
+Mahershala Ali | h |  | 2010 | Oscar winner for Moonlight and Green Book
+Cillian Murphy | m |  | 2010,2020 | Irish star of Peaky Blinders and Oppenheimer
+Florence Pugh | m |  | 2010,2020 | English star of Little Women and Midsommar
+Anya Taylor-Joy | h |  | 2020 | The Queen's Gambit star with striking wide eyes
+Emily Blunt | m |  | 2000,2010,2020 | A Quiet Place star who played Mary Poppins
+Saoirse Ronan | h |  | 2010 | Irish star of Lady Bird and Brooklyn
+Austin Butler | m |  | 2020 | Played Elvis Presley in a 2022 film
+Glen Powell | m |  | 2020 | Star of Twisters and Anyone But You
+Sydney Sweeney | e |  | 2020 | Euphoria and Anyone But You star
+Channing Tatum | e |  | 2000,2010 | Magic Mike and 21 Jump Street star
+Zac Efron | e |  | 2000,2010 | Troy Bolton in High School Musical
+Bradley Cooper | e |  | 2000,2010 | The Hangover star who directed A Star Is Born
+Zach Galifianakis | m | comedians | 2000,2010 | Bearded Hangover star who hosts Between Two Ferns
+Jake Gyllenhaal | m |  | 2000,2010 | Donnie Darko and Nightcrawler star
+Colin Farrell | m |  | 2000,2020 | Irish actor who played Batman's enemy The Penguin
+Colin Firth | m |  | 1990,2000,2010 | The King's Speech star and TV's Mr. Darcy
+Hugh Grant | m |  | 1990,2000 | British romantic comedy star of Notting Hill
+Jude Law | h |  | 2000 | English star who played Watson and young Dumbledore
+Rami Malek | h |  | 2010 | Oscar winner for playing Freddie Mercury
+Jackie Chan | e | combat | 1990,2000 | Hong Kong martial arts star of Rush Hour
+Jet Li | m | combat | 1990,2000 | Chinese martial artist who starred in Romeo Must Die
+Bruce Lee | e | combat | 1970 | Martial arts legend who starred in Enter the Dragon
+Chuck Norris | e | combat | 1980,1990 | Martial artist who starred in Walker, Texas Ranger
+Jean-Claude Van Damme | m | combat | 1980,1990 | Belgian action star famous for splits
+Michelle Yeoh | m |  | 2000,2020 | Everything Everywhere All at Once Oscar winner
+Ke Huy Quan | h |  | 1980,2020 | Goonies kid who later won an Oscar
+Brendan Fraser | e |  | 1990,2000,2020 | The Mummy and George of the Jungle star
+Macaulay Culkin | e |  | 1990 | Child star who played Home Alone's Kevin
+John Cusack | h |  | 1980,1990 | Held up a boombox in Say Anything
+Matthew Broderick | m |  | 1980 | Played Ferris Bueller and voiced adult Simba
+Molly Ringwald | m |  | 1980 | Sixteen Candles and Breakfast Club star
+Ralph Macchio | m |  | 1980,2010 | Original Karate Kid who returned in Cobra Kai
+Val Kilmer | h |  | 1980,1990 | Iceman in Top Gun and Batman Forever star
+Dolph Lundgren | h |  | 1980 | Swedish actor who played boxer Ivan Drago
+Mr. T | e | tv_personalities | 1980 | Mohawked, gold-chained star of The A-Team
+Julie Andrews | e |  | 1960,2000 | Starred in Mary Poppins and The Sound of Music
+Dick Van Dyke | m | comedians | 1960 | Chimney sweep Bert in Mary Poppins and sitcom star
+Audrey Hepburn | e |  | 1950,1960 | Elegant star of Breakfast at Tiffany's
+Marilyn Monroe | e |  | 1950 | Blonde bombshell of Some Like It Hot
+Elizabeth Taylor | m |  | 1950,1960 | Violet-eyed Cleopatra star who married eight times
+Grace Kelly | m | public_figures | 1950 | Hitchcock star who became Princess of Monaco
+James Dean | m |  | 1950 | Rebel Without a Cause star who died in 1955
+Marlon Brando | m |  | 1950,1970 | Played Vito Corleone in The Godfather
+John Wayne | e |  | 1950,1960 | Western star nicknamed the Duke
+Humphrey Bogart | h |  | 1950 | Casablanca's leading man
+Charlie Chaplin | e | comedians |  | Silent film star who played the Tramp
+Judy Garland | e |  | 1950 | Played Dorothy in The Wizard of Oz
+Clark Gable | h |  |  | Played Rhett Butler in Gone with the Wind
+Cary Grant | h |  | 1950 | Debonair star of North by Northwest
+Jimmy Stewart | m |  | 1950 | Starred in It's a Wonderful Life and Vertigo
+Fred Astaire | h |  | 1950 | Top Hat dancer often paired with Ginger Rogers
+Gene Kelly | h |  | 1950 | Danced in the famous Singin' in the Rain scene
+Shirley Temple | e |  |  | Curly-haired child star with a drink named after her
+Katharine Hepburn | m |  | 1950,1960 | Won a record four acting Oscars
+Bette Davis | h |  | 1950,1960 | All About Eve star with famous eyes
+Sidney Poitier | m |  | 1950,1960 | First Black man to win the Best Actor Oscar
+Sophia Loren | h |  | 1950,1960 | Italian screen icon who won an Oscar for Two Women
+Burt Reynolds | m |  | 1970,1980 | Mustached star of Smokey and the Bandit
+Christopher Walken | m |  | 1970,1990,2000 | Actor with odd speech pattern and cowbell sketch fame
+Christopher Reeve | m |  | 1970,1980 | Played Superman in the 1978 film
+Christopher Lloyd | m |  | 1980,1990 | Played Doc Brown in Back to the Future
+Christopher Lee | h |  | 1950,1960,2000 | Played Dracula, Saruman and Count Dooku
+Tilda Swinton | h |  | 2000,2010 | Played the White Witch in Narnia
+Benicio del Toro | h |  | 2000,2010 | Puerto Rican star of Traffic and Sicario
+John C. Reilly | m | comedians | 2000 | Will Ferrell's Step Brothers co-star
+Seth Rogen | e | comedians | 2000,2010 | Knocked Up and Superbad star with a distinctive laugh
+Jonah Hill | e | comedians | 2000,2010 | Superbad and Moneyball star
+Michael Cera | m |  | 2000,2020 | Awkward star of Superbad and Juno
+Elliot Page | m |  | 2000,2010 | Canadian star of Juno and The Umbrella Academy
+Dakota Johnson | h |  | 2010 | Star of the Fifty Shades movies
+Jenna Ortega | e |  | 2020 | Plays Wednesday Addams on Netflix
+Ana de Armas | m |  | 2010,2020 | Cuban star of Knives Out who played Marilyn Monroe
+Jacob Elordi | m |  | 2020 | Tall Australian from Euphoria and Saltburn
+Paul Mescal | h |  | 2020 | Irish star of Normal People and Gladiator II
+Barry Keoghan | h |  | 2020 | Irish star of Saltburn and The Banshees of Inisherin
+Tyler Perry | e | comedians, entrepreneurs | 2000,2010 | Creator of Madea who owns an Atlanta film studio
+Tyrese Gibson | h |  | 2000,2010 | R&B singer who plays Roman in Fast & Furious
+Ariana DeBose | h |  | 2020 | West Side Story Oscar winner who hosted the Tonys
+Cynthia Erivo | m |  | 2020 | British singer who played Elphaba in Wicked
+Jonathan Bailey | h |  | 2020 | Bridgerton lead who played Fiyero in Wicked
+
+@ actors
+Matthew Perry | e |  | 1990,2000 | Played Chandler Bing on Friends
+Courteney Cox | e |  | 1990,2000 | Played Monica on Friends and starred in Scream
+Lisa Kudrow | e |  | 1990,2000 | Played Phoebe on Friends
+Matt LeBlanc | m |  | 1990,2000 | Played Joey on Friends
+David Schwimmer | m |  | 1990,2000 | Played Ross on Friends
+Neil Patrick Harris | e | tv_personalities | 1990,2000,2010 | Doogie Howser who later played Barney Stinson
+Jason Segel | m | comedians | 2000,2010 | How I Met Your Mother star who wrote The Muppets
+Jim Parsons | m |  | 2000,2010 | Played Sheldon Cooper on The Big Bang Theory
+Kaley Cuoco | m |  | 2000,2010 | Played Penny on The Big Bang Theory
+Mayim Bialik | h | tv_personalities | 1990,2010 | Blossom star and neuroscientist who hosted Jeopardy!
+Ashton Kutcher | e |  | 2000 | That '70s Show star who hosted Punk'd
+Mila Kunis | m |  | 2000,2010 | That '70s Show star who voices Meg Griffin
+Topher Grace | h |  | 2000 | Played Eric Forman on That '70s Show
+Bryan Cranston | m |  | 2000,2010 | Malcolm's TV dad who played Walter White
+Aaron Paul | m |  | 2000,2010 | Played Jesse Pinkman on Breaking Bad
+Bob Odenkirk | h | comedians | 2010 | Played lawyer Saul Goodman
+Frankie Muniz | h |  | 2000 | Malcolm in the Middle star who became a racecar driver
+Millie Bobby Brown | e |  | 2010,2020 | Played Eleven on Stranger Things
+David Harbour | m |  | 2010,2020 | Played Chief Hopper on Stranger Things
+Finn Wolfhard | m |  | 2010,2020 | Canadian who played Mike on Stranger Things
+Joe Keery | h |  | 2010,2020 | Played Steve Harrington and records music as Djo
+Kit Harington | m |  | 2010 | Played Jon Snow on Game of Thrones
+Emilia Clarke | m |  | 2010 | Played Daenerys on Game of Thrones
+Peter Dinklage | m |  | 2010 | Played Tyrion Lannister on Game of Thrones
+Sophie Turner | m |  | 2010 | Played Sansa Stark on Game of Thrones
+Maisie Williams | h |  | 2010 | Played Arya Stark on Game of Thrones
+Norman Reedus | h |  | 2010 | Played crossbow-wielding Daryl on The Walking Dead
+Andrew Lincoln | h |  | 2010 | British actor who played Rick on The Walking Dead
+Sarah Jessica Parker | e |  | 1990,2000 | Played Carrie Bradshaw on Sex and the City
+Kim Cattrall | h |  | 1990,2000 | Played Samantha on Sex and the City
+Cynthia Nixon | h |  | 1990,2000 | Sex and the City's Miranda who ran for governor
+Blake Lively | e |  | 2000,2010 | Gossip Girl's Serena and It Ends with Us star
+Leighton Meester | h |  | 2000 | Played Blair Waldorf on Gossip Girl
+Penn Badgley | h |  | 2000,2010 | Gossip Girl star who played the stalker on You
+Sarah Michelle Gellar | m |  | 1990 | Played Buffy the Vampire Slayer
+Alyssa Milano | m |  | 1980,1990 | Who's the Boss? and Charmed star
+Tiffani Thiessen | h |  | 1990 | Played Kelly on Saved by the Bell
+Mario Lopez | e | tv_personalities | 1990,2000 | Saved by the Bell's Slater turned TV host
+Mark-Paul Gosselaar | h |  | 1990 | Played Zack Morris on Saved by the Bell
+Tia Mowry | m |  | 1990 | Sister, Sister star with an identical twin
+Tamera Mowry | h | tv_personalities | 1990,2010 | Sister, Sister star who co-hosted The Real
+Raven-Symoné | m |  | 1990,2000 | Disney Channel star who played a teen psychic
+Hilary Duff | e | pop | 2000 | Played Lizzie McGuire on Disney Channel
+Selena Gomez | e | pop, social_media | 2000,2010,2020 | Wizards of Waverly Place star who founded Rare Beauty
+Miranda Cosgrove | e |  | 2000,2010 | Star of iCarly and voice of Margo
+Jennette McCurdy | m |  | 2000,2010 | iCarly's Sam who wrote a bestselling memoir
+Josh Peck | m | social_media | 2000 | Nickelodeon sitcom stepbrother of Drake Bell
+Victoria Justice | m |  | 2010 | Played Tori Vega on Victorious
+Cole Sprouse | m |  | 2000,2010 | Zack & Cody twin who played Jughead
+Dylan Sprouse | h |  | 2000 | Zack of The Suite Life of Zack & Cody
+Vanessa Hudgens | e |  | 2000 | Played Gabriella in High School Musical
+Ashley Tisdale | m |  | 2000 | Played Sharpay in High School Musical
+Bridgit Mendler | h |  | 2010 | Good Luck Charlie star who founded a space company
+Mary-Kate Olsen | m | entrepreneurs | 1990,2000 | Full House twin who co-founded fashion label The Row
+Ashley Olsen | m | entrepreneurs | 1990,2000 | Shared the role of Michelle Tanner with her twin
+John Stamos | e |  | 1980,1990 | Played Uncle Jesse on Full House
+Bob Saget | m | comedians, tv_personalities | 1980,1990 | Full House dad and America's Funniest Home Videos host
+Candace Cameron Bure | m |  | 1990,2010 | Full House's D.J. and queen of Hallmark movies
+Tim Allen | e | comedians | 1990 | Home Improvement star and voice of Buzz Lightyear
+Kelsey Grammer | h |  | 1980,1990 | Played psychiatrist Frasier Crane
+Ted Danson | h |  | 1980,2010 | Cheers bartender Sam and The Good Place's Michael
+Kristen Bell | e |  | 2000,2010 | Voice of Anna in Frozen and star of The Good Place
+Ed O'Neill | m |  | 1980,1990,2010 | Played Al Bundy and Modern Family's Jay Pritchett
+Sofía Vergara | e | tv_personalities | 2010 | Colombian Modern Family star and America's Got Talent judge
+Ty Burrell | h |  | 2010 | Played Phil Dunphy on Modern Family
+Eric Stonestreet | h |  | 2010 | Played Cam on Modern Family
+Jesse Tyler Ferguson | h |  | 2010 | Played Mitchell on Modern Family
+Christina Applegate | m |  | 1980,1990,2000 | Married... with Children's Kelly Bundy and Anchorman co-star
+Eva Longoria | m |  | 2000 | Played Gabrielle on Desperate Housewives
+Teri Hatcher | h |  | 1990,2000 | Desperate Housewives star who played Lois Lane
+Ellen Pompeo | m |  | 2000,2010 | Played Meredith Grey on Grey's Anatomy
+Patrick Dempsey | m |  | 1980,2000 | McDreamy on Grey's Anatomy
+Sandra Oh | h |  | 2000,2010 | Grey's Anatomy and Killing Eve star
+Katherine Heigl | m |  | 2000 | Grey's Anatomy and 27 Dresses star
+Hugh Laurie | m |  | 2000 | English actor who played Dr. House
+Kerry Washington | m |  | 2010 | Played Olivia Pope on Scandal
+Mariska Hargitay | m |  | 2000,2010 | Played Olivia Benson on Law & Order: SVU
+Ice-T | m | rappers | 1980,1990,2000 | Rapper who plays a detective on Law & Order: SVU
+Mark Harmon | h |  | 2000,2010 | Played Gibbs on NCIS
+David Hasselhoff | e |  | 1980,1990 | Baywatch and Knight Rider star
+Pamela Anderson | e |  | 1990 | Baywatch star in a red swimsuit
+Tom Selleck | m |  | 1980,2010 | Mustached star of Magnum, P.I. and Blue Bloods
+Henry Winkler | m |  | 1970,1980 | Played the Fonz on Happy Days
+Ron Howard | m |  | 1960,1970,1990 | Happy Days star who directed Apollo 13
+Betty White | e | comedians | 1950,1970,1980,2010 | Beloved Golden Girls star who played Rose
+Bea Arthur | h |  | 1970,1980 | Golden Girls star who played Maude and Dorothy
+Lucille Ball | e | comedians | 1950 | Redheaded star of a classic 1950s sitcom
+Mary Tyler Moore | m |  | 1960,1970 | TV's Minneapolis news producer who tossed her hat
+Carroll O'Connor | h |  | 1970 | Played Archie Bunker on All in the Family
+Andy Griffith | m |  | 1960,1980 | Played Mayberry's sheriff and lawyer Matlock
+Don Knotts | m | comedians | 1960,1970 | Played deputy Barney Fife
+Adam West | h |  | 1960 | Played TV's campy 1960s Batman
+Lynda Carter | h |  | 1970 | Played TV's Wonder Woman in the 1970s
+Farrah Fawcett | m |  | 1970 | Charlie's Angels star with famous feathered hair
+William Shatner | m |  | 1960,1980 | Star Trek's original Captain Kirk who visited space
+Leonard Nimoy | m |  | 1960,1980 | Played Spock on Star Trek
+George Takei | m | social_media | 1960,2010 | Star Trek's Sulu turned activist and online favorite
+LeVar Burton | m | tv_personalities | 1970,1980,1990 | Roots star who hosted Reading Rainbow
+James Gandolfini | m |  | 2000 | Played mob boss Tony Soprano
+Gillian Anderson | h |  | 1990,2020 | Played Agent Scully on The X-Files
+David Duchovny | h |  | 1990 | Played Agent Mulder on The X-Files
+Rainn Wilson | e |  | 2000 | Played Dwight Schrute on The Office
+John Krasinski | e |  | 2000,2010 | The Office's Jim who directed A Quiet Place
+Jenna Fischer | h |  | 2000 | Played Pam on The Office
+Mindy Kaling | m | comedians | 2000,2010 | The Office writer who played Kelly Kapoor
+Ed Helms | m | comedians | 2000,2010 | The Office's Andy and The Hangover's dentist
+Nick Offerman | m | comedians | 2010 | Mustached woodworker who played Ron Swanson
+Aubrey Plaza | m | comedians | 2010,2020 | Deadpan Parks and Recreation star
+Terry Crews | e | tv_personalities | 2000,2010 | NFL player turned Brooklyn Nine-Nine star
+Andre Braugher | h |  | 1990,2010 | Played Captain Holt on Brooklyn Nine-Nine
+Jaleel White | m |  | 1990 | Played Steve Urkel on Family Matters
+Alfonso Ribeiro | e | tv_personalities | 1990,2010 | Played Carlton Banks and hosts funny home videos
+Tatyana Ali | h |  | 1990 | Played Ashley Banks on The Fresh Prince
+Tracee Ellis Ross | h |  | 2000,2010 | Black-ish and Girlfriends star with a Supreme mother
+Anthony Anderson | m | comedians, tv_personalities | 2000,2010 | Played Dre Johnson on Black-ish
+Quinta Brunson | m | comedians | 2020 | Creator and star of Abbott Elementary
+Sheryl Lee Ralph | h |  | 1980,2020 | Original Dreamgirl who plays Barbara on Abbott Elementary
+Jeremy Allen White | m |  | 2010,2020 | Shameless actor who plays the chef on The Bear
+Lin-Manuel Miranda | m |  | 2010 | Creator and original star of Hamilton
+Idina Menzel | m |  | 2000,2010 | Voice of Elsa and Broadway's original Elphaba
+Lea Michele | h |  | 2010 | Played Rachel Berry on Glee
+Regé-Jean Page | h |  | 2020 | Played the Duke of Hastings on Bridgerton
+Rob Lowe | m |  | 1980,1990,2010 | Brat Pack star of The West Wing
+Martin Sheen | h |  | 1970,2000 | Played President Bartlet on The West Wing
+Charlie Sheen | e |  | 1980,2000 | Platoon and Two and a Half Men star
+Kiefer Sutherland | h |  | 1980,2000 | Played Jack Bauer on 24
+Matthew Fox | h |  | 1990,2000 | Played Jack on the island drama Lost
+Milo Ventimiglia | h |  | 2000,2010 | Played Jack Pearson on This Is Us
+
+@ tv_personalities
+Oprah Winfrey | e | entrepreneurs, public_figures | 1980,1990,2000 | Talk show queen who famously gave away cars
+Ellen DeGeneres | e | comedians | 2000,2010 | Dancing daytime talk show host and voice of Dory
+David Letterman | m | comedians | 1980,1990,2000 | Late Show host known for Top Ten lists
+Jay Leno | e | comedians | 1990,2000 | Tonight Show host and car collector with a big chin
+Johnny Carson | m | comedians | 1960,1970,1980 | Hosted The Tonight Show for 30 years
+Conan O'Brien | e | comedians | 1990,2000,2010 | Tall redheaded late-night host turned podcaster
+Jimmy Fallon | e | comedians | 2000,2010 | Saturday Night Live alum who hosts The Tonight Show
+Jimmy Kimmel | e | comedians | 2000,2010 | Los Angeles late-night host who feuds with Matt Damon
+Stephen Colbert | e | comedians | 2000,2010 | Bespectacled Late Show host with a satirical Report
+Jon Stewart | m | comedians | 2000,2010 | Longtime host of The Daily Show
+John Oliver | m | comedians | 2010 | British host of Last Week Tonight
+Trevor Noah | m | comedians | 2010 | South African who hosted The Daily Show and Grammys
+Seth Meyers | m | comedians | 2000,2010 | Former Weekend Update anchor who hosts Late Night
+James Corden | m | comedians | 2010 | British late-night host of Carpool Karaoke
+Craig Ferguson | h | comedians | 2000 | Scottish Late Late Show host with a robot sidekick
+Arsenio Hall | m | comedians | 1980,1990 | Late-night host and Coming to America co-star
+Ed Sullivan | h |  | 1950,1960 | Variety show host who introduced America to the Beatles
+Dick Clark | m |  | 1950,1960,1970,1980 | American Bandstand host tied to New Year's Eve
+Alex Trebek | e |  | 1980,1990,2000 | Canadian who hosted Jeopardy! for over 35 years
+Ken Jennings | m |  | 2000,2020 | Won 74 straight Jeopardy! games, then became host
+Pat Sajak | e |  | 1980,1990,2000 | Hosted Wheel of Fortune for over 40 years
+Vanna White | e |  | 1980,1990,2000 | Letter turner on Wheel of Fortune
+Bob Barker | e |  | 1970,1980,1990,2000 | Longtime Price Is Right host and animal advocate
+Drew Carey | m | comedians | 1990,2000 | Sitcom star who took over The Price Is Right
+Steve Harvey | e | comedians | 1990,2000,2010 | Mustached host of Family Feud
+Howie Mandel | e | comedians | 1980,2000,2010 | Bald, germ-averse host of Deal or No Deal
+Wayne Brady | m | comedians | 1990,2000,2010 | Improv star who hosts Let's Make a Deal
+Regis Philbin | m |  | 1990,2000 | Who Wants to Be a Millionaire host
+Kelly Ripa | e |  | 2000,2010 | Longtime morning co-host of Live
+Ryan Seacrest | e |  | 2000,2010 | American Idol host who took over Wheel of Fortune
+Michael Strahan | e | nfl | 2000,2010 | Gap-toothed Giants pass rusher turned Good Morning America host
+Robin Roberts | m |  | 2000,2010 | Good Morning America anchor who started at ESPN
+George Stephanopoulos | h | public_figures | 1990,2010 | Clinton White House aide turned morning anchor
+Al Roker | e |  | 1990,2000,2010 | Weatherman on the Today show
+Hoda Kotb | m |  | 2000,2010,2020 | Former Today co-anchor alongside Savannah Guthrie
+Savannah Guthrie | m |  | 2010,2020 | Today show anchor trained as a lawyer
+Katie Couric | m |  | 1990,2000 | Today co-anchor who later led CBS Evening News
+Barbara Walters | m |  | 1970,1980,1990 | Pioneering interviewer who created The View
+Diane Sawyer | h |  | 1990,2000 | Former anchor of ABC World News
+Anderson Cooper | e |  | 2000,2010 | Silver-haired CNN anchor and Vanderbilt descendant
+Walter Cronkite | m |  | 1960,1970 | CBS newsman called the most trusted man in America
+Dan Rather | h |  | 1980,1990,2000 | Texan who anchored CBS Evening News after Cronkite
+Tom Brokaw | h |  | 1980,1990 | NBC anchor who wrote The Greatest Generation
+Lester Holt | m |  | 2010 | Former anchor of NBC Nightly News
+David Muir | m |  | 2010,2020 | Longtime anchor of ABC World News Tonight
+Rachael Ray | e |  | 2000,2010 | Quick-meal TV cook known for 30-minute dinners
+Martha Stewart | e | entrepreneurs | 1990,2000 | Homemaking mogul and friend of Snoop Dogg
+Gordon Ramsay | e | reality_tv | 2000,2010 | Fiery British chef of Hell's Kitchen
+Guy Fieri | e |  | 2000,2010 | Spiky-haired host of Diners, Drive-Ins and Dives
+Bobby Flay | e |  | 2000,2010 | Grilling chef challenged on his own Food Network show
+Ina Garten | m |  | 2000,2010 | Hamptons cook known as the Barefoot Contessa
+Emeril Lagasse | m |  | 1990,2000 | New Orleans chef who kicks recipes up with spice
+Julia Child | m |  | 1960,1970 | Tall cook who taught Americans French cuisine
+Anthony Bourdain | e |  | 2000,2010 | Chef turned traveler who hosted Parts Unknown
+Wolfgang Puck | m |  | 1980,1990,2000 | Austrian-born chef who caters the Oscars
+Paula Deen | m |  | 2000 | Southern cook famous for using lots of butter
+Jamie Oliver | m |  | 2000 | British chef who campaigned for healthier school lunches
+Alton Brown | m |  | 2000,2010 | Science-minded cook who hosted Good Eats
+Giada De Laurentiis | h |  | 2000,2010 | Italian-American chef who hosted Everyday Italian
+Ree Drummond | m |  | 2010 | Oklahoma ranch cook known as The Pioneer Woman
+Paul Hollywood | m |  | 2010 | Great British Baking Show judge known for his handshake
+Mary Berry | h |  | 2010 | Original grandmotherly judge of the British baking show
+Buddy Valastro | m | reality_tv | 2010 | Hoboken baker known as the Cake Boss
+Padma Lakshmi | h | reality_tv | 2000,2010 | Longtime Top Chef host and author
+Simon Cowell | e | reality_tv | 2000,2010 | Blunt British judge on American Idol and Got Talent
+Paula Abdul | e | pop | 1980,2000 | Straight Up singer who judged American Idol
+Randy Jackson | h |  | 2000 | Bass player who judged American Idol for 12 seasons
+Howard Stern | m |  | 1990,2000 | Curly-haired shock jock on satellite radio
+Dr. Phil | e |  | 2000,2010 | Bald, mustached Texan advice show host
+Dr. Oz | m | public_figures | 2010 | Heart surgeon and TV host who ran for Senate
+Judge Judy | e | public_figures | 1990,2000,2010 | Lace-collared TV courtroom star from New York family court
+Judge Mathis | h |  | 2000,2010 | Former Detroit gang member with a long-running courtroom show
+Jerry Springer | e |  | 1990,2000 | Rowdy talk show host and former Cincinnati mayor
+Maury Povich | e |  | 1990,2000,2010 | Talk show host famous for paternity test results
+Ricki Lake | h |  | 1980,1990 | Hairspray star turned 1990s talk show host
+Wendy Williams | m |  | 2000,2010 | Gossip-loving host who sat in a purple chair
+Sherri Shepherd | m | comedians | 2000,2020 | Former View co-host with her own talk show
+Joy Behar | h | comedians | 2000,2010 | Red-haired original co-host of The View
+Star Jones | h |  | 1990,2000 | Lawyer and original co-host of The View
+Jeff Probst | m |  | 2000,2010 | Dimpled host of Survivor
+Chris Harrison | m |  | 2000,2010 | Longtime host of The Bachelor
+Carson Daly | m |  | 1990,2000,2010 | Hosted MTV's TRL and The Voice
+Tyra Banks | e | reality_tv, entrepreneurs | 1990,2000 | Supermodel who created America's Next Top Model
+Heidi Klum | e | reality_tv | 2000,2010 | German supermodel famous for elaborate Halloween costumes
+Tim Gunn | m | reality_tv | 2000,2010 | Dapper mentor on Project Runway
+RuPaul | e | reality_tv, pop | 1990,2010 | Drag superstar who hosts a drag competition
+Nick Cannon | e | comedians, actors | 2000,2010 | Wild 'n Out and Masked Singer host with many kids
+Ty Pennington | h | reality_tv | 2000 | Megaphone-wielding host of Extreme Makeover: Home Edition
+Bob Ross | e |  | 1980,1990 | Soft-spoken, permed painter from The Joy of Painting
+Fred Rogers | e | public_figures | 1970,1980,1990 | Cardigan-wearing children's TV neighbor
+Steve Irwin | e |  | 1990,2000 | Australian known as the Crocodile Hunter
+Bindi Irwin | m |  | 2000,2010 | Crocodile Hunter's daughter who won Dancing with the Stars
+Robert Irwin | m | social_media | 2020 | Australian zookeeper who won Dancing with the Stars
+Bear Grylls | m |  | 2000,2010 | British survival expert of Man vs. Wild
+Bill Nye | e | scientists | 1990,2010 | Bow-tied TV science guy
+Adam Savage | h |  | 2000,2010 | Excitable, glasses-wearing co-host of MythBusters
+Mike Rowe | m |  | 2000,2010 | Host of Dirty Jobs
+Chip Gaines | m | reality_tv, entrepreneurs | 2010 | Goofy Waco contractor from Fixer Upper
+Joanna Gaines | e | reality_tv, entrepreneurs | 2010 | Fixer Upper designer who co-founded Magnolia
+Jonathan Scott | m | reality_tv | 2010 | Contractor half of HGTV's Property Brothers
+Drew Scott | m | reality_tv | 2010 | Realtor half of HGTV's Property Brothers
+Stephen A. Smith | m |  | 2010,2020 | Loud debating star of ESPN's First Take
+Bob Costas | h |  | 1990,2000 | Longtime NBC host of the Olympics
+Erin Andrews | m |  | 2000,2010 | NFL sideline reporter and former Dancing with the Stars host
+David Copperfield | m |  | 1980,1990 | Magician who made the Statue of Liberty disappear
+David Blaine | m |  | 1990,2000 | Street magician known for extreme endurance stunts
+Criss Angel | m |  | 2000 | Goth-styled magician who starred in Mindfreak
+Marie Kondo | m | entrepreneurs | 2010 | Japanese tidying expert who keeps only joyful items
+Julianne Hough | m | reality_tv | 2000,2010 | Dancing with the Stars pro, judge and co-host
+Derek Hough | m | reality_tv | 2000,2010 | Record six-time Dancing with the Stars champion pro
+Bruno Tonioli | h | reality_tv | 2000,2010 | Excitable Italian judge on Dancing with the Stars
+Don Francisco | h |  | 1980,1990,2000 | Chilean host of Sábado Gigante
+
+@ comedians
+Jerry Seinfeld | e | actors | 1990 | Stand-up star of a 1990s sitcom about nothing
+Dave Chappelle | e |  | 2000,2010 | Stand-up whose 2000s sketch show parodied Rick James
+Chris Rock | e | actors, movie_stars | 1990,2000,2010 | Voice of Marty the zebra in Madagascar
+Kevin James | e | actors, movie_stars | 2000 | King of Queens and Paul Blart star
+Amy Schumer | m | actors | 2010 | Trainwreck star with her own sketch show
+Tina Fey | e | actors | 2000,2010 | Mean Girls writer who starred in 30 Rock
+Amy Poehler | e | actors | 2000,2010 | Played Leslie Knope and voiced Inside Out's Joy
+Maya Rudolph | m | actors | 2000,2010,2020 | SNL's Kamala Harris impressionist from Bridesmaids
+Kristen Wiig | m | actors, movie_stars | 2000,2010 | Bridesmaids star and co-writer from SNL
+Kate McKinnon | m | actors | 2010,2020 | SNL star who played Weird Barbie
+Melissa McCarthy | e | actors, movie_stars | 2000,2010 | Bridesmaids and Spy star who played Ursula
+Rebel Wilson | e | actors, movie_stars | 2010 | Australian who played Fat Amy in Pitch Perfect
+Steve Carell | e | actors, movie_stars | 2000,2010 | Played Michael Scott and voiced Gru
+Steve Martin | e | actors, movie_stars | 1970,1980,1990,2000 | White-haired, banjo-playing Father of the Bride star
+Martin Short | m | actors | 1980,1990,2020 | Father of the Bride's Franck and Only Murders star
+Chevy Chase | m | actors, movie_stars | 1970,1980 | Clark Griswold in the Vacation movies
+Dan Aykroyd | m | actors, movie_stars | 1970,1980 | Ghostbusters co-writer and one of the Blues Brothers
+John Belushi | m | actors | 1970 | Animal House star and one of the Blues Brothers
+John Candy | m | actors, movie_stars | 1980 | Canadian star of Uncle Buck and Cool Runnings
+Chris Farley | e | actors | 1990 | SNL's motivational speaker and Tommy Boy star
+David Spade | m | actors | 1990,2000 | Joe Dirt star and Tommy Boy sidekick
+Rob Schneider | m | actors | 1990,2000 | Deuce Bigalow star often seen in Adam Sandler movies
+Dana Carvey | m | actors | 1980,1990 | SNL's Church Lady and Garth in Wayne's World
+Mike Myers | e | actors, movie_stars | 1990,2000 | Canadian who played Austin Powers and voiced Shrek
+Gilda Radner | h |  | 1970 | Original SNL cast member who married Gene Wilder
+Bernie Mac | m | actors | 2000 | Chicago stand-up who starred in Mr. 3000
+Cedric the Entertainer | m | actors | 2000,2010 | Barbershop star and one of the Kings of Comedy
+D.L. Hughley | h |  | 1990,2000 | One of the Kings of Comedy and radio host
+Katt Williams | e | actors | 2000,2020 | Small, outspoken stand-up who appeared in Friday After Next
+Mike Epps | m | actors | 2000 | Played Day-Day in the Friday sequels
+Tiffany Haddish | e | actors | 2010 | Breakout star of Girls Trip
+Leslie Jones | m | actors | 2010 | Tall SNL star of the 2016 Ghostbusters
+Martin Lawrence | e | actors, movie_stars | 1990,2000 | Bad Boys and Big Momma's House star
+Marlon Wayans | e | actors | 1990,2000 | White Chicks and Scary Movie star
+Shawn Wayans | m | actors | 1990,2000 | White Chicks co-star with his brother Marlon
+Damon Wayans | m | actors | 1990,2000 | In Living Color and My Wife and Kids star
+Keenen Ivory Wayans | h | actors | 1990 | Creator of In Living Color and White Chicks director
+Richard Pryor | e | actors | 1970,1980 | Groundbreaking stand-up who made films with Gene Wilder
+George Carlin | m |  | 1970,1980,1990 | Stand-up known for seven words banned from TV
+Rodney Dangerfield | m | actors | 1980 | Caddyshack star with bulging eyes and a red tie
+Don Rickles | h |  | 1960,1970,1990 | Insult comic who voiced Mr. Potato Head
+Joan Rivers | m | tv_personalities | 1980,1990,2000 | Sharp-tongued red carpet critic and stand-up pioneer
+Phyllis Diller | h |  | 1960,1970 | Wild-haired stand-up pioneer with a cackling laugh
+Carol Burnett | m | actors | 1960,1970 | Variety show star who tugged her ear
+Bob Hope | m | actors | 1950,1960 | Entertained troops and hosted the Oscars many times
+Groucho Marx | h | actors | 1950 | Comedy brother with cigar, glasses and greasepaint mustache
+Buster Keaton | h | actors |  | Stone-faced silent film stunt comic
+Jerry Lewis | h | actors, movie_stars | 1950,1960 | The original Nutty Professor and telethon host
+Mel Brooks | m |  | 1970,1980 | Director of Blazing Saddles and Spaceballs
+Gene Wilder | m | actors, movie_stars | 1970,1980 | The original big-screen Willy Wonka
+Leslie Nielsen | m | actors | 1980,1990 | Deadpan star of Airplane! and The Naked Gun
+Gabriel Iglesias | e |  | 2010 | Stand-up nicknamed Fluffy who wears Hawaiian shirts
+George Lopez | e | actors | 2000 | Mexican-American stand-up with a 2000s family sitcom
+Cheech Marin | m | actors | 1970,1980 | Half of a famous stoner comedy duo
+Tommy Chong | m | actors | 1970,1980 | Bearded Canadian half of a stoner comedy duo
+Jo Koy | m |  | 2010,2020 | Filipino-American stand-up who tells stories about his mother
+Ali Wong | m | actors | 2010,2020 | Beef star who performed stand-up while pregnant
+Ken Jeong | e | actors, tv_personalities | 2000,2010 | Doctor turned Hangover star and Masked Singer panelist
+Bowen Yang | m | actors | 2020 | SNL star who played an iceberg
+Awkwafina | m | actors, rappers | 2010,2020 | Raspy-voiced star of Crazy Rich Asians and The Farewell
+Hasan Minhaj | h |  | 2010 | Host of Patriot Act from Davis, California
+John Mulaney | m |  | 2010,2020 | Suit-wearing former SNL writer behind Stefon
+Pete Davidson | e | actors | 2010,2020 | Tattooed SNL star from Staten Island
+Bill Hader | m | actors | 2000,2010 | SNL's Stefon who starred in Barry
+Andy Samberg | e | actors | 2000,2010 | Lonely Island member and Brooklyn Nine-Nine star
+Jason Sudeikis | m | actors | 2000,2020 | Mustached star of Ted Lasso
+Fred Armisen | h | actors | 2000,2010 | Portlandia co-creator and SNL alum
+Kenan Thompson | e | actors | 1990,2000,2010,2020 | Longest-serving SNL cast member who started on Nickelodeon
+Kel Mitchell | m | actors | 1990 | Orange-soda-loving Good Burger star
+Keegan-Michael Key | m | actors | 2010 | Tall, bald half of a Comedy Central duo
+Jordan Peele | m | actors | 2010,2020 | Sketch star who directed Get Out and Nope
+Nate Bargatze | m |  | 2020 | Clean, deadpan stand-up from Tennessee
+Jim Gaffigan | m |  | 2000,2010 | Stand-up with five kids and a Hot Pockets routine
+Jeff Foxworthy | e | tv_personalities | 1990,2000 | Blue Collar comic known for redneck jokes
+Larry the Cable Guy | e | actors | 2000 | Sleeveless flannel comic who voices Mater
+Bill Engvall | h |  | 1990,2000 | Blue Collar Comedy member with a stupid-sign routine
+Ron White | h |  | 2000 | Cigar-smoking Blue Collar comic called Tater Salad
+Jeff Dunham | m |  | 2000,2010 | Ventriloquist with puppets Walter and Peanut
+Bert Kreischer | h |  | 2010,2020 | Stand-up who performs shirtless
+Tom Segura | h |  | 2010,2020 | Bearded stand-up who hosts Your Mom's House podcast
+Sebastian Maniscalco | h |  | 2010,2020 | Physical Italian-American stand-up from the Chicago area
+Bill Burr | m | actors | 2010,2020 | Ranting redheaded stand-up from Massachusetts
+Joe Rogan | e | tv_personalities, social_media | 2000,2010,2020 | Fear Factor host turned hugely popular podcaster
+Theo Von | m | social_media | 2010,2020 | Mulleted Louisiana podcaster and stand-up
+Matt Rife | e | social_media | 2020 | Stand-up whose crowd work clips went viral
+Shane Gillis | h |  | 2020 | Pennsylvania stand-up who created Tires
+Ray Romano | e | actors | 1990,2000 | Voice of Manny in Ice Age and sitcom dad
+Roseanne Barr | e | actors | 1980,1990 | Star of a sitcom about the working-class Conners
+Rosie O'Donnell | e | actors, tv_personalities | 1990,2000 | A League of Their Own star turned talk show host
+Kathy Griffin | m | reality_tv | 2000 | Redhead who joked about life on the D-List
+Sarah Silverman | m | actors | 2000,2010 | Voice of Vanellope in Wreck-It Ralph
+Chelsea Handler | h | tv_personalities | 2000,2010 | Hosted a late-night show on E!
+Wanda Sykes | m | actors | 2000,2010 | Raspy-voiced stand-up from The Upshaws
+Mo'Nique | m | actors | 2000 | The Parkers star who won an Oscar for Precious
+Nikki Glaser | h |  | 2020 | Roast star who hosted the Golden Globes
+Taylor Tomlinson | h |  | 2020 | Stand-up from Southern California who hosted After Midnight
+Ricky Gervais | m | actors | 2000,2010 | Creator of the British Office and Golden Globes host
+Rowan Atkinson | e | actors | 1990 | English actor who plays Mr. Bean
+Sacha Baron Cohen | m | actors | 2000 | British creator of Borat and Ali G
+John Cleese | h | actors | 1970,1980 | Tall Monty Python member from Fawlty Towers
+Weird Al Yankovic | e | all_musicians | 1980,1990,2000 | Accordion-playing king of song parodies
+Carrot Top | m |  | 1990,2000 | Red-haired prop comic in Las Vegas
+Pauly Shore | h | actors | 1990 | Encino Man and Bio-Dome star from MTV
+Sinbad | m | actors | 1990 | Jingle All the Way co-star in colorful clothes
+Andy Kaufman | h | actors | 1970,1980 | Taxi's Latka who wrestled women
+Redd Foxx | m | actors | 1970 | Played junkyard owner Fred Sanford
+Penn Jillette | m | tv_personalities | 1990,2000,2010 | Tall, talkative half of a Las Vegas magic duo
+Teller | h |  | 1990,2000,2010 | Silent half of a Las Vegas magic duo
+Larry David | m | actors | 1990,2000 | Seinfeld co-creator who starred in Curb Your Enthusiasm
+Julia Louis-Dreyfus | m | actors | 1990,2010 | Played Elaine Benes and Veep's Selina Meyer
+
+@ reality_tv
+Kim Kardashian | e | influencers, entrepreneurs, social_media | 2000,2010,2020 | Skims founder from TV's most famous family
+Khloé Kardashian | e | influencers | 2000,2010 | Good American co-founder and third sister of a famous family
+Kourtney Kardashian | e | influencers | 2000,2010 | Eldest of the famous reality TV sisters
+Kris Jenner | e | entrepreneurs | 2000,2010 | Momager of a famous reality TV family
+Kylie Jenner | e | influencers, entrepreneurs, social_media | 2010 | Makeup mogul known for lip kits
+Kendall Jenner | e | influencers, social_media | 2010 | Runway model from a famous reality TV family
+Rob Kardashian | m |  | 2000,2010 | Only brother among famous reality TV sisters
+Scott Disick | m |  | 2000,2010 | Nicknamed Lord on a famous family's reality show
+Caitlyn Jenner | e | olympics | 1970,2010 | 1976 Olympic decathlon champion from a famous TV family
+Paris Hilton | e | entrepreneurs, influencers | 2000 | Hotel heiress who starred in The Simple Life
+Nicole Richie | m | entrepreneurs | 2000 | Simple Life co-star raised by singer Lionel
+Snooki | e |  | 2000,2010 | Jersey Shore star with a famous hair poof
+Mike "The Situation" Sorrentino | m |  | 2000,2010 | Jersey Shore star known for showing his abs
+Pauly D | m |  | 2000,2010 | Spiky-haired DJ from Jersey Shore
+JWoww | m |  | 2000,2010 | Snooki's best friend on Jersey Shore
+Vinny Guadagnino | h |  | 2000,2010 | Staten Island roommate on Jersey Shore
+Lauren Conrad | m | entrepreneurs | 2000 | Laguna Beach and The Hills star turned designer
+Heidi Montag | m |  | 2000 | The Hills star who sang Superficial
+Spencer Pratt | m |  | 2000 | Villain of The Hills who loves crystals and hummingbirds
+Kristin Cavallari | h | entrepreneurs | 2000 | Laguna Beach star who founded Uncommon James
+NeNe Leakes | e |  | 2000,2010 | Breakout original Real Housewife of Atlanta
+Kandi Burruss | h | entrepreneurs | 2000,2010 | Xscape singer and Real Housewives of Atlanta star
+Bethenny Frankel | m | entrepreneurs | 2000,2010 | Real Housewife of New York who founded Skinnygirl
+Lisa Vanderpump | m | entrepreneurs | 2010 | British restaurateur and former Beverly Hills Housewife
+Kyle Richards | h | actors | 2010 | Beverly Hills Housewife who acted in Halloween
+Lisa Rinna | m | actors | 1990,2010 | Days of Our Lives actress and Beverly Hills Housewife
+Luann de Lesseps | h |  | 2000,2010 | New York Housewife known as the Countess
+Andy Cohen | m | tv_personalities | 2010,2020 | Bravo host who runs the Real Housewives reunions
+Ariana Madix | m |  | 2020 | Scandoval survivor who hosts Love Island USA
+Tom Sandoval | h |  | 2010,2020 | Vanderpump Rules bartender at the center of Scandoval
+Mark Cuban | e | entrepreneurs | 2000,2010 | Shark Tank billionaire who owned the Dallas Mavericks
+Barbara Corcoran | m | entrepreneurs | 2010 | New York real estate mogul on Shark Tank
+Daymond John | m | entrepreneurs | 2010 | FUBU founder on Shark Tank
+Kevin O'Leary | m | entrepreneurs | 2010 | Shark Tank investor nicknamed Mr. Wonderful
+Lori Greiner | m | entrepreneurs | 2010 | Shark Tank's queen of QVC
+Robert Herjavec | h | entrepreneurs | 2010 | Croatian-born Canadian tech investor on Shark Tank
+Phil Robertson | m | entrepreneurs | 2010 | Bearded patriarch of Duck Dynasty
+Willie Robertson | m | entrepreneurs | 2010 | Bandana-wearing Duck Commander CEO
+Si Robertson | m |  | 2010 | Duck Dynasty uncle who always drinks iced tea
+Kate Gosselin | m |  | 2000 | Mother of twins and sextuplets on TLC
+JoJo Siwa | e | influencers, pop, youtubers | 2010,2020 | Dance Moms star known for giant hair bows
+Maddie Ziegler | m | influencers | 2010 | Dance Moms star who danced in Sia's videos
+Rick Harrison | h |  | 2010 | Las Vegas pawn shop owner on Pawn Stars
+Mike Wolfe | h |  | 2010 | Antique hunter who created American Pickers
+Ozzy Osbourne | e | rock | 1970,1980,2000 | Black Sabbath singer whose family starred on MTV
+Sharon Osbourne | m | tv_personalities | 2000 | Manager and wife of the Prince of Darkness
+Kelly Osbourne | m | tv_personalities | 2000 | Purple-haired rock daughter from an MTV family show
+Flavor Flav | e | rappers | 1980,1990,2000 | Public Enemy hype man who wears a giant clock
+Bret Michaels | m | rock | 1980,2000 | Bandana-wearing Poison singer who starred in Rock of Love
+Trista Sutter | h |  | 2000 | First star of The Bachelorette
+Hannah Brown | h |  | 2010 | Alabama Bachelorette who won Dancing with the Stars
+Gerry Turner | h |  | 2020 | First star of The Golden Bachelor
+Rachel Lindsay | h |  | 2010 | First Black lead of The Bachelorette
+Boston Rob Mariano | m |  | 2000,2010 | Red Sox-capped Survivor winner and Traitors player
+Parvati Shallow | h |  | 2000,2020 | Black Widow Brigade member who won Survivor: Micronesia
+Sandra Diaz-Twine | h |  | 2000 | First two-time winner of Survivor
+Omarosa | m | public_figures | 2000,2010 | Apprentice villain who later worked in the White House
+Jonathan Van Ness | m | influencers | 2010 | Long-haired grooming expert on Queer Eye
+Tan France | h |  | 2010 | British fashion expert on Queer Eye
+Karamo Brown | h | tv_personalities | 2010,2020 | Queer Eye culture expert turned talk show host
+Antoni Porowski | h |  | 2010 | Canadian food expert on Queer Eye
+Chrishell Stause | h | actors | 2010,2020 | Soap actress and Selling Sunset realtor
+Christine Quinn | h |  | 2010,2020 | Blonde villain of Selling Sunset
+Dr. Pimple Popper | m | social_media | 2010 | California dermatologist famous for extraction videos
+Johnny Knoxville | e | actors | 2000 | Ringleader of the Jackass stunt crew
+Steve-O | m | comedians | 2000 | Raspy-voiced Jackass stuntman and former clown
+Theresa Caputo | m |  | 2010 | Big-haired Long Island Medium
+Matt Roloff | h |  | 2000,2010 | Oregon pumpkin farmer from Little People, Big World
+Captain Lee Rosbach | h |  | 2010 | Silver-haired original yacht boss on Below Deck
+Christian Siriano | h |  | 2000,2010 | Project Runway winner who dressed Billy Porter in a gown
+Trixie Mattel | h | youtubers | 2010 | Barbie-inspired drag queen who won an All Stars season

@@ -1,0 +1,2 @@
+{ "name": "@tpg/identities", "version": "1.0.0", "private": true, "type": "module", "main": "generated/identities.json",
+  "scripts": { "build": "node scripts/build.mjs", "check": "node scripts/build.mjs --check" } }

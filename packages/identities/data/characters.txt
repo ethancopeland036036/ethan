@@ -1,0 +1,824 @@
+# Fictional characters: film, TV, Disney, games, comics, cartoons, books and folklore
+
+@ movie_characters
+Luke Skywalker | e |  | 1970,1980 | Tatooine farm boy who becomes a Jedi
+Darth Vader | e |  | 1970,1980 | Black-masked Sith lord with heavy breathing
+Princess Leia | e |  | 1970,1980 | Rebel leader with side buns
+Han Solo | e |  | 1970,1980 | Smuggler who pilots the Millennium Falcon
+Chewbacca | e |  | 1970,1980 | Tall, hairy Wookiee co-pilot
+Yoda | e |  | 1980 | Small green Jedi master with backward speech
+Obi-Wan Kenobi | m |  | 1970,2000 | Jedi mentor to Anakin and Luke
+Anakin Skywalker | e |  | 2000 | Jedi who falls to the dark side
+R2-D2 | e |  | 1970,1980 | Beeping blue and white astromech droid
+C-3PO | e |  | 1970,1980 | Anxious golden protocol droid
+Boba Fett | m |  | 1980 | Armored bounty hunter with a jetpack
+Jabba the Hutt | m |  | 1980 | Giant slug-like gangster of Tatooine
+Emperor Palpatine | m |  | 1980,2000 | Hooded Sith lord who shoots lightning
+Padmé Amidala | m |  | 2000 | Queen of Naboo and mother of twins
+Jar Jar Binks | m |  | 1990 | Clumsy, long-eared Gungan from Naboo
+Darth Maul | m |  | 1990 | Red-and-black-faced Sith with a double-bladed lightsaber
+Kylo Ren | m |  | 2010 | Masked son of Han and Leia
+Rey | m |  | 2010 | Jakku scavenger who becomes a Jedi
+Harry Potter | e | fictional | 2000 | Boy wizard with a lightning bolt scar
+Hermione Granger | e | fictional | 2000 | Brilliant, bookish Gryffindor witch
+Ron Weasley | e | fictional | 2000 | Red-haired wizard with many siblings
+Albus Dumbledore | e | fictional | 2000 | Long-bearded headmaster of Hogwarts
+Severus Snape | e | fictional | 2000 | Greasy-haired Hogwarts potions master
+Lord Voldemort | e | fictional | 2000 | Noseless dark wizard whose name people avoid
+Rubeus Hagrid | m | fictional | 2000 | Half-giant Hogwarts groundskeeper
+Draco Malfoy | e | fictional | 2000 | Blond Slytherin bully
+Dobby | e | fictional | 2000 | House-elf freed by a sock
+Bellatrix Lestrange | h | fictional | 2000 | Wild-haired Death Eater who kills Sirius Black
+Frodo Baggins | e | fictional | 2000 | Hobbit who carries the One Ring to Mordor
+Gandalf | e | fictional | 2000 | Gray-bearded wizard of Middle-earth
+Gollum | e | fictional | 2000 | Pale cave dweller obsessed with a ring
+Legolas | e | fictional | 2000 | Blond elf archer in the Fellowship
+Aragorn | m | fictional | 2000 | Ranger who becomes King of Gondor
+Samwise Gamgee | m | fictional | 2000 | Loyal hobbit gardener who helps carry Frodo
+Bilbo Baggins | m | fictional | 2000,2010 | Hobbit who found the ring and faced Smaug
+Katniss Everdeen | e | fictional | 2010 | Archer from District 12 who volunteers as tribute
+Peeta Mellark | m | fictional | 2010 | Baker's son and tribute from District 12
+Edward Cullen | e | fictional | 2000 | Sparkling vampire from Forks, Washington
+Bella Swan | e | fictional | 2000 | Teen who falls for a vampire in Forks
+Jacob Black | e | fictional | 2000 | Teen werewolf who competes for Bella
+Willy Wonka | e | fictional | 1970,2000,2020 | Eccentric candy maker with a golden ticket contest
+Charlie Bucket | m | fictional | 1970,2000 | Poor boy who finds a golden ticket
+Dorothy Gale | e | fictional |  | Kansas girl in ruby slippers
+The Wicked Witch of the West | e | fictional | 2020 | Green-skinned villain who melts in water
+Glinda the Good Witch | e | fictional | 2020 | Bubble-traveling sorceress played by Ariana Grande
+The Scarecrow | m | fictional |  | Straw-stuffed traveler who wants a brain
+The Tin Man | e | fictional |  | Metal woodsman who wants a heart
+The Cowardly Lion | e | fictional |  | Fearful big cat who wants courage
+Indiana Jones | e |  | 1980 | Whip-cracking archaeologist who hates snakes
+James Bond | e | fictional | 1960,1970,1990,2000 | British secret agent with number 007
+Marty McFly | e |  | 1980 | Teen who time travels in a DeLorean
+Doc Brown | e |  | 1980 | Wild-haired inventor of a time machine
+Rocky Balboa | e |  | 1970,1980 | Philadelphia underdog boxer
+Ivan Drago | h |  | 1980 | Towering Soviet boxer who killed Apollo Creed
+Apollo Creed | m |  | 1970,1980 | Flashy heavyweight champion turned Rocky's friend
+John Rambo | m |  | 1980 | Vietnam veteran with a bandana and big knife
+Forrest Gump | e |  | 1990 | Kindhearted Alabama runner on a park bench
+The Terminator | e |  | 1980,1990 | Cyborg assassin sent back from the future
+John McClane | m |  | 1980,1990 | Barefoot cop fighting terrorists in Nakatomi Plaza
+Neo | e |  | 1990,2000 | Hacker who takes the red pill
+Morpheus | m |  | 1990,2000 | Sunglasses-wearing captain who offers two pills
+John Wick | e |  | 2010,2020 | Hitman who avenges his puppy
+Dominic Toretto | m |  | 2000,2010 | Street racer who puts family first
+Jack Sparrow | e | disney | 2000 | Eccentric pirate captain of the Black Pearl
+Jack Dawson | m |  | 1990 | Poor artist who wins a Titanic ticket
+Rose DeWitt Bukater | h |  | 1990 | First-class Titanic passenger with a blue diamond
+Ferris Bueller | m |  | 1980 | Chicago teen who fakes sick for a day off
+Kevin McCallister | e |  | 1990 | Boy who booby-traps his house against burglars
+Buddy the Elf | e |  | 2000 | Human raised at the North Pole who loves syrup
+E.T. | e |  | 1980 | Gentle stranded alien with a glowing finger
+King Kong | e |  | 2000,2010 | Giant ape who climbs the Empire State Building
+Godzilla | e |  | 1950,1990,2010 | Giant radioactive reptile who stomps Tokyo
+Freddy Krueger | e |  | 1980 | Burned dream killer with a bladed glove
+Jason Voorhees | e |  | 1980 | Hockey-masked killer of Camp Crystal Lake
+Michael Myers | e |  | 1970,1980,2010 | White-masked killer who stalks Haddonfield on Halloween
+Chucky | e |  | 1980,1990 | Killer doll in overalls
+Ghostface | e |  | 1990,2020 | Black-robed masked killer who calls victims first
+Pennywise | e | fictional | 1990,2010 | Evil clown who lurks in sewers
+Hannibal Lecter | m | fictional | 1990 | Cannibal psychiatrist who advises Clarice Starling
+Norman Bates | h |  | 1960 | Motel owner devoted to his mother
+Annabelle | m |  | 2010 | Haunted doll from The Conjuring universe
+M3GAN | m |  | 2020 | Dancing artificially intelligent killer doll
+Beetlejuice | e | cartoons | 1980,2020 | Striped-suit ghost summoned by saying his name
+Edward Scissorhands | e |  | 1990 | Pale, gentle misfit with blades for fingers
+Vito Corleone | m | fictional | 1970 | Raspy-voiced head of a New York Mafia family
+Tony Montana | m |  | 1980 | Cuban refugee turned Miami drug lord
+Mary Poppins | e | disney, fictional | 1960,2010 | Magical nanny who flies with an umbrella
+Maria von Trapp | m |  | 1960 | Singing governess in the Austrian Alps
+Danny Zuko | m |  | 1970 | Leather-jacketed leader of the T-Birds
+Sandy Olsson | h |  | 1970 | Good girl at Rydell High who changes style
+Elle Woods | e |  | 2000 | Pink-loving sorority president at Harvard Law
+Regina George | e |  | 2000 | Queen bee of the Plastics
+Cady Heron | m |  | 2000 | Formerly homeschooled new girl who joins the Plastics
+Mrs. Doubtfire | e |  | 1990 | Disguised dad posing as a Scottish nanny
+Ace Ventura | m | cartoons | 1990 | Hawaiian-shirted pet detective
+Austin Powers | e |  | 1990,2000 | Groovy, frozen 1960s British spy
+Dr. Evil | e |  | 1990,2000 | Bald villain who touches pinky to mouth
+Ron Burgundy | e |  | 2000 | Mustached San Diego news anchor
+Napoleon Dynamite | e |  | 2000 | Awkward Idaho teen in moon boots
+Happy Gilmore | e |  | 1990 | Hockey player who becomes a golf star
+Billy Madison | h |  | 1990 | Rich slacker who repeats every grade
+Ricky Bobby | m |  | 2000 | NASCAR driver obsessed with going fast
+Borat | e |  | 2000 | Mustached Kazakh journalist traveling across America
+Nacho Libre | m |  | 2000 | Friar who becomes a masked wrestler
+Madea | e |  | 2000,2010 | Sassy, gray-haired grandmother created by Tyler Perry
+Maverick | e |  | 1980,2020 | Hotshot Navy pilot in aviator sunglasses
+Goose | m |  | 1980 | Mustached radar officer and Top Gun wingman
+Daniel LaRusso | m | tv_characters | 1980,2010 | Karate student who masters the crane kick
+Mr. Miyagi | e |  | 1980 | Okinawan karate teacher who assigns car waxing
+Peter Venkman | h |  | 1980 | Sarcastic scientist who hunts New York ghosts
+Slimer | m | cartoons | 1980 | Green, gluttonous ghost from Ghostbusters
+Barbie | e | cartoons | 1960,2010,2020 | Fashion doll with a dreamhouse and many careers
+Ken | e | cartoons | 1960,2020 | Blond beach doll introduced in 1961
+J.A.R.V.I.S. | h | superheroes | 2000,2010 | Artificial intelligence butler inside Iron Man's armor
+Ethan Hunt | m |  | 1990,2000,2010 | Impossible Missions Force agent
+Jason Bourne | m | fictional | 2000 | Spy with amnesia hunted by the CIA
+Maximus | h |  | 2000 | Roman general turned gladiator
+Inigo Montoya | m | fictional | 1980 | Spanish swordsman avenging his father
+Princess Buttercup | h | fictional | 1980 | Farm girl engaged to Prince Humperdinck
+Ellen Ripley | h |  | 1970,1980 | Warrant officer who battles a xenomorph
+Sarah Connor | h |  | 1980,1990 | Mother of the future human resistance leader
+Furiosa | h |  | 2010,2020 | One-armed war rig driver in the Mad Max world
+Neytiri | h |  | 2000,2020 | Blue Na'vi warrior of Pandora
+Optimus Prime | e | cartoons | 1980,2000 | Heroic robot leader who becomes a semi-truck
+Bumblebee | e | cartoons | 1980,2000 | Yellow robot who becomes a sports car
+Megatron | m | cartoons | 1980,2000 | Leader of the evil Decepticons
+Paddington Bear | e | fictional, cartoons | 1960,2010 | Peruvian traveler in a blue coat who loves marmalade
+Paul Atreides | h | fictional | 2020 | Noble heir who leads the Fremen on Arrakis
+Lara Jean Covey | h | fictional | 2010 | Teen whose secret love letters get mailed
+Tyler Durden | h | fictional | 1990 | Soap salesman who starts an underground fight club
+Jack Torrance | h | fictional | 1980 | Overlook Hotel caretaker who goes mad with an axe
+Carrie White | h | fictional | 1970 | Telekinetic teen soaked with blood at prom
+The Dude | m |  | 1990 | Robe-wearing Los Angeles bowler Jeffrey Lebowski
+Baby Houseman | h |  | 1980 | Resort guest who learns dancing from Johnny Castle
+
+@ tv_characters
+Homer Simpson | e | cartoons | 1990,2000 | Donut-loving nuclear plant worker in Springfield
+Michael Scott | e |  | 2000 | Cringeworthy boss of Dunder Mifflin Scranton
+Dwight Schrute | e |  | 2000 | Beet farmer and paper salesman
+Jim Halpert | e |  | 2000 | Prankster paper salesman who looks at the camera
+Pam Beesly | e |  | 2000 | Artistic receptionist at Dunder Mifflin
+Kevin Malone | m |  | 2000 | Chili-spilling accountant at Dunder Mifflin
+Rachel Green | e |  | 1990 | Friends waitress who goes into fashion
+Ross Geller | e |  | 1990 | Paleontologist on Friends who divorced three times
+Monica Geller | e |  | 1990 | Neat-freak chef on Friends
+Chandler Bing | e |  | 1990 | Sarcastic Friends roommate with a boring office job
+Joey Tribbiani | e |  | 1990 | Sandwich-loving actor on Friends
+Phoebe Buffay | e |  | 1990 | Quirky Friends masseuse who sings about a cat
+George Costanza | m |  | 1990 | Short, bald, neurotic friend on Seinfeld
+Cosmo Kramer | e |  | 1990 | Wild-haired neighbor who bursts through doors
+Elaine Benes | m |  | 1990 | Seinfeld friend with terrible dance moves
+Sheldon Cooper | e |  | 2000,2010 | Genius physicist with an assigned couch spot
+Leonard Hofstadter | h |  | 2000,2010 | Bespectacled physicist who marries neighbor Penny
+Barney Stinson | m |  | 2000,2010 | Suit-wearing ladies' man with a playbook
+Ted Mosby | h |  | 2000,2010 | Architect telling his kids a very long story
+Leslie Knope | m |  | 2010 | Waffle-loving parks official in Pawnee
+Ron Swanson | m |  | 2010 | Mustached, government-hating Pawnee parks director
+Jake Peralta | h |  | 2010 | Goofy Brooklyn detective who loves Die Hard
+Phil Dunphy | m |  | 2010 | Realtor and magic-loving dad on Modern Family
+Gloria Pritchett | h |  | 2010 | Colombian wife of Jay on Modern Family
+Walter White | e |  | 2000,2010 | Chemistry teacher who becomes a drug kingpin
+Jesse Pinkman | m |  | 2000,2010 | Former chemistry student who cooks blue meth
+Saul Goodman | m |  | 2000,2010 | Shady Albuquerque strip mall lawyer
+Tony Soprano | m |  | 2000 | New Jersey mob boss in therapy
+Eleven | e |  | 2010,2020 | Telekinetic girl who loves waffles
+Dustin Henderson | m |  | 2010,2020 | Curly-haired, cap-wearing Hawkins kid with a lisp
+Steve Harrington | m |  | 2010,2020 | Hawkins heartthrob turned babysitter with a bat
+Jim Hopper | m |  | 2010,2020 | Police chief of Hawkins, Indiana
+Vecna | m |  | 2020 | Main villain of the Upside Down
+Jon Snow | e | fictional | 2010 | Night's Watch commander raised as a Stark
+Daenerys Targaryen | e | fictional | 2010 | Silver-haired mother of dragons
+Tyrion Lannister | m | fictional | 2010 | Witty, wine-loving youngest son of Casterly Rock
+Arya Stark | m | fictional | 2010 | Young assassin with a sword called Needle
+Cersei Lannister | h | fictional | 2010 | Scheming queen of the Seven Kingdoms
+Rick Grimes | m |  | 2010 | Sheriff's deputy who wakes to a zombie apocalypse
+Daryl Dixon | m |  | 2010 | Crossbow-wielding biker who survives zombies
+Negan | h |  | 2010 | Walking Dead villain with a barbed-wire bat
+Grogu | e |  | 2010,2020 | Tiny green alien often called Baby Yoda
+The Mandalorian | e |  | 2010,2020 | Helmeted bounty hunter who protects a green child
+Wednesday Addams | e | movie_characters, cartoons | 1960,1990,2020 | Deadpan girl with black braids
+Gomez Addams | m | movie_characters, cartoons | 1960,1990 | Mustached, passionate father in a spooky family
+Morticia Addams | m | movie_characters, cartoons | 1960,1990 | Pale mother in a tight black gown
+Uncle Fester | e | movie_characters, cartoons | 1960,1990 | Bald relative who lights bulbs with his mouth
+Herman Munster | h |  | 1960 | Friendly Frankenstein-like father on a 1960s sitcom
+Lucy Ricardo | e |  | 1950 | Redhead who stuffs chocolates in her mouth
+Ricky Ricardo | m |  | 1950 | Cuban bandleader with a scheming wife
+The Fonz | m |  | 1970 | Leather-jacketed cool guy who fixes jukeboxes
+Archie Bunker | h |  | 1970 | Grumpy Queens father in an armchair
+Gilligan | m |  | 1960 | Bumbling first mate stranded on an island
+Barney Fife | h |  | 1960 | Nervous Mayberry deputy allowed one bullet
+Marcia Brady | m |  | 1970 | Eldest daughter in a blended family of eight
+Captain Kirk | e | movie_characters | 1960,1980 | Original commander of the USS Enterprise
+Spock | e | movie_characters | 1960,1980 | Logical half-Vulcan science officer
+Jean-Luc Picard | h | movie_characters | 1980,1990 | Bald, tea-drinking captain of the Enterprise
+J.R. Ewing | h |  | 1980 | Dallas oil baron whose shooting captivated viewers
+Steve Urkel | e |  | 1990 | Nerdy neighbor with suspenders and high pants
+Carlton Banks | e |  | 1990 | Preppy Bel-Air cousin with a signature dance
+Uncle Phil | e |  | 1990 | Bel-Air judge who took in his nephew
+Danny Tanner | m |  | 1980,1990 | Neat-freak widowed father on Full House
+Uncle Jesse | m |  | 1980,1990 | Elvis-loving rocker who helps raise three girls
+Michelle Tanner | m |  | 1980,1990 | Cute youngest sister on Full House
+Zack Morris | m |  | 1990 | Bayside High schemer with a giant cell phone
+Screech Powers | h |  | 1990 | Curly-haired nerd of Bayside High
+Cory Matthews | h |  | 1990 | Philadelphia student taught by Mr. Feeny
+Mr. Feeny | m |  | 1990 | Wise teacher who lives next door to Cory
+Al Bundy | m |  | 1980,1990 | Miserable Chicago shoe salesman
+Tim Taylor | h |  | 1990 | Accident-prone host of the show Tool Time
+Frasier Crane | h |  | 1980,1990 | Snobby radio psychiatrist in Seattle
+Dorothy Zbornak | h |  | 1980 | Tall, sarcastic Golden Girls substitute teacher
+Blanche Devereaux | h |  | 1980 | Flirtatious Southern Golden Girl who owns the house
+Sophia Petrillo | h |  | 1980 | Sicilian mother with a purse on The Golden Girls
+MacGyver | m |  | 1980 | Agent who builds escapes from everyday objects
+Hannah Montana | e | disney | 2000 | Teen pop star with a secret normal life
+Lizzie McGuire | e | disney | 2000 | Middle schooler with an animated alter ego
+Raven Baxter | m | disney | 2000 | Teen psychic who designs fashions
+Alex Russo | h | disney | 2000,2010 | Mischievous Waverly Place teen wizard
+Troy Bolton | m | disney, movie_characters | 2000 | East High basketball captain who sings
+Sharpay Evans | m | disney, movie_characters | 2000 | Pink-loving diva of East High
+Carly Shay | m |  | 2000,2010 | Seattle teen who hosts her own web show
+Tori Vega | h |  | 2010 | Singer who attends Hollywood Arts High School
+Cat Valentine | m |  | 2010 | Red velvet-haired ditzy student at Hollywood Arts
+Ned Bigby | h |  | 2000 | Middle schooler with a survival guide
+Buffy Summers | h | movie_characters | 1990,2000 | Sunnydale teenager chosen to slay vampires
+Carrie Bradshaw | m |  | 1990,2000 | New York columnist obsessed with shoes
+Blair Waldorf | h | fictional | 2000 | Headband-wearing Upper East Side queen bee
+Serena van der Woodsen | h | fictional | 2000 | Blonde Upper East Side girl who returns from boarding school
+Meredith Grey | m |  | 2000,2010 | Seattle surgeon with a famous surgeon mother
+Derek Shepherd | h |  | 2000,2010 | Seattle neurosurgeon with perfect hair
+Gregory House | m |  | 2000 | Grouchy diagnostic doctor with a cane
+Olivia Benson | m |  | 2000,2010 | New York detective in the Special Victims Unit
+Olivia Pope | m |  | 2010 | White-coated Washington crisis fixer
+Dexter Morgan | m | fictional | 2000,2010 | Miami blood spatter analyst who kills killers
+Jack Bauer | h |  | 2000 | Counterterrorism agent with 24 hours to save America
+Omar Little | h |  | 2000 | Baltimore stickup man who whistles
+Thomas Shelby | h |  | 2010 | Flat-capped Birmingham gang leader
+Ted Lasso | m |  | 2020 | American football coach leading an English soccer club
+John Dutton | m |  | 2010,2020 | Patriarch of a huge Montana ranch
+Beth Dutton | m |  | 2010,2020 | Ruthless ranch daughter who loves Rip
+Seong Gi-hun | h |  | 2020 | Player 456 in Squid Game
+Janine Teagues | h |  | 2020 | Optimistic second-grade teacher in Philadelphia
+Carmy Berzatto | h |  | 2020 | Fine-dining chef running a Chicago sandwich shop
+Villanelle | h | fictional | 2010 | Fashion-loving Russian assassin pursued by Eve
+Mr. Bean | e | movie_characters, cartoons | 1990 | Near-silent Englishman with a teddy bear
+Doctor Who | m |  | 1960,2000 | Time Lord traveling in a blue police box
+Kermit the Frog | e | movie_characters | 1970,1980,2010 | Green banjo-playing Muppet
+Miss Piggy | e | movie_characters | 1970,1980 | Glamorous diva Muppet who loves a frog
+Fozzie Bear | m | movie_characters | 1970,1980 | Muppet comedian with a small brown hat
+Elmo | e |  | 1980,1990 | Furry red monster on Sesame Street
+Big Bird | e |  | 1970,1980 | Eight-foot yellow resident of Sesame Street
+Cookie Monster | e |  | 1970,1980 | Blue Sesame Street resident who devours sweets
+Oscar the Grouch | e |  | 1970,1980 | Green Sesame Street resident living in a trash can
+Count von Count | m |  | 1970,1980 | Number-loving Sesame Street vampire
+Barney the Dinosaur | e |  | 1990 | Purple T. rex who sings to children
+ALF | m |  | 1980 | Furry alien from Melmac living with the Tanners
+Lassie | m | movie_characters, fictional | 1950,1960 | Heroic collie who rescues people
+Steve from Blue's Clues | m |  | 1990 | Green-striped host who draws in a notebook
+
+@ disney, movie_characters, cartoons
+Mickey Mouse | e | tv_characters |  | Red-shorted rodent who debuted in Steamboat Willie
+Minnie Mouse | e | tv_characters |  | Polka-dot bow-wearing sweetheart of Mickey
+Donald Duck | e | tv_characters |  | Sailor-suited bird with a bad temper
+Daisy Duck | m | tv_characters |  | Donald's girlfriend with a big hair bow
+Goofy | e | tv_characters |  | Clumsy, tall dog with a green hat
+Pluto | e | tv_characters |  | Mickey's yellow pet dog
+Elsa | e |  | 2010 | Snow queen of Arendelle
+Anna | e |  | 2010 | Braided Arendelle princess who searches for her sister
+Olaf | e |  | 2010 | Snowman who loves summer
+Kristoff | m |  | 2010 | Ice harvester with a reindeer named Sven
+Simba | e |  | 1990 | Lion cub who becomes king of Pride Rock
+Mufasa | e |  | 1990 | Lion king who falls in a stampede
+Scar | e |  | 1990 | Jealous lion with a mark over his eye
+Timon | e | tv_characters | 1990 | Wisecracking meerkat who eats bugs
+Pumbaa | e | tv_characters | 1990 | Gassy warthog and friend of Simba
+Ariel | e | tv_characters, fictional | 1980 | Red-haired mermaid who trades away her voice
+Ursula | e |  | 1980 | Tentacled sea witch who steals a voice
+Sebastian | e |  | 1980 | Red crab and court composer under the sea
+Belle | e | fictional | 1990 | Bookworm in a yellow gown who tames a beast
+The Beast | e | fictional | 1990 | Cursed prince with horns and an enchanted rose
+Gaston | e |  | 1990 | Muscular hunter who wants to marry Belle
+Lumière | m |  | 1990 | French candelabra in an enchanted castle
+Aladdin | e | tv_characters, fictional | 1990 | Street thief in Agrabah who finds a lamp
+Jasmine | e | tv_characters | 1990 | Agrabah princess with a pet tiger
+Genie | e | tv_characters | 1990 | Big blue wish granter from a lamp
+Jafar | e |  | 1990 | Agrabah's scheming vizier with a parrot
+Cinderella | e | fictional | 1950 | Princess who loses a glass slipper
+Snow White | e | fictional |  | Princess who eats a poisoned apple
+The Evil Queen | m | fictional |  | Jealous stepmother with a talking mirror
+Grumpy | e | fictional |  | Bad-tempered member of the seven dwarfs
+Dopey | e | fictional |  | Silent, beardless member of the seven dwarfs
+Princess Aurora | e | fictional | 1950 | Royal who pricks her finger on a spinning wheel
+Maleficent | e | fictional | 1950,2010 | Horned fairy who curses a baby princess
+Disney's Pocahontas | e |  | 1990 | Powhatan's daughter who meets John Smith
+Mulan | e | fictional | 1990,2020 | Young woman who joins the army disguised as a man
+Mushu | e |  | 1990 | Small red dragon sidekick in ancient China
+Tiana | e |  | 2000 | New Orleans waitress who kisses a frog
+Rapunzel | e | tv_characters, fictional | 2010 | Tower-bound princess with extremely long hair
+Flynn Rider | m | tv_characters | 2010 | Charming thief who meets a girl in a tower
+Merida | e |  | 2010 | Red-haired Scottish archer princess
+Moana | e |  | 2010,2020 | Polynesian voyager chosen by the ocean
+Maui | e | fictional | 2010 | Tattooed demigod with a magic fishhook
+Tinker Bell | e | fictional | 1950 | Tiny fairy who trails pixie dust
+Peter Pan | e | fictional | 1950 | Flying boy who never grows up
+Captain Hook | e | fictional | 1950 | Pirate who lost a hand to a crocodile
+Wendy Darling | m | fictional | 1950 | London girl who flies to Neverland
+Pinocchio | e | fictional |  | Wooden puppet whose nose grows
+Jiminy Cricket | m |  |  | Tiny top-hatted insect who acts as a conscience
+Dumbo | e |  |  | Flying circus elephant with huge ears
+Bambi | e | fictional |  | Young deer who loses his mother
+Winnie the Pooh | e | tv_characters, fictional | 1960,1970,1990 | Honey-loving bear in a red shirt
+Tigger | e | tv_characters, fictional | 1960,1970,1990 | Bouncy striped friend from the Hundred Acre Wood
+Eeyore | e | tv_characters, fictional | 1960,1970,1990 | Gloomy gray donkey with a pinned-on tail
+Piglet | e | tv_characters, fictional | 1960,1970,1990 | Small, timid pink friend of Pooh
+Cruella de Vil | e | fictional | 1960,1990,2020 | Two-tone-haired villain who wants Dalmatian coats
+Alice | e | fictional | 1950 | Girl who falls down a rabbit hole
+The Mad Hatter | e | fictional | 1950,2010 | Tea party host in Wonderland
+The Cheshire Cat | e | fictional | 1950,2010 | Grinning feline who disappears in Wonderland
+The Queen of Hearts | e | fictional | 1950,2010 | Wonderland ruler who orders beheadings
+Baloo | m | tv_characters, fictional | 1960,2010 | Laid-back jungle bear who befriends Mowgli
+Mowgli | e | fictional | 1960,2010 | Boy raised by wolves in the jungle
+Tarzan | e | fictional | 1990 | Man raised by gorillas who swings on vines
+Hercules | e | fictional, tv_characters | 1990 | Super-strong son of Zeus
+Hades | m | fictional | 1990 | Blue-flame-haired lord of the underworld
+Quasimodo | m | fictional | 1990 | Bell ringer of Notre Dame
+Lilo | e | tv_characters | 2000 | Hawaiian girl who adopts a strange blue pet
+Stitch | e | tv_characters | 2000,2020 | Blue alien experiment 626 in Hawaii
+Jack Skellington | e |  | 1990 | Pumpkin King of Halloween Town
+Sally | m |  | 1990 | Stitched rag doll of Halloween Town
+Wreck-It Ralph | e |  | 2010 | Arcade villain who wants to be good
+Vanellope von Schweetz | m |  | 2010 | Glitching candy kart racer from Sugar Rush
+Baymax | e | superheroes, tv_characters | 2010 | Inflatable white healthcare robot
+Judy Hopps | m |  | 2010,2020 | First rabbit officer in Zootopia
+Nick Wilde | m |  | 2010,2020 | Sly fox who becomes a Zootopia police officer
+Mirabel Madrigal | e |  | 2020 | Encanto girl without a magical gift
+Bruno Madrigal | m |  | 2020 | Uncle whose visions the family won't discuss
+Woody | e |  | 1990,2010 | Pull-string cowboy sheriff doll
+Buzz Lightyear | e | tv_characters | 1990,2010 | Space ranger toy with pop-out wings
+Jessie | e |  | 1990,2010 | Yodeling cowgirl doll with a red braid
+Mr. Potato Head | e |  | 1990 | Toy with removable face parts
+Forky | m |  | 2010 | Spork craft who thinks he is trash
+Nemo | e |  | 2000 | Clownfish with one small fin
+Dory | e |  | 2000,2010 | Forgetful blue tang fish
+Marlin | m |  | 2000 | Worried clownfish father searching for his son
+Mike Wazowski | e | tv_characters | 2000 | Round green one-eyed monster
+Sulley | e | tv_characters | 2000 | Big blue furry monster and top scarer
+Boo | e |  | 2000 | Toddler who wanders into Monstropolis
+Lightning McQueen | e |  | 2000,2010 | Red race car with number 95
+Mater | e |  | 2000,2010 | Rusty, buck-toothed tow truck
+WALL-E | e |  | 2000 | Trash-compacting robot left on Earth
+Remy | m |  | 2000 | Rat who cooks in a Paris restaurant
+Carl Fredricksen | e |  | 2000 | Elderly widower who ties balloons to his house
+Russell | m |  | 2000 | Wilderness Explorer who joins a floating house trip
+Mr. Incredible | e | superheroes | 2000,2010 | Super-strong dad Bob Parr
+Elastigirl | e | superheroes | 2000,2010 | Stretchy super mom Helen Parr
+Edna Mode | e |  | 2000,2010 | Tiny superhero costume designer who hates capes
+Frozone | m | superheroes | 2000,2010 | Ice-powered hero voiced by Samuel L. Jackson
+Joy | e |  | 2010,2020 | Glowing yellow emotion in Riley's mind
+Sadness | m |  | 2010,2020 | Blue, sweater-wearing emotion in Riley's mind
+Anxiety | m |  | 2020 | Orange, frazzled emotion who takes over Riley's mind
+Miguel Rivera | m |  | 2010 | Mexican boy who visits the Land of the Dead
+
+@ disney, tv_characters, cartoons
+Kim Possible | m |  | 2000 | Cheerleader who fights villains with Ron Stoppable
+Perry the Platypus | e |  | 2000,2010 | Teal pet who is secretly Agent P
+Phineas Flynn | m |  | 2000,2010 | Triangle-headed boy who builds summer inventions
+Dr. Doofenshmirtz | m |  | 2000,2010 | Bumbling inventor of evil -inator machines
+Scrooge McDuck | e | fictional | 1980,2010 | Rich Scottish bird who swims in money
+Darkwing Duck | h | superheroes | 1990 | Caped avian crime fighter of St. Canard
+Penny Proud | h |  | 2000,2020 | Teen star of a Disney family cartoon
+Doc McStuffins | m |  | 2010 | Girl who runs a clinic for toys
+
+@ video_games
+Mario | e | cartoons, movie_characters | 1980,1990,2020 | Red-capped Italian plumber who jumps on Goombas
+Luigi | e | cartoons, movie_characters | 1980,1990,2020 | Tall plumber in green who explores a haunted mansion
+Princess Peach | e | cartoons, movie_characters | 1980,1990,2020 | Pink-gowned ruler of the Mushroom Kingdom
+Bowser | e | cartoons, movie_characters | 1980,1990,2020 | Spiky-shelled Koopa king
+Yoshi | e | movie_characters | 1990 | Green dinosaur with a long tongue
+Toad | e | cartoons, movie_characters | 1980,1990 | Mushroom-headed kingdom attendant
+Wario | m |  | 1990 | Greedy yellow-capped rival with a zigzag mustache
+Waluigi | m |  | 2000 | Lanky purple tennis player with an upside-down L
+Princess Daisy | m |  | 1980,2000 | Orange-gowned ruler of Sarasaland
+Rosalina | h |  | 2000 | Star-traveling guardian of the Lumas
+Donkey Kong | e | cartoons, movie_characters | 1980,1990 | Barrel-throwing ape in a red necktie
+Diddy Kong | m | cartoons | 1990 | Red-capped monkey sidekick with a jetpack
+Sonic the Hedgehog | e | cartoons, movie_characters | 1990,2020 | Super-fast blue Sega mascot
+Tails | e | cartoons, movie_characters | 1990,2020 | Flying fox sidekick of Sonic
+Knuckles | m | cartoons, movie_characters | 1990,2020 | Red echidna who guards the Master Emerald
+Shadow the Hedgehog | m | cartoons, movie_characters | 2000,2020 | Black and red rival of Sonic
+Dr. Eggman | m | cartoons, movie_characters | 1990,2020 | Round, mustached villain also called Robotnik
+Pac-Man | e | cartoons | 1980 | Yellow dot-eating circle chased by ghosts
+Ms. Pac-Man | m |  | 1980 | Bow-wearing arcade star who eats dots
+Pikachu | e | cartoons, movie_characters | 1990,2000 | Yellow electric mouse Pokémon
+Charizard | e | cartoons | 1990,2000 | Orange fire-breathing Pokémon with wings
+Mewtwo | m | cartoons, movie_characters | 1990 | Powerful psychic Pokémon created by cloning
+Squirtle | m | cartoons | 1990 | Blue turtle Pokémon who sprays water
+Jigglypuff | m | cartoons | 1990 | Pink round Pokémon whose singing causes sleep
+Snorlax | m | cartoons | 1990 | Giant sleeping Pokémon who blocks roads
+Link | e | cartoons | 1980,1990,2010 | Green-clad hero of Hyrule
+Princess Zelda | e | cartoons | 1980,1990,2010 | Royal of Hyrule who holds the Triforce of Wisdom
+Ganondorf | h |  | 1990,2000 | Evil king who seeks the Triforce
+Kirby | e | cartoons | 1990 | Pink puffball who inhales enemies
+Samus Aran | h |  | 1980,1990 | Armored bounty hunter from Metroid
+Mega Man | m | cartoons | 1980,1990 | Blue robot with an arm cannon
+Crash Bandicoot | e |  | 1990 | Orange marsupial who spins through crates
+Spyro | m | cartoons | 1990 | Small purple dragon who breathes fire
+Lara Croft | e | movie_characters | 1990,2000 | British tomb-raiding adventurer with dual pistols
+Master Chief | m | tv_characters | 2000 | Green-armored supersoldier from Halo
+Steve from Minecraft | e | movie_characters | 2010,2020 | Blocky miner in a light blue shirt
+Alex from Minecraft | m |  | 2010 | Blocky orange-haired builder in a green shirt
+Creeper | e | movie_characters | 2010 | Green exploding Minecraft mob
+Herobrine | h |  | 2010 | White-eyed Minecraft ghost legend
+Kratos | m |  | 2000,2010 | Bald, red-marked Spartan who fights gods
+Nathan Drake | h | movie_characters | 2000,2010 | Treasure hunter who stars in Uncharted
+Joel Miller | h | tv_characters | 2010,2020 | Texan who escorts Ellie in The Last of Us
+Ellie Williams | h | tv_characters | 2010,2020 | Immune teenager in The Last of Us
+Arthur Morgan | h |  | 2010 | Van der Linde gang outlaw in Red Dead Redemption
+CJ from San Andreas | h |  | 2000 | Grove Street member who stars in a Grand Theft Auto game
+Trevor Philips | h |  | 2010 | Unhinged pilot in Grand Theft Auto V
+Scorpion | m | movie_characters | 1990 | Yellow-clad Mortal Kombat ninja with a rope spear
+Sub-Zero | m | movie_characters | 1990 | Ice-powered Mortal Kombat ninja
+Liu Kang | h | movie_characters | 1990 | Shaolin monk hero of Mortal Kombat
+Ryu | h | cartoons | 1990 | Headband-wearing Street Fighter who throws fireballs
+Chun-Li | m | movie_characters, cartoons | 1990 | Street Fighter with hair buns and rapid kicks
+Solid Snake | h |  | 1990 | Stealthy soldier who hides in cardboard boxes
+Cloud Strife | h | movie_characters | 1990 | Spiky blond hero of Final Fantasy VII
+Leon Kennedy | h | movie_characters | 1990,2000 | Raccoon City rookie cop in Resident Evil
+Gordon Freeman | h |  | 1990,2000 | Crowbar-wielding physicist of Half-Life
+Ezio Auditore | h |  | 2000,2010 | Florentine hero of Assassin's Creed II
+Geralt of Rivia | h | tv_characters, fictional | 2010 | White-haired monster hunter called the Witcher
+Freddy Fazbear | e | movie_characters | 2010,2020 | Haunted animatronic bear at a pizzeria
+Tom Nook | m |  | 2000,2020 | Raccoon-like landlord of Animal Crossing
+Isabelle | h |  | 2010,2020 | Cheerful yellow dog secretary in Animal Crossing
+Sans | m |  | 2010 | Joking skeleton in a blue hoodie from Undertale
+Cuphead | m | cartoons | 2010 | Drinking-vessel-headed boss fighter who owes the devil
+Jonesy | h |  | 2010 | Blond default soldier of Fortnite
+Peely | h |  | 2010 | Walking banana from Fortnite
+Red from Angry Birds | m | movie_characters, cartoons | 2010 | Thick-eyebrowed bird launched at green pigs
+Huggy Wuggy | m |  | 2020 | Tall blue furry monster of Poppy Playtime
+GLaDOS | h |  | 2000,2010 | Sarcastic computer running tests in Portal
+Tracer | h |  | 2010 | Time-jumping British pilot in Overwatch
+Big Daddy | h |  | 2000 | Diving-suited guardian in BioShock
+Duke Nukem | h |  | 1990 | Blond, sunglasses-wearing alien shooter
+Frogger | m |  | 1980 | Arcade amphibian trying to cross a busy road
+Q*bert | h | cartoons | 1980 | Orange arcade creature who hops on cubes
+
+@ superheroes
+Superman | e | movie_characters, cartoons, tv_characters | 1970,1980,2010,2020 | Kryptonian who disguises himself as a reporter
+Batman | e | movie_characters, cartoons, tv_characters, video_games | 1960,1980,2000,2020 | Caped billionaire detective of Gotham City
+Wonder Woman | e | movie_characters, cartoons, tv_characters | 1970,2010 | Amazon princess with a golden lasso
+Spider-Man | e | movie_characters, cartoons, video_games | 1960,2000,2010,2020 | Web-slinging teen from Queens bitten by an arachnid
+Iron Man | e | movie_characters, cartoons | 2000,2010 | Billionaire inventor in a red and gold suit
+Captain America | e | movie_characters, cartoons | 2010 | World War II super soldier with a round shield
+Thor | e | movie_characters, cartoons, fictional | 2010 | Norse thunder god with a mighty hammer
+The Hulk | e | movie_characters, cartoons, tv_characters | 1970,2000,2010 | Scientist who turns huge and green when angry
+Black Widow | e | movie_characters, cartoons | 2010 | Red-haired Russian spy who joins the Avengers
+Hawkeye | m | movie_characters, tv_characters | 2010 | Avengers archer Clint Barton
+Black Panther | e | movie_characters, cartoons | 2010 | King and protector of Wakanda
+Shuri | m | movie_characters | 2010,2020 | Genius princess of Wakanda
+Doctor Strange | e | movie_characters, cartoons | 2010 | Former surgeon who becomes a caped sorcerer
+Ant-Man | e | movie_characters | 2010 | Hero who shrinks and commands insects
+The Wasp | h | movie_characters | 2010 | Winged shrinking heroine Hope van Dyne
+Captain Marvel | m | movie_characters | 2010 | Air Force pilot Carol Danvers with cosmic powers
+Scarlet Witch | e | movie_characters, tv_characters | 2010,2020 | Wanda Maximoff, who warps reality with red magic
+Vision | m | movie_characters, tv_characters | 2010,2020 | Red-faced android with a yellow stone in his forehead
+The Winter Soldier | m | movie_characters, tv_characters | 2010 | Bucky Barnes, brainwashed assassin with a metal arm
+Falcon | m | movie_characters, tv_characters | 2010 | Sam Wilson, winged Avenger and veteran
+War Machine | m | movie_characters | 2010 | Colonel James Rhodes in a heavily armed gray suit
+Nick Fury | m | movie_characters | 2010 | Eyepatch-wearing director of S.H.I.E.L.D.
+Star-Lord | m | movie_characters | 2010 | Peter Quill, music-loving leader of the Guardians
+Gamora | m | movie_characters | 2010 | Green-skinned assassin raised by Thanos
+Drax the Destroyer | m | movie_characters | 2010 | Tattooed, overly literal Guardian of the Galaxy
+Rocket Raccoon | e | movie_characters | 2010 | Furry, gun-loving Guardian of the Galaxy
+Groot | e | movie_characters | 2010 | Tree creature who only says his own name
+Mantis | h | movie_characters | 2010 | Antennaed empath who joins the Guardians
+Nebula | m | movie_characters | 2010 | Blue, bald cyborg daughter of Thanos
+Thanos | e | movie_characters | 2010 | Purple titan who snaps away half of life
+Loki | e | movie_characters, tv_characters, fictional | 2010,2020 | Mischief god with a horned helmet
+Hela | h | movie_characters, fictional | 2010 | Asgardian goddess of death with an antlered headdress
+Killmonger | m | movie_characters | 2010 | Oakland-raised challenger to the throne of Wakanda
+Red Skull | h | movie_characters | 2010 | Crimson-faced leader of Hydra
+Ultron | m | movie_characters | 2010 | Evil robot built to protect the world
+Shang-Chi | h | movie_characters | 2020 | Martial arts master linked to the Ten Rings
+Moon Knight | h | tv_characters | 2020 | White-cloaked hero with multiple identities
+Ms. Marvel | m | tv_characters, movie_characters | 2010,2020 | Kamala Khan, Jersey City teen hero
+She-Hulk | h | tv_characters | 1980,2020 | Green lawyer cousin of Bruce Banner
+Daredevil | m | tv_characters, movie_characters | 2000,2010 | Blind lawyer who protects Hell's Kitchen
+The Punisher | m | tv_characters, movie_characters | 1990,2010 | Vigilante Frank Castle with a skull on his chest
+Luke Cage | h | tv_characters | 1970,2010 | Unbreakable hero for hire from Harlem
+Jessica Jones | h | tv_characters | 2010 | Super-strong, hard-drinking New York private eye
+Ghost Rider | m | movie_characters | 1970,2000 | Flaming-skulled motorcyclist in black leather
+Blade | m | movie_characters | 1990 | Sunglasses-wearing half-vampire vampire hunter
+Deadpool | e | movie_characters | 2010,2020 | Wisecracking mercenary in red who talks to viewers
+Wolverine | e | movie_characters, cartoons | 1990,2000,2010 | Healing mutant with metal claws
+Professor X | e | movie_characters, cartoons | 1990,2000 | Bald telepath who runs a school for mutants
+Magneto | m | movie_characters, cartoons | 1990,2000 | Metal-controlling mutant in a helmet
+Storm | e | movie_characters, cartoons | 1990,2000 | White-haired mutant who controls weather
+Cyclops | m | movie_characters, cartoons | 1990,2000 | Visor-wearing X-Man with laser eyes
+Jean Grey | m | movie_characters, cartoons | 1990,2000 | Red-haired telepath who becomes the Phoenix
+Rogue | m | movie_characters, cartoons | 1990,2000 | White-streaked mutant who absorbs powers by touch
+Gambit | m | movie_characters, cartoons | 1990,2020 | Cajun mutant who throws charged playing cards
+Mystique | m | movie_characters, cartoons | 2000,2010 | Blue shapeshifting mutant
+Nightcrawler | h | movie_characters, cartoons | 1990,2000 | Blue German teleporting mutant with a tail
+Beast from the X-Men | h | movie_characters, cartoons | 1990,2000 | Blue-furred scientist Hank McCoy
+Mister Fantastic | m | movie_characters, cartoons | 1960,2000,2020 | Stretchy scientist Reed Richards
+Invisible Woman | m | movie_characters, cartoons | 1960,2000,2020 | Sue Storm, who vanishes and makes force fields
+Human Torch | m | movie_characters, cartoons | 1960,2000,2020 | Johnny Storm, who bursts into flame
+The Thing | m | movie_characters, cartoons | 1960,2000,2020 | Orange rock-skinned Ben Grimm
+Doctor Doom | m | movie_characters, cartoons | 1960,2000,2020 | Masked ruler of Latveria
+Silver Surfer | m | movie_characters, cartoons | 1960,2000,2020 | Shiny herald of Galactus who rides a board
+Miles Morales | e | movie_characters, cartoons, video_games | 2010,2020 | Brooklyn teen from the Spider-Verse
+Spider-Gwen | m | movie_characters, cartoons | 2010,2020 | White-hooded web-slinging drummer
+Venom | e | movie_characters, cartoons | 1990,2010 | Black alien symbiote with a long tongue
+Green Goblin | e | movie_characters, cartoons | 1960,2000 | Glider-riding villain Norman Osborn
+Doctor Octopus | e | movie_characters, cartoons | 1960,2000 | Scientist villain with four mechanical arms
+Sandman | m | movie_characters, cartoons | 1960,2000 | Spider-Man foe made of shifting grains
+Kingpin | m | tv_characters, movie_characters, cartoons | 1990,2010 | Huge, bald New York crime boss Wilson Fisk
+Robin | e | movie_characters, cartoons, tv_characters | 1960,1990 | Batman's young sidekick, the Boy Wonder
+Nightwing | h | cartoons | 1980,2010 | Dick Grayson after leaving his sidekick role
+Batgirl | m | cartoons, tv_characters, movie_characters | 1960,1990 | Barbara Gordon, the commissioner's crime-fighting daughter
+The Joker | e | movie_characters, cartoons, tv_characters | 1960,1980,2000,2010 | Green-haired clown who torments Gotham
+Harley Quinn | e | movie_characters, cartoons | 1990,2010 | Pigtailed former psychiatrist with a baseball bat
+Catwoman | e | movie_characters, cartoons, tv_characters | 1960,1990,2000 | Whip-carrying Gotham burglar Selina Kyle
+The Penguin | e | movie_characters, cartoons, tv_characters | 1960,1990,2020 | Umbrella-carrying Gotham crime boss Oswald Cobblepot
+The Riddler | e | movie_characters, cartoons, tv_characters | 1960,1990,2020 | Gotham villain covered in question marks
+Two-Face | m | movie_characters, cartoons | 1990,2000 | Half-scarred Gotham prosecutor who flips a coin
+Bane | m | movie_characters, cartoons | 1990,2010 | Masked muscleman who broke Batman's back
+Poison Ivy | e | movie_characters, cartoons | 1990 | Red-haired Gotham villain who controls plants
+Mr. Freeze | m | movie_characters, cartoons | 1990 | Gotham villain in a cryogenic suit
+Alfred Pennyworth | m | movie_characters, cartoons, tv_characters | 1960,1980,2000 | Loyal butler of Wayne Manor
+Lex Luthor | e | movie_characters, cartoons, tv_characters | 1970,2000,2020 | Bald genius and Superman's archenemy
+General Zod | h | movie_characters | 1980,2010 | Kryptonian military villain banished to the Phantom Zone
+Lois Lane | m | movie_characters, cartoons, tv_characters | 1950,1970,1990 | Daily Planet reporter who loves Clark Kent
+Supergirl | e | tv_characters, movie_characters, cartoons | 1980,2010,2020 | Kara Zor-El, Clark Kent's flying cousin
+The Flash | e | tv_characters, movie_characters, cartoons | 1990,2010 | Red-suited speedster Barry Allen
+Aquaman | e | movie_characters, cartoons | 1960,2010 | King of Atlantis who talks to fish
+Green Lantern | m | movie_characters, cartoons | 1960,2010 | Space cop with a power ring
+Green Arrow | h | tv_characters, cartoons | 2010 | Hooded archer Oliver Queen
+Cyborg | e | cartoons, movie_characters | 2000,2010 | Half-machine football star Victor Stone
+Raven | m | cartoons, tv_characters | 2000,2010 | Hooded, gloomy empath of the Teen Titans
+Starfire | m | cartoons, tv_characters | 2000,2010 | Orange-skinned alien princess of the Teen Titans
+Beast Boy | m | cartoons, tv_characters | 2000,2010 | Green shapeshifting joker of the Teen Titans
+Shazam | m | movie_characters | 2010 | Boy who becomes an adult hero with one word
+Black Adam | h | movie_characters | 2020 | Ancient Kahndaq antihero played by Dwayne Johnson
+Peacemaker | h | tv_characters, movie_characters | 2020 | Shiny-helmeted antihero played by John Cena
+Darkseid | h | movie_characters, cartoons | 1970,2020 | Stone-faced tyrant ruler of Apokolips
+Swamp Thing | h | movie_characters, tv_characters | 1980 | Plant-covered guardian of the Louisiana bayou
+Hellboy | h | movie_characters | 2000 | Red demon with filed-down horns and a stone fist
+Spawn | h | movie_characters, cartoons | 1990 | Murdered soldier returned from Hell in a red cape
+The Mask | m | movie_characters, cartoons | 1990 | Green-faced prankster in a yellow suit
+Homelander | m | tv_characters | 2010,2020 | Evil caped leader of the Seven
+Invincible | h | cartoons, tv_characters | 2020 | Omni-Man's half-alien son Mark Grayson
+Rorschach | h | movie_characters | 1980,2000 | Watchmen vigilante with an inkblot mask
+
+@ cartoons, tv_characters
+SpongeBob SquarePants | e | movie_characters | 2000,2010 | Yellow fry cook who lives in a pineapple
+Patrick Star | e | movie_characters | 2000,2010 | Pink, dim-witted best friend living under a rock
+Squidward Tentacles | e | movie_characters | 2000,2010 | Grumpy clarinet-playing cashier in Bikini Bottom
+Mr. Krabs | e | movie_characters | 2000,2010 | Money-loving owner of a Bikini Bottom restaurant
+Sandy Cheeks | e | movie_characters | 2000,2010 | Texan squirrel living in an underwater dome
+Plankton | e | movie_characters | 2000,2010 | Tiny one-eyed villain who wants a secret formula
+Bart Simpson | e | movie_characters | 1990 | Spiky-haired Springfield troublemaker on a skateboard
+Lisa Simpson | e | movie_characters | 1990 | Saxophone-playing brainy eight-year-old of Springfield
+Marge Simpson | e | movie_characters | 1990 | Springfield mother with a tall blue beehive
+Maggie Simpson | e | movie_characters | 1990 | Pacifier-sucking baby of Springfield
+Ned Flanders | e | movie_characters | 1990 | Mustached, religious next-door neighbor in Springfield
+Mr. Burns | m | movie_characters | 1990 | Ancient, greedy owner of Springfield's nuclear plant
+Krusty the Clown | m | movie_characters | 1990 | Green-haired Springfield children's show host
+Moe Szyslak | m | movie_characters | 1990 | Gruff Springfield bartender who gets prank calls
+Peter Griffin | e |  | 2000,2010 | Heavyset Quahog dad in green pants
+Lois Griffin | e |  | 2000,2010 | Red-haired Quahog mom and piano teacher
+Stewie Griffin | e |  | 2000,2010 | Football-headed baby genius with a British accent
+Brian Griffin | e |  | 2000,2010 | Martini-drinking talking white dog
+Meg Griffin | m |  | 2000,2010 | Unpopular Quahog teen in a pink hat
+Glenn Quagmire | m |  | 2000,2010 | Womanizing airline pilot of Quahog
+Eric Cartman | e | movie_characters | 1990,2000 | Selfish, chubby fourth grader in a teal hat
+Kenny McCormick | e | movie_characters | 1990,2000 | Orange-parka-wearing boy who dies repeatedly
+Kyle Broflovski | m | movie_characters | 1990,2000 | South Park boy in a green ushanka
+Stan Marsh | m | movie_characters | 1990,2000 | South Park boy in a red-pompom hat
+Butters Stotch | m |  | 2000 | Naive, tufted-blond South Park fourth grader
+Rick Sanchez | e |  | 2010,2020 | Drunken genius scientist with a portal gun
+Morty Smith | e |  | 2010,2020 | Nervous teen dragged on interdimensional adventures
+Bob Belcher | e | movie_characters | 2010 | Mustached burger restaurant owner
+Tina Belcher | m | movie_characters | 2010 | Boy-crazy teen with glasses and a barrette
+Louise Belcher | m | movie_characters | 2010 | Scheming nine-year-old in pink bunny ears
+Hank Hill | m |  | 1990,2000 | Texan propane salesman who loves his lawn
+Bobby Hill | m |  | 1990,2000 | Chubby Texan boy who loves prop comedy
+Philip J. Fry | h |  | 2000 | Pizza delivery boy frozen until the year 3000
+Bender | m |  | 2000 | Beer-drinking, cigar-smoking robot of Futurama
+Leela | h |  | 2000 | Purple-haired one-eyed captain of Planet Express
+Bugs Bunny | e | movie_characters | 1950,1990 | Carrot-chewing gray rabbit
+Daffy Duck | e | movie_characters | 1950,1990 | Lisping black bird with an orange bill
+Porky Pig | e | movie_characters | 1950 | Stuttering farm animal in a bow tie
+Tweety | e | movie_characters | 1950,1990 | Yellow canary chased by a cat
+Sylvester the Cat | e | movie_characters | 1950 | Lisping black-and-white feline who chases a canary
+Elmer Fudd | e | movie_characters | 1950 | Bald hunter who mispronounces his R's
+Yosemite Sam | m | movie_characters | 1950 | Short cowboy with a giant red mustache
+Road Runner | e | movie_characters | 1950 | Speedy desert bird chased by a coyote
+Wile E. Coyote | e | movie_characters | 1950 | Desert predator who orders Acme gadgets
+Tasmanian Devil | e | movie_characters | 1950,1990 | Whirling, growling brown Looney Tunes beast
+Foghorn Leghorn | m | movie_characters | 1950 | Giant loud rooster with a Southern accent
+Marvin the Martian | m | movie_characters | 1950,1990 | Helmeted alien who wants to blow up Earth
+Speedy Gonzales | m | movie_characters | 1950 | Super-quick Mexican mouse in a sombrero
+Lola Bunny | m | movie_characters | 1990,2020 | Basketball-playing female rabbit from Space Jam
+Tom from Tom and Jerry | e | movie_characters | 1950 | Gray cat who endlessly chases a mouse
+Jerry from Tom and Jerry | e | movie_characters | 1950 | Clever brown mouse who outsmarts a cat
+Scooby-Doo | e | movie_characters | 1970,2000 | Mystery-solving Great Dane who loves snacks
+Shaggy Rogers | e | movie_characters | 1970,2000 | Hungry, scruffy sleuth in a green shirt
+Velma Dinkley | e | movie_characters | 1970,2000 | Orange-turtleneck sleuth who loses her glasses
+Daphne Blake | e | movie_characters | 1970,2000 | Fashionable red-haired sleuth in purple
+Fred Jones | e | movie_characters | 1970,2000 | Ascot-wearing leader of Mystery Inc.
+Fred Flintstone | e | movie_characters | 1960,1990 | Loud Bedrock caveman who drives with his feet
+Wilma Flintstone | m | movie_characters | 1960,1990 | Red-haired Bedrock wife with a stone necklace
+Barney Rubble | e | movie_characters | 1960,1990 | Short, blond next-door neighbor in Bedrock
+George Jetson | e | movie_characters | 1960,1980 | Futuristic dad who works at Spacely Sprockets
+Yogi Bear | e | movie_characters | 1960,2010 | Picnic basket thief of Jellystone Park
+Popeye | e | movie_characters | 1950,1980 | Sailor who gets strong from spinach
+Olive Oyl | m | movie_characters | 1950,1980 | Skinny girlfriend of a spinach-eating sailor
+Betty Boop | e | movie_characters |  | Curly-haired flapper from 1930s animation
+Woody Woodpecker | m | movie_characters | 1950 | Red-crested bird with a manic laugh
+Casper | e | movie_characters | 1950,1990 | Friendly ghost boy who wants playmates
+Charlie Brown | e | movie_characters | 1960,1970 | Bald-headed boy in a zigzag shirt
+Snoopy | e | movie_characters | 1960,1970,2020 | Beagle who sleeps on top of his doghouse
+Lucy van Pelt | m | movie_characters | 1960,1970 | Bossy girl who pulls away the football
+Linus van Pelt | m | movie_characters | 1960,1970 | Blanket-carrying believer in the Great Pumpkin
+Woodstock | m | movie_characters | 1970 | Small yellow bird friend of Snoopy
+Garfield | e | movie_characters | 1980,2000 | Orange cat who loves lasagna and hates Mondays
+Dora the Explorer | e | movie_characters | 2000 | Bilingual adventurer with a talking backpack
+Swiper | m |  | 2000 | Masked fox who steals from Dora
+Tommy Pickles | e | movie_characters | 1990 | Brave, bald baby leader in a diaper
+Chuckie Finster | e | movie_characters | 1990 | Timid red-haired toddler with glasses
+Angelica Pickles | e | movie_characters | 1990 | Bossy three-year-old who torments babies
+Arnold Shortman | m | movie_characters | 1990 | Football-headed city kid with a tiny blue hat
+Helga Pataki | h | movie_characters | 1990 | Unibrowed bully secretly in love with Arnold
+Doug Funnie | h | movie_characters | 1990 | Journal-keeping boy in a green sweater vest
+Timmy Turner | e |  | 2000 | Pink-hatted boy with fairy godparents
+Cosmo from The Fairly OddParents | m |  | 2000 | Green-haired, dim-witted fairy godfather
+Jimmy Neutron | e | movie_characters | 2000 | Boy genius with swirly tall hair
+Danny Phantom | m | superheroes | 2000 | Teenage half-ghost with white hair
+Aang | e |  | 2000,2020 | Bald last airbender with an arrow tattoo
+Zuko | m |  | 2000,2020 | Scarred, exiled Fire Nation prince
+Katara | m |  | 2000,2020 | Waterbender from the Southern Water Tribe
+Ben 10 | m | superheroes | 2000,2010 | Boy with an alien-shifting Omnitrix watch
+Blossom | m | superheroes, movie_characters | 1990,2000 | Red-haired leader of the Powerpuff Girls
+Bubbles | m | superheroes, movie_characters | 1990,2000 | Blonde, sweet Powerpuff Girl in blue
+Buttercup | m | superheroes, movie_characters | 1990,2000 | Tough, black-haired Powerpuff Girl in green
+Mojo Jojo | h | superheroes, movie_characters | 1990,2000 | Evil monkey genius who threatens Townsville
+Johnny Bravo | m |  | 1990,2000 | Muscular blond ladies' man in sunglasses
+Courage the Cowardly Dog | m |  | 1990,2000 | Pink pet protecting Muriel in Nowhere, Kansas
+Finn the Human | m |  | 2010 | White-hatted boy hero in the Land of Ooo
+Jake the Dog | m |  | 2010 | Stretchy yellow best friend of Finn
+Steven Universe | h | superheroes, movie_characters | 2010 | Half-Gem boy with a rose quartz belly button
+Beavis | m | movie_characters | 1990 | Giggling blond metalhead who becomes Cornholio
+Butt-Head | m | movie_characters | 1990 | Braces-wearing metalhead in an AC/DC shirt
+Daria Morgendorffer | h |  | 1990 | Sarcastic teen with round glasses and boots
+Goku | e | movie_characters | 1990,2000 | Spiky-haired Saiyan hero of Dragon Ball
+Vegeta | m | movie_characters | 1990,2000 | Proud Saiyan prince and rival fighter
+Naruto Uzumaki | e | movie_characters | 2000,2010 | Blond ninja in orange with a fox spirit
+Monkey D. Luffy | m | movie_characters | 2000,2020 | Straw-hatted pirate with a rubber body
+Sailor Moon | m | superheroes, movie_characters | 1990 | Pigtailed Japanese schoolgirl with a tiara and magic powers
+Ash Ketchum | e | movie_characters, video_games | 1990,2000 | Trainer from Pallet Town who catches Pokémon
+Tanjiro Kamado | h | movie_characters | 2010,2020 | Earring-wearing demon slayer protecting his sister
+Light Yagami | h | movie_characters | 2000 | Student who kills using a supernatural notebook
+Peppa Pig | e |  | 2000,2010 | British farm animal who loves muddy puddles
+Bluey | e |  | 2010,2020 | Playful Australian heeler puppy
+Bandit Heeler | h |  | 2010,2020 | Fun-loving Australian cattle dog dad
+Chase from PAW Patrol | m | movie_characters | 2010 | German shepherd police pup
+Skye from PAW Patrol | m | movie_characters | 2010 | Pink-vested cockapoo pilot pup
+Caillou | e | fictional | 2000 | Bald, whiny four-year-old in yellow
+Arthur Read | e | fictional | 1990,2000 | Bespectacled aardvark in a yellow sweater
+D.W. Read | m | fictional | 1990,2000 | Bossy little sister of a cartoon aardvark
+Clifford the Big Red Dog | e | movie_characters, fictional | 2000 | House-sized pet of Emily Elizabeth
+Curious George | e | movie_characters, fictional | 1950,2000 | Mischievous monkey with a yellow-hatted friend
+Thomas the Tank Engine | e | movie_characters, fictional | 1980,1990 | Blue number one locomotive from Sodor
+Bob the Builder | e |  | 1990,2000 | Yellow-helmeted construction worker with talking machines
+Papa Smurf | e | movie_characters | 1980,2010 | Red-hatted, bearded blue village leader
+Smurfette | e | movie_characters | 1980,2010 | Blonde blue girl created by Gargamel
+He-Man | m | movie_characters | 1980 | Muscular sword-wielding defender of Castle Grayskull
+Skeletor | m | movie_characters | 1980 | Skull-faced blue villain of Eternia
+She-Ra | h | superheroes | 1980,2010 | Princess of Power from Etheria
+Inspector Gadget | e | movie_characters | 1980,1990 | Bumbling trench-coated detective with extendable limbs
+Hello Kitty | e |  | 1980,2000 | White Sanrio character with a red bow
+Leonardo the Ninja Turtle | e | superheroes, movie_characters | 1980,1990,2010 | Blue-masked sewer hero with two swords
+Raphael the Ninja Turtle | m | superheroes, movie_characters | 1980,1990,2010 | Hotheaded, red-masked sewer hero with sai
+Donatello the Ninja Turtle | m | superheroes, movie_characters | 1980,1990,2010 | Purple-masked inventor with a bo staff
+Michelangelo the Ninja Turtle | e | superheroes, movie_characters | 1980,1990,2010 | Orange-masked pizza lover with nunchucks
+Splinter | m | superheroes, movie_characters | 1980,1990 | Rat sensei who trains sewer ninjas
+Shredder | m | superheroes, movie_characters | 1980,1990 | Metal-bladed leader of the Foot Clan
+George of the Jungle | m | movie_characters | 1960,1990 | Clumsy vine swinger who hits trees
+Space Ghost | h | superheroes | 1960,1990 | Caped cosmic hero turned talk show host
+Pink Panther | e | movie_characters | 1960,1970 | Silent, cool big cat with a jazzy theme
+
+@ cartoons, movie_characters
+Shrek | e |  | 2000 | Green ogre who lives in a swamp
+Donkey | e |  | 2000 | Talkative four-legged friend of an ogre
+Princess Fiona | e |  | 2000 | Royal who turns into an ogre at night
+Puss in Boots | e | fictional | 2000,2010,2020 | Sword-fighting orange cat with a feathered hat
+Lord Farquaad | e |  | 2000 | Very short ruler of Duloc
+Po | e | tv_characters | 2000,2010 | Panda who becomes the Dragon Warrior
+Gru | e |  | 2010 | Bald, scarf-wearing villain who adopts three girls
+Kevin the Minion | m |  | 2010 | Tall yellow helper with goggles and sprouting hair
+Agnes from Despicable Me | m |  | 2010 | Little girl who loves fluffy unicorns
+Manny the Mammoth | m |  | 2000 | Gloomy woolly giant of Ice Age
+Sid the Sloth | e |  | 2000 | Lisping, clumsy animal from Ice Age
+Scrat | e |  | 2000 | Saber-toothed squirrel who chases an acorn
+Hiccup | m | tv_characters, fictional | 2010 | Viking boy who befriends a dragon
+Toothless | e | tv_characters | 2010 | Black Night Fury dragon with a missing tail fin
+Alex the Lion | e |  | 2000 | Central Park Zoo star stranded in Madagascar
+King Julien | m | tv_characters | 2000 | Party-loving ring-tailed lemur ruler
+Megamind | m | superheroes | 2010 | Blue, big-headed villain who defeats Metro Man
+Princess Poppy | m |  | 2010 | Pink-haired optimistic queen of the Trolls
+Emmet Brickowski | h |  | 2010 | Ordinary construction worker of The Lego Movie
+Coraline Jones | m | fictional | 2000 | Blue-haired girl who finds an Other Mother
+Totoro | m |  | 1980 | Large gray forest spirit from Studio Ghibli
+Rumi from KPop Demon Hunters | e |  | 2020 | Purple-braided leader of the singing trio Huntrix
+Anya from Anastasia | m |  | 1990 | Orphan who may be a lost Romanov princess
+Littlefoot | m |  | 1980 | Young longneck searching for the Great Valley
+
+@ fictional
+Sherlock Holmes | e | movie_characters, tv_characters | 2000,2010 | Baker Street detective with a sharp mind
+Dr. Watson | m | movie_characters, tv_characters | 2000,2010 | Doctor who assists a Baker Street detective
+Count Dracula | e | movie_characters | 1950,1990 | Caped Transylvanian vampire
+Frankenstein's Monster | e | movie_characters | 1950 | Stitched-together creature brought to life
+The Mummy | e | movie_characters | 1990 | Bandaged Egyptian undead monster
+The Invisible Man | m | movie_characters | 2020 | Unseen scientist created by H.G. Wells
+Dr. Jekyll | m | movie_characters |  | London doctor with a monstrous alter ego
+The Phantom of the Opera | m | movie_characters | 1980,2000 | Masked composer hiding beneath a Paris theater
+Robin Hood | e | movie_characters, disney | 1970,1990 | Archer who steals from the rich
+King Arthur | e | movie_characters | 1960,2000 | Legendary ruler of Camelot who pulled Excalibur
+Merlin | e | movie_characters, tv_characters | 1960,2000 | Wizard adviser to the king of Camelot
+Sir Lancelot | h | movie_characters |  | Knight of the Round Table who loved Guinevere
+Guinevere | h | movie_characters |  | Queen of Camelot in Arthurian legend
+Zorro | m | movie_characters, tv_characters | 1950,1990 | Masked swordsman who carves a letter Z
+The Lone Ranger | m | tv_characters, movie_characters | 1950 | Masked Western hero who rides Silver
+Romeo | e | movie_characters | 1960,1990 | Montague who loves a Capulet
+Juliet | e | movie_characters | 1960,1990 | Capulet who loves a Montague from her balcony
+Hamlet | m | movie_characters |  | Danish prince in a Shakespeare tragedy
+Lady Macbeth | h |  |  | Scottish noblewoman who sleepwalks over murder guilt
+Ebenezer Scrooge | e | movie_characters |  | Miser visited by three Christmas ghosts
+Tiny Tim | m | movie_characters |  | Young Cratchit boy with a crutch
+Oliver Twist | m | movie_characters | 1960 | Orphan who asks for more gruel
+Huckleberry Finn | m | movie_characters | 1990 | Boy who rafts down the Mississippi with Jim
+Tom Sawyer | m | movie_characters | 1990 | Missouri boy who tricks friends into whitewashing
+Captain Ahab | h | movie_characters | 1950 | Peg-legged whaler hunting a white whale
+Moby Dick | e | movie_characters | 1950 | White whale hunted by a vengeful captain
+Jay Gatsby | m | movie_characters | 1970,2010 | Wealthy party host who longs for Daisy
+Atticus Finch | h | movie_characters | 1960 | Alabama lawyer in To Kill a Mockingbird
+Scout Finch | h | movie_characters | 1960 | Young narrator of To Kill a Mockingbird
+Holden Caulfield | h |  | 1950 | Teen narrator of The Catcher in the Rye
+Elizabeth Bennet | h | movie_characters, tv_characters | 1990,2000 | Witty heroine of Pride and Prejudice
+Mr. Darcy | m | movie_characters, tv_characters | 1990,2000 | Proud owner of Pemberley
+Jo March | h | movie_characters | 1990,2010 | Aspiring writer in Little Women
+Anne Shirley | h | tv_characters | 1980,2010 | Red-haired orphan of Green Gables
+Nancy Drew | m | movie_characters, tv_characters | 1950,1970,2000 | Teen sleuth from River Heights
+Hercule Poirot | h | movie_characters, tv_characters | 1970,1990,2010 | Mustached Belgian detective by Agatha Christie
+Scarlett O'Hara | m | movie_characters |  | Southern belle of Gone with the Wind
+Don Quixote | m |  |  | Spanish knight who battles windmills
+D'Artagnan | h | movie_characters | 1990 | Young swordsman who joins the Three Musketeers
+Percy Jackson | m | movie_characters, tv_characters | 2000,2010,2020 | Demigod son of Poseidon at Camp Half-Blood
+Greg Heffley | e | movie_characters | 2000,2010 | Middle schooler who keeps a wimpy diary
+Matilda Wormwood | e | movie_characters | 1990,2020 | Book-loving girl with telekinesis and a mean principal
+Miss Trunchbull | m | movie_characters | 1990,2020 | Hammer-throwing cruel headmistress
+Aslan | m | movie_characters | 2000 | Great lion of Narnia
+The White Witch | m | movie_characters | 2000 | Icy queen who keeps Narnia in endless winter
+The Cat in the Hat | e | movie_characters, cartoons | 1950,1970,2000 | Rainy-day visitor in striped headwear
+The Grinch | e | movie_characters, cartoons, tv_characters | 1960,2000,2010 | Green Whoville hater who steals Christmas
+The Lorax | e | movie_characters, cartoons | 1970,2010 | Orange mustached creature who speaks for trees
+Horton the Elephant | m | movie_characters, cartoons | 1970,2000 | Big-eared Dr. Seuss animal who hears a Who
+Captain Underpants | e | movie_characters, cartoons, superheroes | 2000,2010 | Hypnotized principal in a red cape and briefs
+Pippi Longstocking | h | movie_characters | 1970,1980 | Super-strong Swedish girl with red braids
+Charlotte the Spider | m | movie_characters, cartoons | 1950,1970,2000 | Barn web weaver who saves Wilbur the pig
+Wilbur the Pig | m | movie_characters, cartoons | 1950,1970,2000 | Farm animal saved by words in a web
+Amelia Bedelia | h |  | 1960 | Housekeeper who takes instructions literally
+Waldo | e | cartoons | 1990 | Striped-shirt traveler hidden in crowds
+Santa Claus | e | movie_characters |  | Red-suited gift giver from the North Pole
+Mrs. Claus | e | movie_characters |  | North Pole baker married to Saint Nick
+Rudolph the Red-Nosed Reindeer | e | cartoons, movie_characters, tv_characters | 1960 | Sleigh leader with a glowing nose
+Frosty the Snowman | e | cartoons, tv_characters | 1960 | Winter figure brought to life by a magic hat
+The Easter Bunny | e |  |  | Hopping deliverer of springtime eggs
+The Tooth Fairy | e |  |  | Nighttime visitor who leaves money under pillows
+Jack Frost | m | movie_characters | 1990,2010 | Wintry sprite who paints windows with ice
+The Boogeyman | e | movie_characters |  | Monster said to hide under children's beds
+The Grim Reaper | e |  |  | Hooded skeleton carrying a scythe
+Cupid | e |  |  | Winged Roman god of love with arrows
+Bigfoot | e |  | 1970 | Hairy ape-like creature of the Pacific Northwest
+The Loch Ness Monster | e |  |  | Long-necked creature said to live in Scotland
+The Abominable Snowman | m | movie_characters |  | Himalayan mountain creature also called the Yeti
+The Headless Horseman | e | movie_characters | 1990 | Pumpkin-wielding rider of Sleepy Hollow
+Ichabod Crane | h | movie_characters, tv_characters | 1990,2010 | Lanky schoolteacher of Sleepy Hollow
+Rip Van Winkle | m |  |  | Man who slept for twenty years
+Paul Bunyan | e |  |  | Giant lumberjack with a blue ox
+Pecos Bill | h |  |  | Tall tale cowboy who lassoed a tornado
+John Henry | m |  |  | Steel-driving man who raced a steam drill
+Zeus | e | movie_characters |  | Lightning-throwing king of the Greek gods
+Poseidon | e | movie_characters |  | Greek sea god with a trident
+Medusa | e | movie_characters |  | Snake-haired woman who turns people to stone
+Athena | m |  |  | Greek goddess of wisdom and war
+Aphrodite | m |  |  | Greek goddess of love and beauty
+Achilles | m | movie_characters | 2000 | Greek warrior with one vulnerable heel
+Odysseus | h | movie_characters | 2020 | Ithacan king on a ten-year voyage home
+The Minotaur | h |  |  | Half-bull monster in a labyrinth
+Icarus | m |  |  | Flew too near the sun on wax wings
+Pandora | m |  |  | Opened a container that released the world's evils
+Anubis | h |  |  | Jackal-headed Egyptian god of the dead
+Odin | m | movie_characters |  | One-eyed ruler of the Norse gods
+Little Red Riding Hood | e | movie_characters |  | Girl who meets a wolf on Grandma's path
+The Big Bad Wolf | e | cartoons, movie_characters |  | Fairy tale villain who blows houses down
+Goldilocks | e |  |  | Girl who eats porridge belonging to three bears
+Gretel | m | movie_characters |  | Girl who shoves a candy house witch into an oven
+Humpty Dumpty | e |  |  | Egg who fell off a wall
+Rumpelstiltskin | m | tv_characters | 2010 | Spins straw into gold and guards his name
+The Gingerbread Man | e | cartoons |  | Runaway cookie from a folk tale
+The Little Match Girl | h |  |  | Andersen child selling matches on a freezing night
+The Tin Soldier | h |  |  | One-legged Andersen toy who loves a ballerina
+Mother Goose | e |  |  | Bonneted storyteller of nursery rhymes
+Jack from Jack and the Beanstalk | e |  |  | Boy who trades a cow for magic beans
+The Pied Piper | m |  |  | Musician who led away Hamelin's rats and children
+Old Mother Hubbard | h |  |  | Nursery rhyme woman with a bare cupboard
+Aesop's Tortoise | h |  |  | Slow fable racer who beats a hare
+Sinbad the Sailor | m | movie_characters, cartoons | 1950,1970 | Seafaring hero of the Arabian Nights
+Scheherazade | h |  |  | Storyteller who survived a thousand and one nights
+Beowulf | h | movie_characters | 2000 | Geatish hero who fights Grendel
+Uncle Sam | e |  |  | Top-hatted symbol of America with a white beard

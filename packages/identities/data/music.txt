@@ -1,0 +1,660 @@
+# Music: pop, R&B, soul, rap, country, rock, groups and other musicians
+@ pop
+Taylor Swift | e | country | 2010,2020 | Singer-songwriter of Shake It Off and the Eras Tour
+Beyoncé | e |  | 2000,2010,2020 | Single Ladies singer who first led Destiny's Child
+Michael Jackson | e |  | 1980,1990 | King of Pop who recorded Thriller and Billie Jean
+Madonna | e |  | 1980,1990 | Queen of Pop behind Vogue and Like a Prayer
+Whitney Houston | e | actors | 1980,1990 | I Will Always Love You singer from The Bodyguard
+Mariah Carey | e |  | 1990,2000 | All I Want for Christmas Is You singer
+Ariana Grande | e | actors | 2010,2020 | Thank U, Next singer who played Glinda in Wicked
+Justin Bieber | e |  | 2010 | Canadian singer of Baby, discovered on YouTube
+Rihanna | e | entrepreneurs | 2000,2010 | Umbrella singer from Barbados who founded Fenty Beauty
+Lady Gaga | e | actors | 2000,2010,2020 | Poker Face singer who starred in A Star Is Born
+Katy Perry | e | tv_personalities | 2010 | Firework singer and former American Idol judge
+Britney Spears | e |  | 1990,2000 | Baby One More Time singer from Louisiana
+Justin Timberlake | e | actors | 2000,2010 | NSYNC star who sang SexyBack and voiced Branch in Trolls
+Selena Gomez | e | actors,entrepreneurs | 2010,2020 | Wizards of Waverly Place star who founded Rare Beauty
+Miley Cyrus | e | actors | 2000,2010,2020 | Hannah Montana star who sang Wrecking Ball and Flowers
+Bruno Mars | e |  | 2010,2020 | Hawaii-born singer of Uptown Funk and Just the Way You Are
+Adele | e |  | 2010,2020 | British singer of Hello and Rolling in the Deep
+Ed Sheeran | e |  | 2010 | Red-haired English singer of Shape of You and Perfect
+Billie Eilish | e |  | 2010,2020 | Bad Guy singer who records with her brother Finneas
+Olivia Rodrigo | e | actors | 2020 | Drivers License singer and former Disney actress
+Sabrina Carpenter | e | actors | 2020 | Espresso singer who starred in Girl Meets World
+Harry Styles | e | actors | 2010,2020 | One Direction member who sang As It Was
+Dua Lipa | e |  | 2010,2020 | British singer of Levitating and Don't Start Now
+Shakira | e |  | 2000,2010 | Colombian singer of Hips Don't Lie
+Jennifer Lopez | e | actors,movie_stars | 1990,2000 | Bronx-born singer and star of Selena and Maid in Manhattan
+Celine Dion | e |  | 1990 | Canadian singer of My Heart Will Go On
+Christina Aguilera | e | tv_personalities | 1990,2000 | Genie in a Bottle singer and original coach on The Voice
+Elton John | e | rock | 1970,1980 | British pianist who sang Rocket Man and Tiny Dancer
+Stevie Wonder | e |  | 1960,1970,1980 | Blind Motown legend who sang Superstition and Isn't She Lovely
+Cher | e | actors | 1970,1980,1990 | Believe singer and Oscar-winning star of Moonstruck
+Aretha Franklin | e |  | 1960,1970 | Queen of Soul who sang Respect
+Pink | e |  | 2000,2010 | So What singer famous for aerial acrobatics in concert
+Usher | e |  | 2000 | R&B singer of Yeah! who headlined the 2024 Super Bowl
+Alicia Keys | e |  | 2000,2010 | Pianist who sang Fallin', No One and Girl on Fire
+John Legend | e | tv_personalities | 2010 | All of Me singer, EGOT winner and coach on The Voice
+The Weeknd | e |  | 2010,2020 | Canadian singer of Blinding Lights and Starboy
+Shawn Mendes | e |  | 2010 | Canadian singer of Stitches and Treat You Better
+Demi Lovato | e | actors | 2010 | Camp Rock star who sang Sorry Not Sorry
+Nick Jonas | e | actors | 2010 | Sings in a band with brothers Joe and Kevin
+Kelly Clarkson | e | tv_personalities | 2000,2010 | First American Idol winner, later a daytime talk show host
+Gwen Stefani | e | rock,tv_personalities | 1990,2000 | No Doubt singer who recorded Hollaback Girl
+Janet Jackson | e |  | 1980,1990 | Rhythm Nation singer and sister of the King of Pop
+Lionel Richie | e | tv_personalities | 1980 | Hello and All Night Long singer, American Idol judge
+Marvin Gaye | e |  | 1960,1970,1980 | Motown singer of What's Going On and Let's Get It On
+Tina Turner | e |  | 1970,1980 | What's Love Got to Do with It singer
+Diana Ross | e |  | 1960,1970 | Lead singer of the Supremes who sang I'm Coming Out
+Ray Charles | e |  | 1950,1960 | Blind soul pianist who sang Hit the Road Jack
+James Brown | e |  | 1960,1970 | Godfather of Soul who sang I Feel Good
+Frank Sinatra | e | actors | 1950,1960 | Crooner of My Way and New York, New York
+Barbra Streisand | e | actors,movie_stars | 1960,1970 | Funny Girl star who sang The Way We Were
+Olivia Newton-John | e | actors | 1970,1980 | Australian singer who played Sandy in Grease
+Barry Manilow | e |  | 1970 | Copacabana and Mandy singer with a long Las Vegas residency
+Lizzo | e | rappers | 2010,2020 | Truth Hurts singer who also plays the flute
+Halsey | m |  | 2010 | Without Me singer who featured on Closer
+Lorde | e |  | 2010 | New Zealand singer who recorded Royals as a teenager
+SZA | e |  | 2010,2020 | R&B singer of Kill Bill and Good Days
+Frank Ocean | m |  | 2010 | R&B artist behind the albums Channel Orange and Blonde
+Chappell Roan | e |  | 2020 | Pink Pony Club and Good Luck, Babe! singer
+Charli XCX | m |  | 2010,2020 | British singer behind the lime-green album Brat
+Doja Cat | e | rappers | 2020 | Say So and Paint the Town Red artist
+Post Malone | e | rappers,country | 2010,2020 | Face-tattooed singer of Circles and Sunflower
+Camila Cabello | e | actors | 2010 | Cuban-born Havana singer who left Fifth Harmony
+Sam Smith | e |  | 2010 | British singer of Stay with Me and Unholy
+Sia | m |  | 2010 | Chandelier singer who hides her face with oversized wigs
+Meghan Trainor | e |  | 2010 | All About That Bass singer
+Avril Lavigne | e | rock | 2000 | Canadian singer of Complicated and Sk8er Boi
+Jason Derulo | e | social_media | 2010 | Talk Dirty and Savage Love singer popular on TikTok
+Ne-Yo | e |  | 2000 | R&B singer-songwriter of So Sick and Miss Independent
+Luther Vandross | m |  | 1980,1990 | Smooth R&B singer of Dance with My Father
+Toni Braxton | e |  | 1990 | Un-Break My Heart singer
+Mary J. Blige | e | actors | 1990,2000 | Queen of Hip-Hop Soul who sang Family Affair
+Erykah Badu | m |  | 1990,2000 | Neo-soul singer of On & On and Tyrone
+Lauryn Hill | e | rappers | 1990 | Fugees member whose solo album was The Miseducation
+Aaliyah | e | actors | 1990,2000 | Try Again singer who died in a 2001 plane crash
+Ciara | m |  | 2000 | Goodies and 1, 2 Step singer who married Russell Wilson
+Ashanti | m |  | 2000 | Foolish singer who often recorded with Ja Rule
+Brandy | m | actors | 1990 | Moesha star who sang The Boy Is Mine with Monica
+Monica | h |  | 1990,2000 | Angel of Mine singer who dueted with Brandy
+Jessica Simpson | e | reality_tv,entrepreneurs | 2000 | Newlyweds star who built a huge shoe and fashion brand
+Ashlee Simpson | h |  | 2000 | Pieces of Me singer with a famous SNL lip-sync mishap
+Hilary Duff | e | actors | 2000 | Lizzie McGuire star who sang Come Clean
+Jordin Sparks | m |  | 2000 | American Idol winner who sang Tattoo and No Air
+Jennifer Hudson | e | actors,tv_personalities | 2000,2010 | American Idol finalist who won an Oscar for Dreamgirls
+Fantasia Barrino | h | actors | 2000 | American Idol season three winner who starred in The Color Purple
+Susan Boyle | e |  | 2000 | Britain's Got Talent contestant who sang I Dreamed a Dream
+Josh Groban | m |  | 2000 | Baritone who sang You Raise Me Up
+Michael Bublé | e |  | 2000,2010 | Canadian crooner famous for his Christmas album
+Rick Astley | e |  | 1980 | Never Gonna Give You Up singer behind an internet prank
+George Michael | e |  | 1980,1990 | Wham! star who sang Careless Whisper and Faith
+Phil Collins | e | rock | 1980 | Genesis drummer who sang In the Air Tonight
+Paula Abdul | e | tv_personalities | 1980,2000 | Straight Up singer and original American Idol judge
+Cyndi Lauper | e |  | 1980 | Girls Just Want to Have Fun singer
+Selena | e |  | 1990 | Queen of Tejano music who sang Bidi Bidi Bom Bom
+Gloria Estefan | m |  | 1980,1990 | Cuban American star who sang Conga with Miami Sound Machine
+Ricky Martin | e |  | 1990 | Puerto Rican singer of Livin' la Vida Loca
+Enrique Iglesias | m |  | 2000,2010 | Spanish singer of Hero and Bailando
+Bad Bunny | e | rappers | 2010,2020 | Puerto Rican star of Dákiti who headlined the 2026 Super Bowl
+Karol G | m |  | 2020 | Colombian reggaeton star of Bichota and Provenza
+J Balvin | h |  | 2010 | Colombian reggaeton singer of Mi Gente
+Daddy Yankee | m | rappers | 2000,2010 | Puerto Rican reggaeton star of Gasolina
+Luis Fonsi | h |  | 2010 | Puerto Rican singer of Despacito
+Maluma | h |  | 2010 | Colombian singer of Felices los 4 and Hawái
+Rosalía | m |  | 2010,2020 | Spanish flamenco-pop singer of Malamente and Motomami
+Marc Anthony | m |  | 1990,2000 | Salsa superstar who sang Vivir Mi Vida
+Carly Rae Jepsen | m |  | 2010 | Canadian singer of Call Me Maybe
+Robyn | h |  | 1990,2010 | Swedish singer of Dancing On My Own
+Kylie Minogue | m |  | 1980,2000 | Australian singer of Can't Get You Out of My Head
+Ellie Goulding | m |  | 2010 | British singer of Lights and Love Me like You Do
+Jessie J | m |  | 2010 | British singer of Price Tag and Bang Bang
+Leona Lewis | h |  | 2000 | British X Factor winner who sang Bleeding Love
+Robbie Williams | h |  | 1990,2000 | Take That member who sang Angels, huge in Britain
+Zayn Malik | m |  | 2010 | First member to leave One Direction, sang Pillowtalk
+Niall Horan | m | tv_personalities | 2010,2020 | Irish One Direction member who coached on The Voice
+Jason Mraz | m |  | 2000 | Hat-wearing singer of I'm Yours
+Seal | m |  | 1990 | British singer of Kiss from a Rose
+Sade | m |  | 1980,1990 | Nigerian-born British singer of Smooth Operator
+Barry White | m |  | 1970 | Deep-voiced singer of Can't Get Enough of Your Love, Babe
+Al Green | m |  | 1970 | Let's Stay Together soul singer who became a pastor
+Otis Redding | m |  | 1960 | Soul singer of (Sittin' On) The Dock of the Bay
+Sam Cooke | m |  | 1950,1960 | Soul pioneer who sang A Change Is Gonna Come
+Smokey Robinson | m |  | 1960,1970 | Motown singer-songwriter who led the Miracles
+Gladys Knight | m |  | 1960,1970 | Midnight Train to Georgia singer backed by the Pips
+Etta James | m |  | 1960 | Powerful singer of the wedding favorite At Last
+Nina Simone | m |  | 1950,1960 | Feeling Good singer, pianist and civil rights activist
+Roberta Flack | h |  | 1970 | Killing Me Softly with His Song singer
+Donna Summer | m |  | 1970 | Queen of Disco who sang Last Dance
+Patti LaBelle | m |  | 1970,1980 | Lady Marmalade singer who also sells sweet potato pies
+Chaka Khan | m |  | 1970,1980 | I'm Every Woman and I Feel for You singer
+Dionne Warwick | m |  | 1960,1980 | Walk On By singer who recorded many Burt Bacharach songs
+Neil Diamond | e |  | 1960,1970 | Sweet Caroline singer
+Carole King | m |  | 1970 | Singer-songwriter behind the album Tapestry
+James Taylor | e |  | 1970 | Folk-pop singer of Fire and Rain
+Paul Simon | m | rock | 1960,1970,1980 | Graceland artist who once performed with Art Garfunkel
+Khalid | m |  | 2010 | Young Dumb & Broke and Location singer
+Janelle Monáe | m | actors | 2010 | Tightrope singer who starred in Hidden Figures
+Solange Knowles | m |  | 2010 | A Seat at the Table singer and Beyoncé's sister
+H.E.R. | h |  | 2010,2020 | Sunglasses-wearing R&B guitarist who sang Best Part
+Kehlani | h |  | 2010,2020 | Oakland R&B singer who once competed on America's Got Talent
+Benson Boone | m |  | 2020 | Beautiful Things singer known for onstage backflips
+Tate McRae | m |  | 2020 | Canadian singer and dancer of Greedy
+Gracie Abrams | m |  | 2020 | That's So True singer and daughter of a famous director
+Alex Warren | m | influencers | 2020 | Hype House co-founder who sang Ordinary
+Teddy Swims | m |  | 2020 | Tattooed Georgia singer of Lose Control
+Charlie Puth | m |  | 2010 | Attention singer who co-wrote See You Again
+Kesha | e |  | 2010 | TiK ToK singer once styled with a dollar sign
+Bebe Rexha | m |  | 2010 | Meant to Be singer who recorded with Florida Georgia Line
+Rita Ora | h |  | 2010 | Kosovo-born British singer and Masked Singer panelist
+Norah Jones | m |  | 2000 | Jazzy pianist who sang Don't Know Why
+Fergie | e | rappers | 2000 | Glamorous singer who belonged to the Black Eyed Peas
+Nelly Furtado | m |  | 2000 | Canadian singer of I'm Like a Bird and Promiscuous
+Sara Bareilles | m |  | 2000,2010 | Love Song singer who wrote the musical Waitress
+Colbie Caillat | h |  | 2000 | California singer of Bubbly
+Natasha Bedingfield | h |  | 2000 | British singer of Unwritten
+Vanessa Carlton | h |  | 2000 | Pianist who sang A Thousand Miles
+Macy Gray | h |  | 1990,2000 | Raspy-voiced singer of I Try
+Lana Del Rey | e |  | 2010 | Summertime Sadness and Video Games singer
+Lewis Capaldi | m |  | 2010 | Scottish singer of Someone You Loved
+Troye Sivan | h | youtubers | 2010,2020 | Australian YouTuber turned singer of Rush
+Psy | e |  | 2010 | South Korean singer of Gangnam Style
+Adam Lambert | m | rock | 2000,2010 | American Idol runner-up who became touring singer for Queen
+Jung Kook | m |  | 2010,2020 | BTS member who released the solo hit Seven
+Lisa Manobal | h |  | 2010,2020 | Thai member of Blackpink who acted in The White Lotus
+Jennie Kim | h |  | 2010,2020 | Blackpink member with the solo album Ruby
+Rosé | m |  | 2020 | Blackpink member who sang APT. with Bruno Mars
+Karen Carpenter | h |  | 1970 | Singing drummer who performed Close to You with her brother
+
+Kelly Rowland | m |  | 2000 | Destiny's Child member who sang Dilemma with Nelly
+Nat King Cole | e |  | 1950 | Velvet-voiced singer of Unforgettable and The Christmas Song
+Dean Martin | e | actors | 1950,1960 | Rat Pack crooner who sang That's Amore
+Bing Crosby | e | actors |  | Crooner whose White Christmas is a best-selling single
+Doris Day | m | actors | 1950,1960 | Que Sera, Sera singer and romantic comedy star
+Sammy Davis Jr. | m | actors | 1960,1970 | Rat Pack entertainer who sang The Candy Man
+Bobby Darin | h |  | 1950,1960 | Mack the Knife and Splish Splash singer
+Tony Bennett | m |  | 1950,1960,2010 | I Left My Heart in San Francisco crooner
+
+@ rappers
+Drake | e |  | 2010,2020 | Toronto rapper of Hotline Bling who acted on Degrassi
+Eminem | e |  | 1990,2000 | Detroit rapper of Lose Yourself who starred in 8 Mile
+Jay-Z | e | entrepreneurs | 1990,2000 | Brooklyn rapper of 99 Problems who married Beyoncé
+Kanye West | e | entrepreneurs | 2000,2010 | Gold Digger and Stronger rapper behind Yeezy shoes
+Snoop Dogg | e | tv_personalities | 1990,2000 | Long Beach rapper of Drop It Like It's Hot
+Kendrick Lamar | e |  | 2010,2020 | Compton rapper of Humble and Not Like Us
+Nicki Minaj | e |  | 2010 | Trinidad-born rapper of Super Bass and Starships
+Cardi B | e |  | 2010,2020 | Bronx rapper of Bodak Yellow and I Like It
+Lil Wayne | e |  | 2000,2010 | New Orleans rapper of Lollipop and A Milli
+50 Cent | e | actors | 2000 | In Da Club rapper who produced the TV series Power
+Dr. Dre | e | entrepreneurs | 1990,2000 | N.W.A member and producer who co-founded Beats headphones
+Ice Cube | e | actors | 1990 | N.W.A rapper who starred in Friday and Barbershop
+Will.i.am | e |  | 2000,2010 | Black Eyed Peas frontman and music producer
+LL Cool J | e | actors | 1980,1990 | Mama Said Knock You Out rapper, star of NCIS: Los Angeles
+Queen Latifah | e | actors | 1990,2000 | U.N.I.T.Y. rapper who starred in Living Single and Chicago
+The Notorious B.I.G. | e |  | 1990 | Brooklyn rapper of Juicy and Hypnotize, also called Biggie
+Travis Scott | e |  | 2010,2020 | Houston rapper of Sicko Mode and Astroworld
+Megan Thee Stallion | e |  | 2020 | Houston rapper of Savage and Body
+Pitbull | e |  | 2010 | Miami rapper known as Mr. Worldwide
+Flavor Flav | e | reality_tv | 1980,2000 | Public Enemy hype man who wears giant clocks
+MC Hammer | e |  | 1990 | U Can't Touch This rapper famous for baggy pants
+Vanilla Ice | e |  | 1990 | Rapper who sampled Under Pressure and later renovated houses on TV
+Lil Nas X | e |  | 2010,2020 | Old Town Road artist
+Macklemore | e |  | 2010 | Seattle rapper of Thrift Shop
+Wiz Khalifa | e |  | 2010 | Pittsburgh rapper of Black and Yellow and See You Again
+Ludacris | e | actors | 2000 | Atlanta rapper of Stand Up who acts in Fast & Furious
+Nelly | e |  | 2000 | St. Louis rapper of Hot in Herre
+Missy Elliott | e |  | 1990,2000 | Virginia rapper of Work It and Get Ur Freak On
+Flo Rida | e |  | 2000,2010 | Rapper of Low and Right Round
+T-Pain | e | streamers | 2000 | Auto-Tune pioneer who sang Buy U a Drank
+J. Cole | e |  | 2010 | North Carolina rapper of No Role Modelz and Middle Child
+Future | m |  | 2010 | Atlanta rapper of Mask Off
+21 Savage | m |  | 2010,2020 | London-born Atlanta rapper of A Lot and Bank Account
+Lil Baby | m |  | 2010,2020 | Atlanta rapper of Drip Too Hard and Yes Indeed
+DaBaby | m |  | 2010,2020 | Charlotte rapper of Suge and Rockstar
+Lil Uzi Vert | m |  | 2010,2020 | Philadelphia rapper who implanted a pink diamond in the forehead
+Playboi Carti | m |  | 2010,2020 | Atlanta rapper behind Whole Lotta Red and Magnolia
+Tyler, the Creator | m |  | 2010,2020 | Odd Future founder behind the albums Igor and Flower Boy
+Childish Gambino | m | actors | 2010 | Musical alias of Donald Glover, who made This Is America
+Chance the Rapper | m |  | 2010 | Chicago artist of Coloring Book who wears a 3 cap
+Mac Miller | m |  | 2010 | Pittsburgh rapper of Self Care and Blue Slide Park
+Juice WRLD | m |  | 2010 | Chicago rapper of Lucid Dreams
+Pop Smoke | m |  | 2010,2020 | Brooklyn drill rapper of Dior
+Jack Harlow | m |  | 2020 | Louisville rapper of First Class and Lovin on Me
+Machine Gun Kelly | e | rock | 2010,2020 | Cleveland rapper who switched to pop punk
+Lil Jon | e |  | 2000 | Crunk producer known for shouting Yeah! and Okay!
+DJ Khaled | e | social_media | 2010 | Producer known for the catchphrases We the Best and Another One
+Busta Rhymes | m |  | 1990,2000 | Fast-rapping New Yorker of Break Ya Neck
+DMX | e | actors | 1990,2000 | Gravel-voiced rapper of Party Up and X Gon' Give It to Ya
+Nas | e |  | 1990,2000 | Queens rapper behind the classic album Illmatic
+Common | m | actors | 2000 | Chicago rapper who won an Oscar for Glory
+Method Man | m | actors | 1990 | Wu-Tang Clan member who starred in How High
+RZA | h |  | 1990 | Producer and leader of the Wu-Tang Clan
+Ghostface Killah | h |  | 1990,2000 | Wu-Tang Clan member behind the album Supreme Clientele
+Ice-T | e | actors | 1980,1990 | Colors rapper who plays a detective on SVU
+Coolio | e |  | 1990 | Gangsta's Paradise rapper with memorable braids
+Sir Mix-a-Lot | m |  | 1990 | Seattle rapper of Baby Got Back
+Biz Markie | m |  | 1980 | Just a Friend rapper and beatboxer
+Eazy-E | m |  | 1980,1990 | N.W.A co-founder who ran Ruthless Records
+Big Sean | m |  | 2010 | Detroit rapper of Bounce Back and Blessings
+Rick Ross | m |  | 2000,2010 | Bearded Miami rapper of Hustlin' and founder of Maybach Music
+2 Chainz | m |  | 2010 | Atlanta rapper of I'm Different and Birthday Song
+T.I. | m | actors | 2000 | Atlanta rapper of Live Your Life and Whatever You Like
+Jeezy | h |  | 2000 | Atlanta rapper of Soul Survivor and Put On
+Gucci Mane | m |  | 2000,2010 | Atlanta trap pioneer with an ice cream cone face tattoo
+Ja Rule | m |  | 2000 | Always on Time rapper who co-founded Fyre Festival
+Lil' Kim | m |  | 1990,2000 | Brooklyn rapper of Lady Marmalade and Hard Core
+Foxy Brown | h |  | 1990 | Brooklyn rapper of I'll Be who emerged in the nineties
+Eve | m | actors | 2000 | Philadelphia rapper of Let Me Blow Ya Mind
+Iggy Azalea | e |  | 2010 | Australian rapper of Fancy
+Ice Spice | e |  | 2020 | Bronx rapper of Munch with orange curls
+Latto | h |  | 2020 | Atlanta rapper of Big Energy
+GloRilla | m |  | 2020 | Memphis rapper of F.N.F. and Tomorrow 2
+
+Doechii | m |  | 2020 | Florida rapper of Anxiety and Denial Is a River
+Offset | m |  | 2010 | Migos member who married Cardi B
+Quavo | m |  | 2010 | Migos member with solo songs like Workin Me
+Takeoff | h |  | 2010 | Migos rapper with Quavo and Offset
+Young Thug | m |  | 2010 | Atlanta rapper of Best Friend who founded YSL Records
+Gunna | h |  | 2010,2020 | Atlanta rapper of Drip Too Hard and Fukumean
+Lil Yachty | m |  | 2010 | Red-braided Atlanta rapper of One Night and Broccoli
+Roddy Ricch | h |  | 2010,2020 | Compton rapper of The Box
+Central Cee | h |  | 2020 | London rapper of Sprinter and Doja
+Kid Cudi | m | actors | 2000,2010 | Cleveland artist of Day 'n' Nite and Pursuit of Happiness
+A$AP Rocky | m |  | 2010 | Harlem rapper who had children with Rihanna
+Slick Rick | h |  | 1980 | Eyepatch-wearing rapper of Children's Story
+Rakim | h |  | 1980 | Influential lyricist who performed with Eric B.
+KRS-One | h |  | 1980,1990 | Boogie Down Productions rapper nicknamed the Teacha
+Chuck D | h |  | 1980,1990 | Public Enemy leader who rapped Fight the Power
+MF DOOM | h |  | 2000 | Metal-masked rapper behind the album Madvillainy
+Warren G | h |  | 1990 | Long Beach rapper of Regulate
+Fat Joe | m |  | 2000 | Bronx rapper of Lean Back
+Bow Wow | m | actors | 2000 | Former child rapper who starred in Like Mike
+Twista | h |  | 2000 | Super-fast Chicago rapper of Slow Jamz
+Lupe Fiasco | h |  | 2000 | Chicago rapper of Kick, Push and Superstar
+B.o.B | h |  | 2010 | Airplanes and Nothin' on You rapper
+Yelawolf | h |  | 2010 | Alabama rapper once signed to Shady Records
+Logic | m |  | 2010 | Maryland rapper of 1-800-273-8255
+NF | m |  | 2010 | Michigan rapper of Let You Down
+
+@ country
+Dolly Parton | e | actors,movie_stars | 1970,1980 | Jolene and 9 to 5 singer with her own theme park
+Johnny Cash | e |  | 1950,1960 | Man in Black who sang Ring of Fire
+Willie Nelson | e |  | 1970,1980 | Braided outlaw singer of On the Road Again
+Garth Brooks | e |  | 1990 | Friends in Low Places singer from Oklahoma
+Shania Twain | e |  | 1990 | Canadian singer of Man! I Feel Like a Woman!
+Carrie Underwood | e |  | 2000,2010 | American Idol winner who sang Before He Cheats
+Blake Shelton | e | tv_personalities | 2000,2010 | Oklahoma singer and longtime coach on The Voice
+Tim McGraw | e | actors | 1990,2000 | Live Like You Were Dying singer who married Faith Hill
+Faith Hill | e |  | 1990,2000 | Breathe and This Kiss singer
+Reba McEntire | e | actors | 1980,1990 | Red-haired Fancy singer who starred in her own sitcom
+Luke Bryan | e | tv_personalities | 2010 | Country Girl (Shake It for Me) singer and American Idol judge
+Keith Urban | e | tv_personalities | 2000,2010 | Australian guitarist who sang Blue Ain't Your Color
+Morgan Wallen | e |  | 2020 | Tennessee singer of Last Night who competed on The Voice
+Luke Combs | e |  | 2010,2020 | Hurricane singer who covered Fast Car
+Chris Stapleton | e |  | 2010,2020 | Bearded singer of Tennessee Whiskey
+Zach Bryan | m |  | 2020 | Navy veteran who sang Something in the Orange
+Kacey Musgraves | m |  | 2010 | Texas singer behind the album Golden Hour
+Miranda Lambert | e |  | 2000,2010 | The House That Built Me singer from Texas
+Kenny Chesney | e |  | 2000 | Beach-loving singer of When the Sun Goes Down
+Toby Keith | e |  | 1990,2000 | Should've Been a Cowboy and Red Solo Cup singer
+Brad Paisley | e |  | 2000 | Guitarist and singer who appeared in Nationwide commercials
+George Strait | e |  | 1980,1990 | Texan King of Country who sang Amarillo by Morning
+Alan Jackson | m |  | 1990,2000 | Chattahoochee singer with a white cowboy hat
+Kenny Rogers | e |  | 1970,1980 | The Gambler singer who also opened chicken restaurants
+Hank Williams | e |  | 1950 | Your Cheatin' Heart singer who died at 29
+Hank Williams Jr. | m |  | 1980 | Longtime Monday Night Football theme singer
+Patsy Cline | e |  | 1950,1960 | Crazy and Walkin' After Midnight singer
+Loretta Lynn | e |  | 1960,1970 | Coal Miner's Daughter singer from Kentucky
+Tammy Wynette | m |  | 1960,1970 | Stand by Your Man singer
+Merle Haggard | m |  | 1960,1970 | Okie from Muskogee singer and Bakersfield sound pioneer
+Waylon Jennings | m |  | 1970 | Outlaw singer who narrated The Dukes of Hazzard
+George Jones | m |  | 1960,1980 | He Stopped Loving Her Today singer
+John Denver | e |  | 1970 | Take Me Home, Country Roads singer
+Glen Campbell | m |  | 1960,1970 | Rhinestone Cowboy singer
+Charley Pride | h |  | 1970 | Pioneering Black star of Kiss an Angel Good Mornin'
+Conway Twitty | h |  | 1970 | Hello Darlin' singer who often dueted with Loretta Lynn
+Dwight Yoakam | h | actors | 1980,1990 | Honky-tonk singer who played the villain in Sling Blade
+Randy Travis | m |  | 1980,1990 | Forever and Ever, Amen singer
+Clint Black | h |  | 1990 | Killin' Time singer from the class of 1989
+Travis Tritt | h |  | 1990 | It's a Great Day to Be Alive singer
+Vince Gill | h |  | 1990 | Go Rest High on That Mountain singer who joined the Eagles
+Martina McBride | h |  | 1990 | Independence Day and A Broken Wing singer
+Trisha Yearwood | m | tv_personalities | 1990 | She's in Love with the Boy singer with a cooking show
+LeAnn Rimes | m |  | 1990 | How Do I Live singer who recorded Blue as a teenager
+Billy Ray Cyrus | e | actors | 1990,2000 | Achy Breaky Heart singer and father on Hannah Montana
+Wynonna Judd | h |  | 1980,1990 | Red-haired singer who performed with her mother Naomi
+Trace Adkins | h |  | 2000 | Deep-voiced singer of Honky Tonk Badonkadonk
+Dierks Bentley | h |  | 2000,2010 | Drunk on a Plane singer
+Eric Church | m |  | 2010 | Sunglasses-wearing singer of Springsteen and Drink in My Hand
+Jason Aldean | m |  | 2000,2010 | Dirt Road Anthem and Big Green Tractor singer
+Thomas Rhett | m |  | 2010 | Die a Happy Man singer
+Sam Hunt | m |  | 2010 | Former college quarterback who sang Body Like a Back Road
+Kane Brown | m |  | 2010,2020 | Heaven and What Ifs singer
+Maren Morris | m |  | 2010 | My Church singer who featured on The Middle
+Kelsea Ballerini | m |  | 2010,2020 | Peter Pan and Miss Me More singer
+Lainey Wilson | m | actors | 2020 | Bell-bottomed Louisiana singer who appeared on Yellowstone
+Jelly Roll | e | rappers | 2020 | Nashville rapper turned singer of Son of a Sinner
+Shaboozey | m |  | 2020 | A Bar Song (Tipsy) singer
+Darius Rucker | m | rock | 1990,2000 | Hootie & the Blowfish frontman who covered Wagon Wheel
+Cody Johnson | h |  | 2020 | Former bull rider who sang 'Til You Can't
+Riley Green | h |  | 2020 | Alabama singer of I Wish Grandpas Never Died
+Megan Moroney | h |  | 2020 | Tennessee Orange singer from Georgia
+Ella Langley | h |  | 2020 | Alabama singer of You Look Like You Love Me
+Tyler Childers | h |  | 2010,2020 | Kentucky singer of Feathered Indians
+Sturgill Simpson | h |  | 2010 | Kentucky singer behind Metamodern Sounds in Country Music
+Gretchen Wilson | h |  | 2000 | Redneck Woman singer
+Lee Ann Womack | h |  | 2000 | I Hope You Dance singer
+Scotty McCreery | h |  | 2010 | Deep-voiced American Idol winner from North Carolina
+Roy Clark | h | tv_personalities | 1960,1970 | Guitar and banjo virtuoso who co-hosted Hee Haw
+
+@ rock
+Elvis Presley | e | actors,pop | 1950,1960 | King of Rock and Roll who lived at Graceland
+John Lennon | e |  | 1960,1970 | Beatles member who wrote Imagine
+Paul McCartney | e | pop | 1960,1970 | Beatles bassist who wrote Hey Jude and Yesterday
+Ringo Starr | e |  | 1960 | Beatles drummer who sang Yellow Submarine
+George Harrison | e |  | 1960,1970 | Quiet Beatle who wrote Here Comes the Sun
+Mick Jagger | e |  | 1960,1970 | Energetic frontman of the Rolling Stones
+Keith Richards | e |  | 1960,1970 | Rolling Stones guitarist who inspired Jack Sparrow
+Freddie Mercury | e |  | 1970,1980 | Queen frontman who wrote Bohemian Rhapsody
+David Bowie | e | actors | 1970,1980 | Ziggy Stardust creator who starred in Labyrinth
+Prince | e | pop | 1980,1990 | Purple Rain star from Minneapolis
+Jimi Hendrix | e |  | 1960 | Guitar legend who played Woodstock and sang Purple Haze
+Kurt Cobain | e |  | 1990 | Nirvana frontman who wrote Smells Like Teen Spirit
+Bruce Springsteen | e |  | 1970,1980 | New Jersey singer nicknamed the Boss
+Jon Bon Jovi | e |  | 1980 | New Jersey frontman who sang Livin' on a Prayer
+Bob Dylan | e |  | 1960,1970 | Blowin' in the Wind songwriter who won a Nobel Prize
+Ozzy Osbourne | e | reality_tv | 1970,1980,2000 | Black Sabbath singer nicknamed the Prince of Darkness
+Billy Joel | e | pop | 1970,1980 | Piano Man singer from Long Island
+Steven Tyler | e | tv_personalities | 1970,1990 | Aerosmith frontman who served as an American Idol judge
+Bono | e |  | 1980,1990 | Irish U2 frontman who always wears tinted glasses
+Dave Grohl | e |  | 1990,2000 | Foo Fighters frontman who drummed for Nirvana
+Gene Simmons | e | reality_tv | 1970 | Kiss bassist famous for his long tongue
+Stevie Nicks | e |  | 1970,1980 | Fleetwood Mac singer who wrote Landslide and Dreams
+Janis Joplin | e |  | 1960 | Raspy-voiced Texan who sang Piece of My Heart
+Jim Morrison | e |  | 1960 | Doors frontman who sang Light My Fire
+Bob Marley | e |  | 1970 | Jamaican reggae legend who sang One Love
+Eric Clapton | e |  | 1960,1970,1990 | British guitarist who sang Layla and Tears in Heaven
+Tom Petty | e |  | 1970,1980 | Free Fallin' singer who led the Heartbreakers
+Carlos Santana | e |  | 1970,1990 | Mexican American guitarist who recorded Smooth with Rob Thomas
+Slash | e |  | 1980,1990 | Top-hatted guitarist for Guns N' Roses
+Axl Rose | e |  | 1980,1990 | Guns N' Roses frontman who sang Sweet Child o' Mine
+Alice Cooper | e |  | 1970 | School's Out shock rocker with black eye makeup
+Rod Stewart | e |  | 1970,1980 | Raspy British singer of Maggie May
+Sting | e | pop | 1980 | Police frontman who sang Fields of Gold
+Robert Plant | m |  | 1970 | Led Zeppelin singer who later recorded with Alison Krauss
+Jimmy Page | m |  | 1970 | Led Zeppelin guitarist who wrote the Stairway to Heaven riffs
+Eddie Van Halen | m |  | 1970,1980 | Guitar virtuoso who played the solo on Beat It
+David Lee Roth | m |  | 1980 | High-kicking Van Halen singer of Just a Gigolo
+Joan Jett | e |  | 1980 | I Love Rock 'n' Roll singer who started in the Runaways
+Pat Benatar | m |  | 1980 | Hit Me with Your Best Shot singer
+Debbie Harry | m |  | 1970,1980 | Blondie singer of Heart of Glass
+Chrissie Hynde | h |  | 1980 | Ohio-born singer who leads the Pretenders
+Ann Wilson | h |  | 1970,1980 | Heart singer who performs with her sister Nancy
+Meat Loaf | e | actors | 1970,1990 | Paradise by the Dashboard Light singer
+Weird Al Yankovic | e | comedians | 1980,1990,2000 | Accordion-playing parody artist behind Eat It and White & Nerdy
+Buddy Holly | e |  | 1950 | Peggy Sue singer with thick glasses
+Little Richard | e |  | 1950 | Flamboyant pianist who sang Tutti Frutti
+Fats Domino | m |  | 1950 | New Orleans pianist who sang Blueberry Hill
+Ritchie Valens | m |  | 1950 | La Bamba singer who died in a 1959 plane crash
+Roy Orbison | m |  | 1960 | Oh, Pretty Woman singer who wore dark glasses
+John Fogerty | h |  | 1960,1970,1980 | Creedence Clearwater Revival leader who wrote Centerfield
+Neil Young | m |  | 1970 | Canadian singer of Heart of Gold
+Joni Mitchell | m |  | 1960,1970 | Canadian singer-songwriter of Big Yellow Taxi
+Pete Townshend | h |  | 1960,1970 | Who guitarist known for windmill strums and smashed guitars
+Roger Daltrey | h |  | 1960,1970 | Lead singer of the Who
+Roger Waters | h |  | 1970 | Pink Floyd bassist who created The Wall
+David Gilmour | h |  | 1970,1980 | Pink Floyd guitarist who soloed on Comfortably Numb
+Peter Frampton | h |  | 1970 | Talk box guitarist who made a famous 1976 live album
+Bob Seger | m |  | 1970,1980 | Detroit singer of Old Time Rock and Roll
+John Mellencamp | m |  | 1980 | Indiana singer of Jack & Diane
+Don Henley | h |  | 1970,1980 | Eagles drummer who sang The Boys of Summer
+Lindsey Buckingham | h |  | 1970,1980 | Fleetwood Mac guitarist who wrote Go Your Own Way
+Christine McVie | h |  | 1970,1980 | Fleetwood Mac keyboardist who wrote Songbird
+Iggy Pop | m |  | 1970 | Often shirtless punk pioneer who led the Stooges
+Lou Reed | h |  | 1960,1970 | Walk on the Wild Side singer from the Velvet Underground
+Patti Smith | h |  | 1970 | Punk poet who sang Because the Night
+Peter Gabriel | h |  | 1980 | Original Genesis singer who recorded Sledgehammer
+Bryan Adams | m |  | 1980,1990 | Canadian singer of Summer of '69
+Huey Lewis | m |  | 1980 | Fronted the News and sang The Power of Love
+Kenny Loggins | m |  | 1980 | Soundtrack star behind Footloose and Danger Zone
+Rick Springfield | m | actors | 1980 | Australian singer of Jessie's Girl
+Billy Idol | m |  | 1980 | Spiky blond singer of White Wedding and Rebel Yell
+Tommy Lee | m |  | 1980 | Mötley Crüe drummer once married to Pamela Anderson
+Bret Michaels | m | reality_tv | 1980,2000 | Poison singer in a bandana who won Celebrity Apprentice
+Eddie Vedder | m |  | 1990 | Deep-voiced singer of Pearl Jam
+Chris Cornell | m |  | 1990,2000 | Soundgarden and Audioslave singer
+Courtney Love | m | actors | 1990 | Singer of the band Hole and widow of Kurt Cobain
+Trent Reznor | h |  | 1990 | Nine Inch Nails leader who also scores films
+Billy Corgan | h |  | 1990 | Bald frontman of the Smashing Pumpkins
+Thom Yorke | h |  | 1990,2000 | Radiohead singer who recorded Creep
+Liam Gallagher | h |  | 1990 | Oasis singer known for feuding with brother Noel
+Noel Gallagher | h |  | 1990 | Oasis guitarist who wrote Wonderwall
+Alanis Morissette | e | pop | 1990 | Canadian singer of Ironic and You Oughta Know
+Sheryl Crow | e | pop | 1990,2000 | All I Wanna Do and Soak Up the Sun singer
+Melissa Etheridge | m |  | 1990 | Kansas-born singer of Come to My Window
+Lenny Kravitz | e | actors | 1990,2000 | Are You Gonna Go My Way singer who played Cinna
+Kid Rock | e |  | 1990,2000 | Michigan artist of Bawitdaba and All Summer Long
+Rob Zombie | m |  | 1990 | Dragula singer who directs horror movies
+Billie Joe Armstrong | m |  | 1990,2000 | Green Day frontman who wrote American Idiot
+Travis Barker | e | reality_tv | 2000,2020 | Tattooed Blink-182 drummer who married Kourtney Kardashian
+Chester Bennington | m |  | 2000 | Linkin Park singer of In the End and Numb
+Hayley Williams | m |  | 2000,2010 | Paramore singer known for bright orange hair
+Gerard Way | h |  | 2000 | My Chemical Romance singer who created The Umbrella Academy
+Pete Wentz | h |  | 2000 | Fall Out Boy bassist and main lyricist
+Jack White | m |  | 2000 | Seven Nation Army guitarist who recorded with ex-wife Meg
+Chris Martin | m | pop | 2000,2010 | Coldplay singer who was married to Gwyneth Paltrow
+Adam Levine | e | pop,tv_personalities | 2000,2010 | Maroon 5 singer and original coach on The Voice
+John Mayer | e | pop | 2000 | Your Body Is a Wonderland singer and guitarist
+Anthony Kiedis | m |  | 1990,2000 | Red Hot Chili Peppers singer
+Flea | m |  | 1990,2000 | Red Hot Chili Peppers bassist with an insect nickname
+James Hetfield | m |  | 1980,1990 | Metallica singer and rhythm guitarist
+Lars Ulrich | h |  | 1980,1990 | Danish drummer who co-founded Metallica
+Chad Kroeger | m |  | 2000 | Canadian frontman of Nickelback
+Fred Durst | m |  | 1990,2000 | Limp Bizkit singer in a backwards red Yankees cap
+Hozier | m |  | 2010,2020 | Irish singer of Take Me to Church
+Noah Kahan | m |  | 2020 | Vermont singer-songwriter of Stick Season
+Dave Matthews | m |  | 1990,2000 | South African-born bandleader who sang Crash into Me
+Jimmy Buffett | e | entrepreneurs | 1970,1980 | Margaritaville singer whose fans are called Parrotheads
+Bonnie Raitt | h |  | 1980,1990 | Slide guitarist who sang I Can't Make You Love Me
+Stevie Ray Vaughan | h |  | 1980 | Texas blues guitarist of Pride and Joy
+Jerry Garcia | m |  | 1970,1980 | Bearded guitarist of the Grateful Dead
+Lemmy | h |  | 1970,1980 | Gravel-voiced Motörhead bassist who sang Ace of Spades
+Angus Young | h |  | 1970,1980 | AC/DC guitarist who performs in a schoolboy uniform
+
+@ groups
+BTS | e | pop | 2010,2020 | Seven-member K-pop band that sang Dynamite and Butter
+Blackpink | e | pop | 2010,2020 | Four-member K-pop girl band that sang Ddu-Du Ddu-Du
+One Direction | e | pop | 2010 | British boy band that sang What Makes You Beautiful
+Backstreet Boys | e | pop | 1990 | Boy band that sang I Want It That Way
+NSYNC | e | pop | 1990,2000 | Boy band that sang Bye Bye Bye
+Spice Girls | e | pop | 1990 | British pop act that sang Wannabe
+Destiny's Child | e | pop | 1990,2000 | Survivor and Say My Name trio featuring Beyoncé
+Jonas Brothers | e | pop | 2000,2010 | Sucker singers Nick, Joe and Kevin
+New Kids on the Block | e | pop | 1980,1990 | Boston boy band that sang Step by Step
+The Jackson 5 | e | pop | 1970 | Motown siblings who sang ABC and I Want You Back
+The Supremes | e | pop | 1960 | Motown trio who sang Stop! In the Name of Love
+The Temptations | e | pop | 1960,1970 | Motown singers of My Girl
+Four Tops | h | pop | 1960 | Motown quartet who sang I Can't Help Myself
+TLC | e | pop | 1990 | Atlanta trio who sang Waterfalls and No Scrubs
+Boyz II Men | e | pop | 1990 | Philadelphia R&B singers of End of the Road
+New Edition | m | pop | 1980 | Boston R&B teens who sang Candy Girl
+En Vogue | m | pop | 1990 | Oakland R&B act that sang Don't Let Go (Love)
+Salt-N-Pepa | e | rappers | 1980,1990 | Women who rapped Push It and Shoop
+The Pussycat Dolls | m | pop | 2000 | Don't Cha act that began as a burlesque troupe
+Fifth Harmony | m | pop | 2010 | X Factor girl act that sang Work from Home
+Little Mix | h | pop | 2010 | British X Factor winners who sang Black Magic
+Black Eyed Peas | e | pop,rappers | 2000 | Los Angeles act that sang I Gotta Feeling
+Outkast | e | rappers | 1990,2000 | Atlanta duo who made Hey Ya! and Ms. Jackson
+Run-DMC | e | rappers | 1980 | Queens trio who covered Walk This Way in Adidas
+N.W.A | m | rappers | 1980,1990 | Straight Outta Compton act with Ice Cube and Dr. Dre
+Wu-Tang Clan | e | rappers | 1990 | Staten Island collective who rapped C.R.E.A.M.
+Beastie Boys | e | rappers,rock | 1980,1990 | New York trio who made Sabotage and Fight for Your Right
+Public Enemy | m | rappers | 1980,1990 | Fight the Power act led by Chuck D
+Migos | m | rappers | 2010 | Georgia trio who rapped Bad and Boujee
+A Tribe Called Quest | m | rappers | 1990 | Queens act behind Can I Kick It?
+Cypress Hill | m | rappers | 1990 | Los Angeles act that rapped Insane in the Brain
+Fugees | m | rappers | 1990 | Lauryn Hill, Wyclef Jean and Pras together
+The Roots | m | rappers | 1990,2000 | Philadelphia band led by Questlove, house band for Jimmy Fallon
+Bone Thugs-n-Harmony | h | rappers | 1990 | Cleveland act that rapped Tha Crossroads
+Naughty by Nature | h | rappers | 1990 | New Jersey trio who rapped O.P.P.
+De La Soul | h | rappers | 1980,1990 | Long Island trio who made 3 Feet High and Rising
+The Beatles | e | rock | 1960 | Liverpool band who sang Hey Jude and Let It Be
+The Rolling Stones | e | rock | 1960,1970 | British band of Satisfaction with a tongue logo
+Queen | e | rock | 1970,1980 | British band who made We Will Rock You
+Led Zeppelin | e | rock | 1970 | British band who made Stairway to Heaven
+Pink Floyd | e | rock | 1970 | British band behind The Dark Side of the Moon
+The Who | m | rock | 1960,1970 | British band behind the rock opera Tommy
+The Doors | m | rock | 1960 | Los Angeles band of Break On Through and Riders on the Storm
+The Beach Boys | e | rock,pop | 1960 | California surf band who sang Good Vibrations
+The Monkees | e | rock,pop | 1960 | Made-for-TV band who sang I'm a Believer
+Creedence Clearwater Revival | m | rock | 1960,1970 | California band of Bad Moon Rising and Fortunate Son
+Grateful Dead | e | rock | 1960,1970,1980 | Jam band with dancing bears and devoted followers
+Fleetwood Mac | e | rock | 1970 | British-American band behind the album Rumours
+Eagles | e | rock | 1970 | California band who made Hotel California
+Aerosmith | e | rock | 1970,1980,1990 | Boston band who sang Dream On and Walk This Way
+Kiss | e | rock | 1970 | Face-painted band who sang Rock and Roll All Nite
+AC/DC | e | rock | 1970,1980 | Australian band behind Back in Black and Thunderstruck
+Black Sabbath | m | rock | 1970 | Birmingham heavy metal pioneers who made Iron Man
+Lynyrd Skynyrd | e | rock | 1970 | Southern band behind Free Bird and Sweet Home Alabama
+ZZ Top | e | rock | 1970,1980 | Texas trio with very long beards
+Van Halen | e | rock | 1980 | California band who made Jump and Panama
+Journey | e | rock | 1980 | San Francisco band who made Don't Stop Believin'
+Bon Jovi | e | rock | 1980 | New Jersey band behind Livin' on a Prayer
+Guns N' Roses | e | rock | 1980,1990 | Los Angeles band behind Sweet Child o' Mine
+Metallica | e | rock | 1980,1990 | Heavy metal band behind Enter Sandman
+Def Leppard | m | rock | 1980 | English band who made Pour Some Sugar on Me
+Mötley Crüe | m | rock | 1980 | Los Angeles band behind Girls, Girls, Girls
+Chicago | m | rock | 1970,1980 | Horn-driven band who made 25 or 6 to 4
+Boston | m | rock | 1970 | More Than a Feeling band
+Foreigner | m | rock | 1970,1980 | I Want to Know What Love Is band
+Styx | m | rock | 1970,1980 | Come Sail Away and Mr. Roboto band
+REO Speedwagon | m | rock | 1980 | Illinois band who made Keep On Loving You
+Toto | m | rock | 1980 | Los Angeles band behind Africa and Rosanna
+The Police | e | rock | 1980 | British trio who made Every Breath You Take
+U2 | e | rock | 1980,1990 | Dublin band who made With or Without You
+Blondie | m | rock | 1970,1980 | New York band behind Call Me and Heart of Glass
+Talking Heads | m | rock | 1980 | New York band behind Burning Down the House
+Ramones | m | rock | 1970 | New York punk band behind Blitzkrieg Bop
+Duran Duran | m | pop,rock | 1980 | British band behind Hungry Like the Wolf
+The Cure | m | rock | 1980 | British band behind Friday I'm in Love
+Depeche Mode | h | pop,rock | 1980,1990 | British electronic band behind Personal Jesus
+R.E.M. | m | rock | 1980,1990 | Georgia band behind Losing My Religion
+Nirvana | e | rock | 1990 | Seattle grunge band behind the album Nevermind
+Pearl Jam | e | rock | 1990 | Seattle band behind Alive and Jeremy
+Red Hot Chili Peppers | e | rock | 1990,2000 | Los Angeles band behind Californication and Under the Bridge
+Green Day | e | rock | 1990,2000 | California punk band behind American Idiot
+Blink-182 | e | rock | 1990,2000 | Pop punk trio who made All the Small Things
+No Doubt | m | rock,pop | 1990 | Anaheim band who made Don't Speak
+Weezer | m | rock | 1990,2000 | Buddy Holly and Beverly Hills band
+Smash Mouth | e | rock | 1990 | All Star band heard in Shrek
+Oasis | m | rock | 1990 | Manchester band behind Wonderwall
+Radiohead | m | rock | 1990,2000 | English band behind OK Computer and Creep
+Matchbox Twenty | m | rock | 1990,2000 | Rob Thomas band behind 3AM and Unwell
+Goo Goo Dolls | m | rock | 1990 | Buffalo band who made Iris
+Hootie & the Blowfish | m | rock | 1990 | South Carolina band behind Only Wanna Be with You
+Rage Against the Machine | m | rock | 1990 | Political rap metal band behind Killing in the Name
+Linkin Park | e | rock | 2000 | California band behind In the End and Numb
+Nickelback | e | rock | 2000 | Canadian band behind Photograph and How You Remind Me
+Creed | m | rock | 1990,2000 | Florida band behind With Arms Wide Open and Higher
+Evanescence | m | rock | 2000 | Amy Lee's band behind Bring Me to Life
+Foo Fighters | e | rock | 1990,2000 | Dave Grohl's band behind Everlong
+Coldplay | e | rock,pop | 2000,2010 | British band behind Yellow and Viva la Vida
+Maroon 5 | e | rock,pop | 2000,2010 | Los Angeles band behind Sugar and Moves Like Jagger
+The Killers | e | rock | 2000 | Las Vegas band behind Mr. Brightside
+Fall Out Boy | e | rock | 2000,2010 | Chicago band behind Sugar, We're Goin Down
+My Chemical Romance | m | rock | 2000 | New Jersey band behind Welcome to the Black Parade
+Panic! at the Disco | m | rock | 2000,2010 | High Hopes act fronted by Brendon Urie
+Paramore | m | rock | 2000,2010 | Tennessee band behind Misery Business
+Imagine Dragons | e | rock,pop | 2010 | Las Vegas band behind Radioactive and Believer
+Twenty One Pilots | m | rock,pop | 2010 | Ohio duo behind Stressed Out
+OneRepublic | m | rock,pop | 2000,2010 | Ryan Tedder's band behind Counting Stars
+Train | m | rock,pop | 2000 | San Francisco band behind Hey, Soul Sister
+The Lumineers | m | rock | 2010 | Denver folk band behind Ho Hey
+Mumford & Sons | m | rock | 2010 | British folk band behind I Will Wait
+Arctic Monkeys | m | rock | 2000,2010 | Sheffield band behind Do I Wanna Know?
+Måneskin | h | rock | 2020 | Italian Eurovision winners who covered Beggin'
+ABBA | e | pop | 1970 | Swedish quartet behind Dancing Queen and Mamma Mia
+Bee Gees | e | pop | 1970 | Falsetto siblings who made Stayin' Alive
+Earth, Wind & Fire | e | pop | 1970 | Funk band behind September
+Village People | e | pop | 1970 | Costumed disco act behind Y.M.C.A.
+Kool & the Gang | m | pop | 1970,1980 | Funk band behind Celebration
+The Carpenters | m | pop | 1970 | Sibling duo who sang We've Only Just Begun
+Simon & Garfunkel | e | pop,rock | 1960 | Folk duo behind The Sound of Silence
+Hall & Oates | m | pop,rock | 1980 | Duo behind Maneater and Rich Girl
+Eurythmics | m | pop | 1980 | Annie Lennox duo behind Sweet Dreams
+Wham! | m | pop | 1980 | British duo behind Last Christmas
+The Chicks | m | country | 1990,2000 | Texas trio behind Goodbye Earl and Wide Open Spaces
+Lady A | m | country | 2000,2010 | Nashville trio behind Need You Now
+Rascal Flatts | m | country | 2000 | Trio behind Bless the Broken Road
+Florida Georgia Line | m | country | 2010 | Duo behind Cruise
+Dan + Shay | m | country | 2010 | Duo behind Tequila and 10,000 Hours
+Zac Brown Band | m | country | 2000,2010 | Georgia act behind Chicken Fried
+Brooks & Dunn | m | country | 1990 | Duo behind Boot Scootin' Boogie
+Alabama | m | country | 1980 | Fort Payne band behind Mountain Music
+Old Dominion | h | country | 2010 | Nashville band behind One Man Band
+Little Big Town | h | country | 2010 | Quartet behind Girl Crush and Pontoon
+The Judds | h | country | 1980 | Mother and daughter duo Naomi and Wynonna
+Stray Kids | h | pop | 2010,2020 | K-pop band behind God's Menu
+Twice | h | pop | 2010,2020 | Nine-member K-pop girl act behind What Is Love?
+NewJeans | h | pop | 2020 | K-pop girl act behind Super Shy and Ditto
+Katseye | m | pop | 2020 | Global girl act behind Gnarly
+Pentatonix | m | pop | 2010 | Five-person a cappella act famous for Christmas albums
+The Wiggles | e | tv_personalities | 1990,2000 | Australian children's band in colorful skivvies
+Rush | h | rock | 1970,1980 | Canadian trio behind Tom Sawyer
+Genesis | h | rock | 1970,1980 | British band led by Peter Gabriel, then Phil Collins
+Heart | h | rock | 1970,1980 | Wilson sisters' band behind Barracuda
+Phish | h | rock | 1990 | Vermont jam band with a flavor of ice cream
+The Black Keys | h | rock | 2010 | Akron duo behind Lonely Boy
+The White Stripes | h | rock | 2000 | Red-dressed Detroit duo behind Seven Nation Army
+Slipknot | m | rock | 2000 | Masked Iowa metal band
+Korn | m | rock | 1990,2000 | Nu metal band behind Freak on a Leash
+System of a Down | m | rock | 2000 | Armenian American metal band behind Chop Suey!
+Tool | h | rock | 1990,2000 | Metal band behind Schism and Sober
+
+@ all_musicians
+Louis Armstrong | e |  | 1950,1960 | Gravel-voiced trumpeter who sang What a Wonderful World
+Ella Fitzgerald | e |  | 1950,1960 | First Lady of Song famous for scat singing
+Billie Holiday | m |  |  | Jazz singer known as Lady Day who sang Strange Fruit
+Duke Ellington | m |  |  | Jazz bandleader associated with Take the A Train
+Miles Davis | m |  | 1950,1960 | Jazz trumpeter behind Kind of Blue
+John Coltrane | m |  | 1950,1960 | Jazz saxophonist behind A Love Supreme
+B.B. King | m |  | 1950,1960,1970 | Blues guitarist whose guitar was named Lucille
+Kenny G | e |  | 1980,1990 | Curly-haired smooth jazz saxophonist
+Dizzy Gillespie | h |  | 1950 | Bebop trumpeter with puffed cheeks and a bent horn
+Thelonious Monk | h |  | 1950,1960 | Jazz pianist who composed 'Round Midnight
+Charlie Parker | h |  |  | Bebop saxophonist nicknamed Bird
+Muddy Waters | h |  | 1950 | Chicago blues singer of Mannish Boy
+Ludwig van Beethoven | e | historical |  | German composer who wrote symphonies after losing his hearing
+Wolfgang Amadeus Mozart | e | historical |  | Austrian child prodigy who composed The Magic Flute
+Johann Sebastian Bach | e | historical |  | German Baroque composer of the Brandenburg Concertos
+Pyotr Ilyich Tchaikovsky | m | historical |  | Russian composer of The Nutcracker and Swan Lake
+Frédéric Chopin | m | historical |  | Polish pianist who composed nocturnes and polonaises
+Antonio Vivaldi | m | historical |  | Italian composer of The Four Seasons
+John Williams | e |  | 1970,1980,1990 | Composer of the Star Wars and Jaws scores
+Hans Zimmer | m |  | 1990,2000,2010 | German film composer of Inception and The Lion King
+Luciano Pavarotti | m |  | 1970,1980,1990 | Italian opera tenor famous for Nessun Dorma
+Andrea Bocelli | m |  | 1990,2000 | Blind Italian tenor who sang Time to Say Goodbye
+Yo-Yo Ma | m |  | 1980,1990 | Celebrated cellist who has played for many US presidents
+Lang Lang | h |  | 2000 | Chinese concert pianist who played at the Beijing Olympics
+Itzhak Perlman | h |  | 1970,1980 | Israeli American violinist who played on Schindler's List
+Leonard Bernstein | h |  | 1950,1960 | Conductor who composed West Side Story
+Lin-Manuel Miranda | e | actors | 2010 | Creator and original star of the musical Hamilton
+Calvin Harris | m |  | 2010 | Scottish DJ behind Summer and This Is What You Came For
+Marshmello | m |  | 2010 | Masked DJ in a white bucket helmet
+David Guetta | m |  | 2000,2010 | French DJ behind Titanium
+Skrillex | m |  | 2010 | Dubstep producer with a half-shaved haircut
+Diplo | m |  | 2010 | Major Lazer DJ who often works with pop stars
+Avicii | m |  | 2010 | Swedish DJ behind Wake Me Up and Levels
+Tiësto | h |  | 2000,2010 | Dutch trance DJ who played at the Athens Olympics
+Deadmau5 | h |  | 2000,2010 | Canadian DJ who performs in a giant mouse head
+Steve Aoki | h |  | 2010 | DJ known for throwing cakes at the crowd
+Questlove | m |  | 2000,2010 | Drummer for the Roots who directed Summer of Soul
+Quincy Jones | e |  | 1960,1970,1980 | Producer of Michael Jackson's Thriller
+Burt Bacharach | h |  | 1960,1970 | Composer of Raindrops Keep Fallin' on My Head
+Celia Cruz | m |  | 1960,1970 | Cuban Queen of Salsa known for shouting Azúcar!
+Tito Puente | h |  | 1950,1960 | Bandleader and timbales player who wrote Oye Como Va
+Vicente Fernández | h |  | 1970,1980 | Mexican ranchera singer of Volver Volver
+Peso Pluma | m |  | 2020 | Mexican corridos singer who recorded Ella Baila Sola
+Woody Guthrie | h |  |  | Folk singer who wrote This Land Is Your Land
+Liberace | m |  | 1950,1970 | Flamboyant Las Vegas pianist with candelabras and sequins
+Yanni | h |  | 1990 | Greek keyboardist who performed at the Acropolis

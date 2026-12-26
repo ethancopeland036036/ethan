@@ -1,0 +1,475 @@
+# History: US presidents, historical figures, world leaders, scientists and inventors
+@ presidents,historical,world_leaders
+George Washington | e |  |  | Revolutionary War general who became first US president
+John Adams | e |  |  | Second US president, first to live in the White House
+Thomas Jefferson | e | inventors |  | Third US president who drafted the Declaration of Independence
+James Madison | e |  |  | Fourth US president, called Father of the Constitution
+James Monroe | m |  |  | Fifth US president with a famous foreign policy doctrine
+John Quincy Adams | m |  |  | Sixth US president and son of the second
+Andrew Jackson | e |  |  | Seventh US president, shown on the twenty-dollar bill
+Martin Van Buren | h |  |  | Eighth US president, a New Yorker who spoke Dutch first
+William Henry Harrison | m |  |  | Ninth US president, who died after one month in office
+John Tyler | h |  |  | Tenth US president, first to succeed after a president's death
+James K. Polk | m |  |  | Eleventh US president, who oversaw the Mexican-American War
+Zachary Taylor | h |  |  | Twelfth US president, nicknamed Old Rough and Ready
+Millard Fillmore | h |  |  | Thirteenth US president and last from the Whig Party
+Franklin Pierce | h |  |  | Fourteenth US president, the only one from New Hampshire
+James Buchanan | h |  |  | Fifteenth US president, a lifelong bachelor from Pennsylvania
+Abraham Lincoln | e |  |  | Sixteenth US president who gave the Gettysburg Address
+Andrew Johnson | m |  |  | Seventeenth US president and first to be impeached
+Ulysses S. Grant | e |  |  | Eighteenth US president who commanded the Union Army
+Rutherford B. Hayes | h |  |  | Nineteenth US president, who won the disputed 1876 election
+James A. Garfield | h |  |  | Twentieth US president, assassinated in 1881
+Chester A. Arthur | h |  |  | Twenty-first US president, known for impressive side whiskers
+Grover Cleveland | m |  |  | First president to serve two nonconsecutive terms
+Benjamin Harrison | h |  |  | President who was the grandson of another president
+William McKinley | m |  |  | Twenty-fifth US president, assassinated in Buffalo in 1901
+Theodore Roosevelt | e |  |  | Rough Rider president who inspired the teddy bear
+William Howard Taft | m |  |  | President who later became chief justice
+Woodrow Wilson | e |  |  | US president during World War I
+Warren G. Harding | h |  |  | Ohio president linked with the Teapot Dome scandal
+Calvin Coolidge | m |  |  | Thirtieth US president, nicknamed Silent Cal
+Herbert Hoover | e |  |  | US president when the Great Depression began
+Franklin D. Roosevelt | e |  |  | New Deal president who was elected four times
+Harry S. Truman | e |  |  | Missouri president who said The Buck Stops Here
+Dwight D. Eisenhower | e |  | 1950 | World War II general elected with the slogan I Like Ike
+John F. Kennedy | e |  | 1960 | Massachusetts president who set the Moon goal, assassinated in Dallas
+Lyndon B. Johnson | e |  | 1960 | Texan president who signed the Civil Rights Act of 1964
+Richard Nixon | e |  | 1960,1970 | President who resigned over Watergate
+Gerald Ford | e |  | 1970 | Michigan football player who became president after a resignation
+Jimmy Carter | e |  | 1970 | Peanut farmer president who built Habitat for Humanity homes
+@ presidents,world_leaders
+Ronald Reagan | e | historical,actors | 1980 | Former Hollywood actor who served as 40th US president
+George H.W. Bush | e | historical | 1980,1990 | 41st US president and father of the 43rd
+Bill Clinton | e |  | 1990 | Arkansas saxophone player who served as 42nd US president
+George W. Bush | e |  | 2000 | US president during the September 11 attacks
+Barack Obama | e | public_figures | 2000,2010 | Hawaii-born first Black president of the United States
+Donald Trump | e | public_figures,entrepreneurs,tv_personalities | 1980,2000,2010,2020 | 45th and 47th US president who hosted The Apprentice
+Joe Biden | e | public_figures | 2010,2020 | Longtime Delaware senator who served as 46th US president
+
+@ historical
+Benjamin Franklin | e | inventors,scientists |  | Founding Father who flew a kite in a lightning storm
+Alexander Hamilton | e |  |  | First Treasury secretary, on the ten-dollar bill
+Aaron Burr | m |  |  | Vice president who killed a political rival in a duel
+Paul Revere | e |  |  | Silversmith who made a midnight ride before Lexington
+Betsy Ross | e |  |  | Philadelphia seamstress traditionally credited with the first American flag
+John Hancock | e |  |  | Founding Father with a famously large signature
+Samuel Adams | e |  |  | Boston Tea Party patriot whose name is on beer
+Patrick Henry | m |  |  | Virginian who said Give me liberty or give me death
+Benedict Arnold | m |  |  | American general who switched sides to the British
+Marquis de Lafayette | m |  |  | French general who aided the American Revolution
+Thomas Paine | h |  |  | Pamphleteer who wrote Common Sense
+John Jay | h |  |  | First chief justice of the United States
+Nathan Hale | h |  |  | Patriot spy who regretted having but one life to lose
+Abigail Adams | e |  |  | First lady who urged her husband to Remember the Ladies
+Martha Washington | e |  |  | Very first first lady of the United States
+Dolley Madison | m |  |  | First lady credited with saving a portrait in 1814
+Mary Todd Lincoln | m |  |  | First lady who was at Ford's Theatre in 1865
+Eleanor Roosevelt | e |  |  | First lady who championed human rights at the UN
+Harriet Tubman | e |  |  | Underground Railroad conductor who led enslaved people to freedom
+Frederick Douglass | e |  |  | Escaped slavery to become a famous abolitionist speaker
+Sojourner Truth | m |  |  | Abolitionist known for the speech Ain't I a Woman?
+Harriet Beecher Stowe | m |  |  | Author of Uncle Tom's Cabin
+Susan B. Anthony | e |  |  | Women's suffrage leader who appeared on a dollar coin
+Elizabeth Cady Stanton | h |  |  | Suffragist who helped organize the 1848 Seneca Falls Convention
+Booker T. Washington | e |  |  | Educator who led the Tuskegee Institute
+W.E.B. Du Bois | m |  |  | Sociologist who co-founded the NAACP
+Ida B. Wells | m |  |  | Journalist who led a campaign against lynching
+Martin Luther King Jr. | e |  | 1950,1960 | Civil rights leader who gave the I Have a Dream speech
+Malcolm X | e |  | 1960 | Civil rights figure and former Nation of Islam minister
+Rosa Parks | e |  | 1950 | Refused to give up her Montgomery bus seat
+Coretta Scott King | m |  | 1960,1970 | Activist widow who helped establish a January federal holiday
+Thurgood Marshall | m |  | 1950,1960 | First Black justice on the US Supreme Court
+Medgar Evers | h |  | 1950,1960 | Mississippi NAACP leader assassinated in 1963
+Ruby Bridges | m |  | 1960 | Integrated a New Orleans elementary school at age six
+Helen Keller | e |  |  | Deafblind author who learned words at a water pump
+Anne Sullivan | m |  |  | Teacher called the Miracle Worker for educating Helen Keller
+Amelia Earhart | e |  |  | Aviator who vanished over the Pacific in 1937
+Charles Lindbergh | m |  |  | Pilot who flew solo nonstop from New York to Paris
+Bessie Coleman | m |  |  | First Black American woman to earn a pilot's license
+Neil Armstrong | e |  | 1960 | Apollo 11 astronaut who first walked on the Moon
+Buzz Aldrin | e |  | 1960 | Second person to walk on the Moon
+John Glenn | e |  | 1960 | First American to orbit Earth, later an Ohio senator
+Sally Ride | e | scientists | 1980 | First American woman in space
+Mae Jemison | m | scientists | 1990 | First Black woman in space
+Alan Shepard | m |  | 1960,1970 | First American in space, who later golfed on the Moon
+Yuri Gagarin | m |  | 1960 | Soviet cosmonaut who was first human in space
+Christa McAuliffe | m |  | 1980 | New Hampshire teacher aboard the space shuttle Challenger
+Christopher Columbus | e |  |  | Italian explorer who crossed the Atlantic in 1492
+Ferdinand Magellan | m |  |  | Portuguese explorer whose expedition first circled the globe
+Marco Polo | e |  |  | Venetian traveler to China with a pool game namesake
+Vasco da Gama | h |  |  | Portuguese explorer who sailed around Africa to India
+Leif Erikson | m |  |  | Norse explorer who reached North America before Columbus
+Amerigo Vespucci | m |  |  | Italian explorer whose first name inspired two continents
+Juan Ponce de León | m |  |  | Spanish explorer linked with the Fountain of Youth
+Captain James Cook | m |  |  | British navigator who mapped the Pacific and reached Hawaii
+Sir Francis Drake | h |  |  | English sea captain who circled the globe
+Ernest Shackleton | m |  |  | Antarctic explorer whose ship Endurance was crushed by ice
+Roald Amundsen | h |  |  | Norwegian explorer who first reached the South Pole
+Edmund Hillary | m |  | 1950 | New Zealander who climbed Everest with Tenzing Norgay
+Meriwether Lewis | m |  |  | Led an expedition west with William Clark
+Sacagawea | e |  |  | Shoshone woman who helped Lewis and Clark
+Pocahontas (historical) | e |  |  | Powhatan woman who married colonist John Rolfe
+Captain John Smith | m |  |  | English colonist who led Jamestown, Virginia
+Squanto | m |  |  | Patuxet man who helped the Plymouth Pilgrims
+Sitting Bull | m |  |  | Lakota leader at the time of Little Bighorn
+Crazy Horse | m |  |  | Lakota warrior honored by a huge South Dakota mountain carving
+Geronimo | e |  |  | Apache leader whose name is shouted when jumping
+Chief Joseph | h |  |  | Nez Perce leader who said I will fight no more forever
+Tecumseh | h |  |  | Shawnee leader who built a confederacy against US expansion
+Sequoyah | h | inventors |  | Creator of the Cherokee writing system
+George Armstrong Custer | m |  |  | Cavalry officer who made a last stand at Little Bighorn
+Daniel Boone | m |  |  | Frontiersman who blazed a trail into Kentucky
+Davy Crockett | e |  |  | Tennessee frontiersman who died at the Alamo
+Sam Houston | m |  |  | First president of the Republic of Texas
+Johnny Appleseed | e |  |  | John Chapman, who planted fruit trees across the Midwest
+Buffalo Bill | e |  |  | Scout who ran a famous Wild West show
+Annie Oakley | e |  |  | Sharpshooter who starred in a Wild West show
+Wyatt Earp | e |  |  | Lawman at the gunfight at the O.K. Corral
+Doc Holliday | m |  |  | Gambling dentist at the O.K. Corral
+Calamity Jane | m |  |  | Frontierswoman and storyteller of Deadwood, South Dakota
+Wild Bill Hickok | m |  |  | Lawman shot holding aces and eights
+Harry Houdini | e |  |  | Escape artist who freed himself from handcuffs and tanks
+P.T. Barnum | e | entrepreneurs |  | Showman behind The Greatest Show on Earth
+Mark Twain | e |  |  | Missouri author of Adventures of Huckleberry Finn
+Edgar Allan Poe | e |  |  | Author of The Raven and The Tell-Tale Heart
+Emily Dickinson | m |  |  | Reclusive Massachusetts poet who often wrote with dashes
+Walt Whitman | m |  |  | Bearded poet who wrote Leaves of Grass
+Henry David Thoreau | m |  |  | Author who lived beside Walden Pond
+Louisa May Alcott | e |  |  | Author of Little Women
+Laura Ingalls Wilder | m |  |  | Pioneer author of the Little House books
+Ernest Hemingway | e |  |  | Author of The Old Man and the Sea
+F. Scott Fitzgerald | e |  |  | Author of The Great Gatsby
+John Steinbeck | m |  |  | Author of The Grapes of Wrath
+Langston Hughes | m |  |  | Harlem Renaissance poet who wrote about dreams deferred
+Harper Lee | m |  | 1960 | Alabama author of To Kill a Mockingbird
+William Shakespeare | e |  |  | English playwright of Romeo and Juliet and Hamlet
+Charles Dickens | e |  |  | English author of A Christmas Carol
+Jane Austen | e |  |  | English author of Pride and Prejudice
+Mary Shelley | m |  |  | English author of Frankenstein
+Bram Stoker | m |  |  | Irish author of Dracula
+Arthur Conan Doyle | m |  |  | Doctor who created Sherlock Holmes
+Agatha Christie | e |  |  | English mystery writer who created Hercule Poirot
+Lewis Carroll | e |  |  | English author of Alice's Adventures in Wonderland
+Oscar Wilde | m |  |  | Witty Irish author of The Picture of Dorian Gray
+George Orwell | e |  |  | English author of 1984 and Animal Farm
+J.R.R. Tolkien | e |  | 1950,1960 | Oxford professor who wrote The Lord of the Rings
+C.S. Lewis | m |  | 1950 | Author of The Chronicles of Narnia
+Beatrix Potter | m |  |  | English author and illustrator of Peter Rabbit
+Hans Christian Andersen | m |  |  | Danish author of The Little Mermaid
+Leo Tolstoy | m |  |  | Russian author of War and Peace
+Victor Hugo | m |  |  | French author of Les Misérables
+Jules Verne | m |  |  | French author of Twenty Thousand Leagues Under the Seas
+Homer | m |  |  | Ancient Greek poet credited with The Odyssey
+Leonardo da Vinci | e | inventors,scientists |  | Renaissance artist who painted the Mona Lisa
+Michelangelo | e |  |  | Artist who painted the Sistine Chapel ceiling
+Vincent van Gogh | e |  |  | Dutch painter of The Starry Night
+Pablo Picasso | e |  |  | Spanish painter who co-founded Cubism
+Claude Monet | e |  |  | French Impressionist who painted water lilies
+Rembrandt | e |  |  | Dutch painter of The Night Watch
+Salvador Dalí | e |  |  | Mustached Spanish surrealist who painted melting clocks
+Frida Kahlo | e |  |  | Mexican painter known for self-portraits and joined eyebrows
+Andy Warhol | e |  | 1960,1970 | Pop artist who painted Campbell's Soup cans
+Georgia O'Keeffe | m |  |  | American painter of flowers and New Mexico landscapes
+Jackson Pollock | m |  | 1950 | Abstract painter famous for dripping and splashing paint
+Norman Rockwell | e |  | 1950,1960 | Illustrator of Saturday Evening Post covers
+Bob Ross | e | tv_personalities | 1980,1990 | Soft-spoken TV painter of happy little trees
+Auguste Rodin | h |  |  | French sculptor of The Thinker
+Johannes Vermeer | h |  |  | Dutch painter of Girl with a Pearl Earring
+Edvard Munch | h |  |  | Norwegian painter of The Scream
+Frank Lloyd Wright | m |  |  | American architect who designed Fallingwater
+Gustave Eiffel | m | inventors |  | Engineer whose company built a famous Paris tower
+Socrates | e |  |  | Greek philosopher who drank hemlock
+Plato | e |  |  | Greek philosopher who wrote The Republic
+Aristotle | e | scientists |  | Greek philosopher who tutored Alexander the Great
+Confucius | e |  |  | Ancient Chinese philosopher known for wise sayings
+Sun Tzu | m |  |  | Chinese strategist credited with The Art of War
+Karl Marx | e |  |  | German philosopher who co-wrote The Communist Manifesto
+Friedrich Nietzsche | h |  |  | German philosopher who wrote God is dead
+René Descartes | h | scientists |  | French thinker who said I think, therefore I am
+Hercules Mulligan | h |  |  | Tailor who spied for the Patriots in New York
+Joan of Arc | e |  |  | French teenager who led troops at Orléans
+Florence Nightingale | e |  |  | British nurse called the Lady with the Lamp
+Clara Barton | m |  |  | Civil War nurse who founded the American Red Cross
+Marie Antoinette | e |  |  | French queen linked with the phrase let them eat cake
+Anne Frank | e |  |  | Jewish teenager whose wartime diary became world famous
+Oskar Schindler | m |  |  | Factory owner who saved about 1,200 Jews
+Mahatma Gandhi | e | world_leaders |  | Indian independence leader who practiced nonviolent resistance
+Guy Fawkes | m |  |  | Gunpowder Plot conspirator remembered on November 5
+William Wallace | m |  |  | Scottish independence hero portrayed in Braveheart
+Rasputin | e |  |  | Russian mystic who influenced the last tsar's family
+Anastasia Romanov | m |  |  | Tsar's daughter who inspired legends and an animated film
+Lawrence of Arabia | m |  |  | British officer who fought in the Arab Revolt
+Nostradamus | m |  |  | French astrologer known for cryptic prophecies
+Martin Luther | e |  |  | German monk who sparked the Protestant Reformation
+Saint Patrick | e |  |  | Patron of Ireland said to have driven out snakes
+Saint Nicholas | m |  |  | Bishop of Myra who inspired Santa Claus
+Spartacus | m |  |  | Gladiator who led a slave revolt against Rome
+Hannibal Barca | m |  |  | Carthaginian general who crossed the Alps with elephants
+Leonidas | m | world_leaders |  | Spartan king who fell at Thermopylae
+Marcus Aurelius | m | world_leaders |  | Philosopher emperor who wrote Meditations
+Mark Antony | e |  |  | Roman general who loved Cleopatra
+Brutus | m |  |  | Roman senator who helped stab Julius Caesar
+George Patton | m |  |  | US tank general in World War II
+Douglas MacArthur | m |  |  | US general who said I shall return
+Audie Murphy | h | actors | 1950 | Decorated World War II soldier who became a Western actor
+Jesse Owens | e | olympics |  | American sprinter who won four golds in Berlin in 1936
+Jackie Robinson | e | mlb | 1950 | Brooklyn Dodger who broke baseball's color barrier
+Babe Ruth | e | mlb |  | Yankees slugger nicknamed the Sultan of Swat
+Muhammad Ali | e | combat | 1960,1970 | Boxing champion who floated like a butterfly
+Charlie Chaplin | e | actors,comedians |  | Silent film star who played the Little Tramp
+Marilyn Monroe | e | actors,movie_stars | 1950 | Blonde star of Some Like It Hot
+Emily Post | h |  |  | Author famous for rules of good manners
+Fred Rogers | e | tv_personalities | 1970,1980,1990 | Cardigan-wearing host of a gentle children's neighborhood
+Walter Cronkite | m | tv_personalities | 1960,1970 | CBS anchorman called the most trusted man in America
+Harvey Milk | m |  | 1970 | San Francisco politician and gay rights pioneer
+Robert F. Kennedy | m |  | 1960 | US attorney general and senator assassinated in 1968
+Henry Kissinger | m |  | 1970 | German-born secretary of state under Nixon and Ford
+Shirley Chisholm | m |  | 1960,1970 | First Black woman elected to the US Congress
+Julia Child | e | tv_personalities | 1960,1970 | Tall TV chef who wrote Mastering the Art of French Cooking
+Molly Brown | m |  |  | Unsinkable Titanic survivor from Denver
+Nellie Bly | h |  |  | Journalist who circled the globe in 72 days
+Phillis Wheatley | h |  |  | First published African American woman poet
+Jane Addams | h |  |  | Hull House founder who won a Nobel Peace Prize
+Francis Scott Key | e |  |  | Lawyer who wrote The Star-Spangled Banner
+Noah Webster | m |  |  | Connecticut author of an American dictionary
+
+@ world_leaders,historical
+Julius Caesar | e |  |  | Roman ruler stabbed on the Ides of March
+Cleopatra | e |  |  | Last queen of ancient Egypt
+Tutankhamun | e |  |  | Boy pharaoh whose golden tomb was found in 1922
+Ramses II | m |  |  | Long-reigning pharaoh who built Abu Simbel
+Nefertiti | m |  |  | Egyptian queen famous for a painted bust
+Alexander the Great | e |  |  | Macedonian king who conquered an empire by age 30
+Augustus | m |  |  | First Roman emperor, with a month named after him
+Constantine the Great | h |  |  | Roman emperor who embraced Christianity
+Charlemagne | m |  |  | Frankish king crowned emperor in the year 800
+William the Conqueror | m |  |  | Norman duke who won the Battle of Hastings
+Richard the Lionheart | m |  |  | English king who fought in the Third Crusade
+King Henry VIII | e |  |  | Tudor monarch who had six wives
+Queen Elizabeth I | e |  |  | Tudor monarch whose navy faced the Spanish Armada
+Mary, Queen of Scots | m |  |  | Stuart monarch executed on orders of her cousin
+King George III | e |  |  | British monarch who lost the American colonies
+Queen Victoria | e |  |  | British monarch from 1837 to 1901 with an era named after her
+Napoleon Bonaparte | e |  |  | French emperor defeated at Waterloo
+King Louis XIV | m |  |  | French monarch who expanded the Palace of Versailles
+Catherine the Great | m |  |  | German-born empress who expanded Russia
+Peter the Great | m |  |  | Tall tsar who founded St. Petersburg
+Nicholas II | h |  |  | Last tsar of Russia
+Genghis Khan | e |  |  | Founder of the Mongol Empire
+Kublai Khan | h |  |  | Mongol emperor who founded China's Yuan dynasty
+Suleiman the Magnificent | h |  |  | Ottoman sultan who besieged Vienna in 1529
+Saladin | h |  |  | Muslim sultan who recaptured Jerusalem in 1187
+Montezuma II | m |  |  | Aztec emperor when Hernán Cortés arrived
+Mansa Musa | m |  |  | Fabulously rich ruler of the Mali Empire
+Simón Bolívar | m |  |  | Liberator of much of South America
+Benito Juárez | h |  |  | Zapotec lawyer who became president of Mexico
+Queen Liliʻuokalani | h |  |  | Last monarch of the Hawaiian Kingdom
+King Kamehameha I | h |  |  | Ruler who united the Hawaiian Islands
+Otto von Bismarck | h |  |  | Iron Chancellor who unified Germany
+Winston Churchill | e |  |  | Cigar-smoking British prime minister during World War II
+Charles de Gaulle | m |  | 1950,1960 | Free French leader with a Paris airport named after him
+Mustafa Kemal Atatürk | h |  |  | Founder and first president of modern Turkey
+Haile Selassie | h |  |  | Ethiopian emperor revered by Rastafarians
+Queen Elizabeth II | e | public_figures | 1950,1960,1970,1980,1990,2000 | British monarch for seventy years who loved corgis
+Nikita Khrushchev | m |  | 1950,1960 | Soviet leader during the Cuban Missile Crisis
+Mikhail Gorbachev | e |  | 1980 | Last leader of the Soviet Union
+Nelson Mandela | e |  | 1990 | Anti-apartheid prisoner who became South Africa's president
+Margaret Thatcher | e |  | 1980 | Iron Lady who was Britain's first woman prime minister
+Jawaharlal Nehru | h |  | 1950,1960 | First prime minister of independent India
+Indira Gandhi | m |  | 1960,1970,1980 | First woman to be prime minister of India
+Golda Meir | m |  | 1970 | Milwaukee-raised woman who was prime minister of Israel
+David Ben-Gurion | h |  | 1950 | First prime minister of Israel
+Yitzhak Rabin | h |  | 1970,1990 | Israeli prime minister who signed the Oslo Accords
+Anwar Sadat | h |  | 1970 | Egyptian president who signed the Camp David Accords
+Lech Wałęsa | h |  | 1980,1990 | Shipyard electrician who became president of Poland
+Václav Havel | h |  | 1980,1990 | Playwright who became president of Czechoslovakia
+Boris Yeltsin | m |  | 1990 | First president of the Russian Federation
+Pope John Paul II | e |  | 1980,1990 | Polish leader of the Catholic Church from 1978 to 2005
+Benazir Bhutto | h |  | 1980,1990 | First woman to be prime minister of Pakistan
+Corazon Aquino | h |  | 1980 | First woman president of the Philippines
+Lee Kuan Yew | h |  | 1960,1970,1980 | First prime minister of Singapore
+Kwame Nkrumah | h |  | 1950,1960 | First president of Ghana
+Eva Perón | m |  |  | Argentine first lady who inspired the musical Evita
+
+@ world_leaders
+King Charles III | e | public_figures | 1980,2020 | British monarch who waited decades as Prince of Wales
+Tony Blair | m |  | 1990,2000 | UK prime minister from 1997 to 2007
+Gordon Brown | h |  | 2000 | UK prime minister from 2007 to 2010
+David Cameron | m |  | 2010 | UK prime minister from 2010 to 2016
+Theresa May | m |  | 2010 | UK prime minister from 2016 to 2019
+Boris Johnson | e |  | 2010,2020 | Messy-haired UK prime minister from 2019 to 2022
+Liz Truss | m |  | 2020 | UK prime minister for just 49 days in 2022
+Rishi Sunak | m |  | 2020 | UK prime minister from 2022 to 2024
+Keir Starmer | m |  | 2020 | Labour leader who became UK prime minister in 2024
+Justin Trudeau | e |  | 2010,2020 | Prime minister of Canada from 2015 to 2025
+Pierre Trudeau | h |  | 1970,1980 | Canadian prime minister whose son later held the job
+Stephen Harper | h |  | 2000,2010 | Prime minister of Canada from 2006 to 2015
+Mark Carney | m |  | 2020 | Central banker who became Canadian prime minister in 2025
+Angela Merkel | e |  | 2000,2010 | Chancellor of Germany from 2005 to 2021
+Olaf Scholz | h |  | 2020 | Chancellor of Germany from 2021 to 2025
+Friedrich Merz | h |  | 2020 | Tall conservative who became German chancellor in 2025
+Helmut Kohl | h | historical | 1980,1990 | Chancellor during German reunification
+Emmanuel Macron | m |  | 2010,2020 | Former banker elected president of France in 2017
+François Hollande | h |  | 2010 | President of France from 2012 to 2017
+François Mitterrand | h | historical | 1980,1990 | President of France from 1981 to 1995
+Volodymyr Zelenskyy | e |  | 2020 | Former comedian elected president of Ukraine in 2019
+Giorgia Meloni | m |  | 2020 | First woman to be prime minister of Italy
+Narendra Modi | m |  | 2010,2020 | Gujarat politician who became Indian prime minister in 2014
+Xi Jinping | m |  | 2010,2020 | Chinese leader who became president in 2013
+Shinzo Abe | m |  | 2010 | Longest-serving prime minister of Japan
+Recep Tayyip Erdoğan | h |  | 2000,2010 | Istanbul mayor who became president of Turkey in 2014
+Luiz Inácio Lula da Silva | h |  | 2000,2020 | Metalworker and union leader who became president of Brazil
+Javier Milei | m |  | 2020 | Economist with wild hair elected president of Argentina
+Claudia Sheinbaum | m | scientists | 2020 | Climate scientist who became first woman president of Mexico
+Vicente Fox | h |  | 2000 | President of Mexico from 2000 to 2006
+Andrés Manuel López Obrador | h |  | 2010,2020 | President of Mexico from 2018 to 2024
+Michelle Bachelet | h |  | 2000,2010 | Pediatrician who was first woman president of Chile
+Nayib Bukele | h |  | 2020 | Salvadoran president who made Bitcoin legal tender
+Jacinda Ardern | m |  | 2010,2020 | Prime minister of New Zealand from 2017 to 2023
+Julia Gillard | h |  | 2010 | First woman to be prime minister of Australia
+Anthony Albanese | h |  | 2020 | Labor politician who became Australian prime minister in 2022
+Ellen Johnson Sirleaf | h |  | 2000,2010 | Liberian president and first elected woman leader in Africa
+Kofi Annan | m |  | 1990,2000 | Ghanaian who led the United Nations from 1997 to 2006
+Ban Ki-moon | h |  | 2000,2010 | South Korean who led the United Nations
+Pope Benedict XVI | m |  | 2000,2010 | German head of the Catholic Church who resigned in 2013
+Ursula von der Leyen | h |  | 2010,2020 | German who became European Commission president in 2019
+Sanna Marin | h |  | 2010,2020 | Finnish prime minister who took office at age 34
+
+@ scientists
+Albert Einstein | e | historical |  | Wild-haired physicist behind E equals mc squared
+Isaac Newton | e | historical |  | English physicist linked with a falling apple and gravity
+Marie Curie | e | historical |  | Polish-born pioneer of radioactivity who won two Nobel Prizes
+Charles Darwin | e | historical |  | Naturalist who wrote On the Origin of Species
+Galileo Galilei | e | historical,inventors |  | Italian astronomer who discovered four moons of Jupiter
+Stephen Hawking | e | public_figures | 1980,1990,2000 | Wheelchair-using physicist who wrote A Brief History of Time
+Jane Goodall | e | public_figures | 1960,1970,1980 | British primatologist who lived among chimpanzees in Tanzania
+Carl Sagan | m | tv_personalities | 1980 | Astronomer who hosted the original Cosmos
+J. Robert Oppenheimer | e | historical |  | Physicist who led the Los Alamos laboratory
+Louis Pasteur | e | historical |  | French chemist whose name is on heat-treated milk
+Nicolaus Copernicus | m | historical |  | Polish astronomer who placed the Sun at the center
+Johannes Kepler | m | historical |  | German astronomer who found laws of planetary motion
+George Washington Carver | e | historical,inventors |  | Tuskegee agricultural researcher famous for his work with peanuts
+Katherine Johnson | m | historical | 1960 | NASA mathematician portrayed in Hidden Figures
+Rosalind Franklin | m | historical | 1950 | Chemist whose X-ray images helped reveal DNA's structure
+Francis Crick | h | historical | 1950,1960 | British co-discoverer of the DNA double helix
+Gregor Mendel | m | historical |  | Monk who studied heredity with pea plants
+Alexander Fleming | m | historical |  | Scottish discoverer of penicillin
+Jonas Salk | m | historical,inventors | 1950 | Developer of the first successful polio vaccine
+Edward Jenner | h | historical |  | English doctor who pioneered the smallpox vaccine
+Sigmund Freud | e | historical |  | Austrian founder of psychoanalysis who studied dreams
+Carl Jung | m | historical |  | Swiss psychiatrist who described introverts and extroverts
+Ivan Pavlov | m | historical |  | Russian physiologist who conditioned dogs to salivate
+B.F. Skinner | h |  | 1950,1960,1970 | Behaviorist who studied rewards using pigeons in boxes
+Abraham Maslow | h |  | 1950,1960 | Psychologist behind the hierarchy of needs
+Archimedes | m | historical,inventors |  | Greek mathematician said to have shouted Eureka! in the bath
+Pythagoras | e | historical |  | Greek mathematician linked with a right triangle theorem
+Euclid | m | historical |  | Greek mathematician called the father of geometry
+Hippocrates | m | historical |  | Greek physician whose oath is associated with doctors
+Ptolemy | h | historical |  | Ancient astronomer who put Earth at the center
+Hypatia | h | historical |  | Woman mathematician of ancient Alexandria
+Niels Bohr | m | historical |  | Danish physicist with a famous model of the atom
+Erwin Schrödinger | m | historical |  | Physicist who imagined a cat both alive and dead
+Werner Heisenberg | h | historical |  | German physicist behind the uncertainty principle
+Max Planck | h | historical |  | German physicist who originated quantum theory
+Enrico Fermi | h | historical |  | Italian American physicist who built the first nuclear reactor
+Richard Feynman | m |  | 1960,1980 | Bongo-playing American physicist who investigated the Challenger disaster
+Edwin Hubble | m | historical |  | Astronomer with a famous space telescope named after him
+Edmond Halley | m | historical |  | English astronomer whose comet returns about every 76 years
+Dmitri Mendeleev | m | historical |  | Russian chemist who created a periodic table
+Antoine Lavoisier | h | historical |  | French chemist who named oxygen and died by guillotine
+Robert Boyle | h | historical |  | Irish chemist with a law about gas pressure
+Michael Faraday | m | historical,inventors |  | English scientist who discovered electromagnetic induction
+James Clerk Maxwell | h | historical |  | Scottish physicist whose equations united electricity and magnetism
+Ernest Rutherford | h | historical |  | New Zealand physicist who discovered the atomic nucleus
+John Dalton | h | historical |  | English chemist who developed an early atomic theory
+Ada Lovelace | m | historical,inventors |  | Lord Byron's daughter, often called the first computer programmer
+Alan Turing | e | historical,inventors |  | British mathematician who helped break the Enigma code
+Grace Hopper | m | inventors | 1950,1960 | Navy rear admiral who pioneered computer programming
+Tim Berners-Lee | m | inventors | 1990 | British creator of the World Wide Web
+Robert Hooke | h | historical |  | English scientist who named cells in Micrographia
+Antonie van Leeuwenhoek | h | historical |  | Dutch microscope maker who first observed bacteria
+Carl Linnaeus | h | historical |  | Swedish botanist who created two-part species names
+John James Audubon | m | historical |  | Artist and naturalist who painted The Birds of America
+John Muir | m | historical |  | Scottish-born naturalist who championed Yosemite
+Rachel Carson | m | historical | 1950,1960 | Marine biologist who wrote Silent Spring
+Dian Fossey | m |  | 1970,1980 | Gorilla researcher portrayed in Gorillas in the Mist
+Jacques Cousteau | m | tv_personalities,inventors | 1950,1960,1970 | French ocean explorer in a red cap aboard Calypso
+Sylvia Earle | h |  | 1970,1980 | Oceanographer nicknamed Her Deepness
+Robert Ballard | h |  | 1980 | Oceanographer who found the wreck of the Titanic
+Mary Anning | h | historical |  | English fossil hunter who found ichthyosaurs at Lyme Regis
+Alfred Wegener | h | historical |  | German scientist who proposed continental drift
+Barbara McClintock | h |  | 1950,1980 | Nobel-winning geneticist who studied jumping genes in corn
+Percy Spencer | h | inventors |  | Engineer who invented the microwave oven
+Vera Rubin | h |  | 1970 | Astronomer whose galaxy studies supported dark matter
+Annie Jump Cannon | h | historical |  | Harvard astronomer who classified hundreds of thousands of stars
+Clyde Tombaugh | h | historical |  | American astronomer who discovered Pluto
+Jennifer Doudna | h | inventors | 2010,2020 | Nobel-winning biochemist who helped develop CRISPR gene editing
+Katalin Karikó | h |  | 2020 | Hungarian-born biochemist whose mRNA research enabled COVID-19 vaccines
+Brian Cox (physicist) | h | tv_personalities | 2010 | British science presenter who once played keyboards in a pop band
+Michio Kaku | m | tv_personalities | 2000,2010 | White-haired physicist who popularizes string theory
+Steven Pinker | h |  | 1990,2000,2010 | Curly-haired Harvard psychologist who wrote The Blank Slate
+Richard Dawkins | h |  | 1970,2000 | British biologist who wrote The Selfish Gene
+Dorothy Vaughan | h | historical | 1950,1960 | NASA computing supervisor portrayed by Octavia Spencer
+Mary Jackson | h | historical | 1950,1960 | First Black woman engineer at NASA
+Elizabeth Blackwell | m | historical |  | First woman to earn a medical degree in America
+Charles Drew | h | historical,inventors |  | Surgeon who pioneered large-scale blood banks
+
+@ inventors
+Thomas Edison | e | historical,entrepreneurs |  | Menlo Park inventor of the phonograph and practical light bulb
+Nikola Tesla | e | historical,scientists |  | Serbian American pioneer of alternating current electricity
+Alexander Graham Bell | e | historical |  | Scottish-born inventor who patented the telephone
+Wright Brothers | e | historical |  | Ohio bicycle makers who flew at Kitty Hawk
+Eli Whitney | e | historical |  | Inventor of the cotton gin
+Samuel Morse | e | historical |  | Painter who developed a dot and dash telegraph code
+Johannes Gutenberg | m | historical |  | German printer who introduced movable type to Europe
+Robert Fulton | m | historical |  | Steamboat pioneer who built the Clermont
+James Watt | m | historical |  | Scottish engineer who improved the steam engine
+George Eastman | m | historical,entrepreneurs |  | Kodak founder who made photography popular
+Louis Braille | e | historical |  | Blind Frenchman who created a raised-dot reading system
+Alfred Nobel | m | historical |  | Swedish dynamite inventor who funded famous prizes
+Guglielmo Marconi | m | historical |  | Italian pioneer of radio
+Elisha Otis | h | historical |  | Inventor of the safety elevator brake
+Isaac Singer | h | historical,entrepreneurs |  | Businessman who improved and sold sewing machines
+Cyrus McCormick | h | historical |  | Virginian known for the mechanical reaper
+John Deere | e | historical,entrepreneurs |  | Blacksmith whose steel plow led to green tractors
+Charles Goodyear | m | historical |  | Developer of vulcanized rubber whose name is on tires
+Samuel Colt | m | historical,entrepreneurs |  | Connecticut manufacturer who popularized the revolver
+Garrett Morgan | m | historical |  | Ohio inventor of a three-position traffic signal
+Granville Woods | h | historical |  | Inventor who patented a telegraph for moving trains
+Lewis Latimer | h | historical |  | Draftsman who improved carbon filaments for light bulbs
+Elijah McCoy | m | historical |  | Engine lubricator inventor linked with a phrase about the real thing
+Hedy Lamarr | m | actors,historical |  | Hollywood star who co-invented a frequency-hopping radio system
+Philo Farnsworth | m | historical |  | Utah-born pioneer of electronic television
+Karl Benz | m | historical,entrepreneurs |  | German engineer who patented a gasoline-powered car in 1886
+Gottlieb Daimler | h | historical |  | German engine pioneer who worked with Wilhelm Maybach
+Rudolf Diesel | m | historical |  | German engineer with a fuel and engine named after him
+Ferdinand Porsche | m | historical,entrepreneurs |  | Engineer who designed the original Volkswagen Beetle
+Igor Sikorsky | h | historical |  | Russian American helicopter pioneer
+Robert Goddard | h | historical,scientists |  | American who launched the first liquid-fueled rocket
+Willis Carrier | h | historical |  | Engineer credited with inventing modern air conditioning
+Clarence Birdseye | m | historical,entrepreneurs |  | Quick-frozen food pioneer
+George Ferris | m | historical |  | Engineer who built a giant wheel for Chicago in 1893
+John Pemberton | m | historical |  | Atlanta pharmacist who created Coca-Cola
+Will Keith Kellogg | m | historical,entrepreneurs |  | Michigan corn flakes maker who founded a cereal company
+James Naismith | m | historical,college_basketball |  | Teacher who invented basketball with peach baskets
+King Camp Gillette | h | historical,entrepreneurs |  | Businessman who popularized the disposable safety razor blade
+Ernő Rubik | m |  | 1980 | Hungarian professor who created a colorful twisting cube puzzle
+George de Mestral | h |  | 1950 | Swiss engineer who invented Velcro after a walk
+Earl Tupper | h | entrepreneurs | 1950 | Creator of plastic food containers sold at home parties
+Les Paul | m | rock | 1950 | Guitarist with a famous Gibson electric guitar model
+Leo Fender | m | entrepreneurs | 1950,1960 | California maker of the Stratocaster and Telecaster guitars
+Robert Moog | h |  | 1960,1970 | Engineer who created a pioneering music synthesizer
+Lonnie Johnson | m | scientists | 1990 | NASA engineer who invented the Super Soaker water gun
+Martin Cooper | h |  | 1970 | Motorola engineer who made the first handheld cell phone call
+Dean Kamen | h | entrepreneurs | 2000 | Inventor of the Segway
+James Dyson | m | entrepreneurs | 1990,2000 | British inventor of the bagless vacuum cleaner
+Ron Popeil | m | tv_personalities,entrepreneurs | 1970,1980,1990 | Infomercial star who said Set it and forget it
+Ralph Baer | h |  | 1960,1970 | Engineer called the father of video games
+Nolan Bushnell | h | entrepreneurs | 1970,1980 | Atari co-founder who also started Chuck E. Cheese
+Shigeru Miyamoto | m |  | 1980,1990 | Nintendo designer who created Mario and Zelda
+Mary Anderson | h | historical |  | Alabama inventor of an early windshield wiper
+Stephanie Kwolek | h | scientists | 1960,1970 | DuPont chemist who invented Kevlar
+Bette Nesmith Graham | h | entrepreneurs | 1950,1960 | Typist who invented Liquid Paper correction fluid
+Joseph Armand Bombardier | h | historical,entrepreneurs |  | Quebec inventor who developed the snowmobile and Ski-Doo
+Momofuku Ando | h | entrepreneurs | 1950,1960,1970 | Inventor of instant ramen noodles

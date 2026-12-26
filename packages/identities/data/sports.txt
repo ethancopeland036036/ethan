@@ -1,0 +1,1337 @@
+# Sports: athletes and a few famous coaches
+
+@ nba
+LeBron James | e | olympics,entrepreneurs | 2000,2010,2020 | Forward from Akron who broke the NBA career scoring record
+Stephen Curry | e | olympics | 2010,2020 | Golden State Warriors guard and record three-point shooter
+Michael Jordan | e | olympics,entrepreneurs,college_basketball | 1980,1990 | Six-time NBA champion with the Chicago Bulls
+Kobe Bryant | e | olympics | 2000,2010 | Five-time NBA champion who spent 20 seasons with the Lakers
+Shaquille O'Neal | e | tv_personalities,college_basketball | 1990,2000 | Dominant NBA center turned TV analyst
+Magic Johnson | e | olympics,college_basketball,entrepreneurs | 1980 | Point guard who led the Showtime Lakers to five titles
+Larry Bird | e | olympics,college_basketball | 1980 | Boston Celtics forward from French Lick, Indiana
+Kevin Durant | e | olympics | 2010,2020 | Slim seven-foot scorer who won two titles with Golden State
+Giannis Antetokounmpo | e |  | 2010,2020 | Greek forward who led Milwaukee to the 2021 championship
+Kareem Abdul-Jabbar | e | college_basketball | 1970,1980 | Six-time MVP center famous for the skyhook
+Wilt Chamberlain | e | college_basketball | 1960 | Center who scored 100 points in one game
+Bill Russell | e | college_basketball,olympics | 1950,1960 | Boston Celtics center with eleven championship rings
+Tim Duncan | e |  | 2000,2010 | Quiet San Antonio Spurs big man with five titles
+Charles Barkley | e | tv_personalities,olympics | 1990 | Outspoken power forward turned TV analyst
+Dennis Rodman | e | reality_tv | 1990 | Rebounding champion known for colorful hair and piercings
+Scottie Pippen | e | olympics | 1990 | Chicago Bulls forward and six-time NBA champion
+Allen Iverson | e | college_basketball | 2000 | Philadelphia 76ers guard known for his crossover and practice rant
+Dirk Nowitzki | e |  | 2000,2010 | German forward who won the 2011 title with Dallas
+Dwyane Wade | e | olympics | 2000,2010 | Guard who won three championships with the Miami Heat
+Kevin Garnett | e |  | 2000 | Intense forward for Minnesota and the 2008 champion Celtics
+Hakeem Olajuwon | m | college_basketball | 1990 | Nigerian-born Houston center known for the Dream Shake
+Karl Malone | e | olympics | 1990 | Utah Jazz power forward nicknamed the Mailman
+John Stockton | m | olympics | 1990 | Utah Jazz point guard and career assists record holder
+Patrick Ewing | e | college_basketball,olympics | 1990 | New York Knicks center and Georgetown star
+David Robinson | m | olympics,college_basketball | 1990 | San Antonio Spurs center nicknamed the Admiral
+Julius Erving | e |  | 1970,1980 | High-flying Philadelphia 76ers forward known as Dr. J
+Jerry West | m |  | 1960,1970 | Lakers guard widely said to be the NBA logo silhouette
+Oscar Robertson | m | college_basketball | 1960 | First NBA player to average a triple-double for a season
+Yao Ming | e |  | 2000 | Houston Rockets center from China, seven feet six inches tall
+James Harden | e |  | 2010,2020 | Bearded scoring guard who won MVP with the Houston Rockets
+Russell Westbrook | e |  | 2010 | Explosive guard who won MVP averaging a triple-double in 2017
+Kawhi Leonard | e |  | 2010,2020 | Quiet forward and Finals MVP for the Spurs and Raptors
+Chris Paul | e |  | 2000,2010 | Point guard who starred in insurance commercials as Cliff's twin
+Carmelo Anthony | e | olympics,college_basketball | 2000,2010 | Forward who won a Syracuse title and starred for the Knicks
+Vince Carter | e |  | 2000 | Star dunker nicknamed Air Canada who played 22 seasons
+Tracy McGrady | m |  | 2000 | Magic and Rockets scorer who got 13 points in 33 seconds
+Ray Allen | m |  | 2000 | Sharpshooter who hit a famous Finals corner three for Miami
+Paul Pierce | e |  | 2000 | Boston Celtics forward nicknamed The Truth
+Reggie Miller | m | tv_personalities | 1990 | Indiana Pacers sharpshooter who tormented the Knicks
+Steve Nash | e |  | 2000 | Canadian point guard who won two MVPs with Phoenix
+Jason Kidd | m |  | 2000 | Pass-first point guard who later coached the Dallas Mavericks
+Tony Parker | m |  | 2000,2010 | French point guard who won four titles with San Antonio
+Manu Ginobili | m | olympics | 2000,2010 | Argentine sixth man who popularized the Euro step
+Pau Gasol | m |  | 2000,2010 | Spanish big man who won two titles with the Lakers
+Dwight Howard | e |  | 2000,2010 | Orlando Magic center who dunked in a Superman cape
+Blake Griffin | m | college_basketball | 2010 | High-flying Clippers forward who dunked over a car
+Anthony Davis | e | college_basketball | 2010,2020 | Big man from Kentucky known for his famous unibrow
+Kyrie Irving | e |  | 2010,2020 | Dazzling ball handler who hit the 2016 Finals-winning three
+Klay Thompson | e |  | 2010,2020 | Splash Brother who scored 37 points in one quarter
+Draymond Green | e |  | 2010,2020 | Fiery defender on four Golden State championship teams
+Damian Lillard | m |  | 2010,2020 | Portland star guard known for deep shots and tapping his wrist
+Luka Doncic | e |  | 2010,2020 | Slovenian star shockingly traded from Dallas to the Lakers
+Nikola Jokic | m |  | 2020 | Serbian center and MVP nicknamed the Joker
+Joel Embiid | m |  | 2010,2020 | Cameroon-born Philadelphia center who won the 2023 MVP award
+Jayson Tatum | e |  | 2010,2020 | Forward who led Boston to the 2024 championship
+Jaylen Brown | m |  | 2020 | Boston Celtics wing named 2024 Finals MVP
+Ja Morant | e |  | 2020 | High-flying guard drafted second overall by Memphis in 2019
+Trae Young | m | college_basketball | 2010,2020 | Small guard from Oklahoma known for long-range threes
+Devin Booker | m |  | 2010,2020 | Phoenix Suns guard who once scored 70 points
+Zion Williamson | e | college_basketball | 2010,2020 | Powerful Duke dunker drafted first by New Orleans in 2019
+Anthony Edwards | m |  | 2020 | Minnesota Timberwolves guard nicknamed Ant-Man
+Victor Wembanyama | e |  | 2020 | Towering French center drafted first by San Antonio in 2023
+Shai Gilgeous-Alexander | m |  | 2020 | Canadian guard who led Oklahoma City to the 2025 title
+Jimmy Butler | m |  | 2010,2020 | Forward who led Miami to two Finals and sells coffee
+Paul George | m |  | 2010 | Two-way forward who starred for the Indiana Pacers and Clippers
+Kevin Love | m |  | 2010 | Rebounding forward who won the 2016 title with Cleveland
+Derrick Rose | e | college_basketball | 2010 | Chicago Bulls guard who won MVP at age 22
+Chris Bosh | m |  | 2000,2010 | Big man in Miami's Big Three with LeBron and Wade
+LaMelo Ball | m |  | 2020 | Flashy guard who won 2021 Rookie of the Year with Charlotte
+Lonzo Ball | m | college_basketball | 2010 | Former UCLA point guard drafted second by the Lakers
+Jalen Brunson | m | college_basketball | 2020 | Villanova champion who became the star guard of the Knicks
+Karl-Anthony Towns | m |  | 2010,2020 | Sharpshooting big man traded from Minnesota to the Knicks
+Donovan Mitchell | m |  | 2010,2020 | Scoring guard nicknamed Spida
+Tyrese Haliburton | m |  | 2020 | Indiana guard famous for last-second shots in the 2025 playoffs
+Tyrese Maxey | h |  | 2020 | Speedy Philadelphia 76ers guard out of Kentucky
+Paolo Banchero | h | college_basketball | 2020 | Duke forward drafted first overall by Orlando in 2022
+Cade Cunningham | h |  | 2020 | Point guard drafted first overall by Detroit in 2021
+Chet Holmgren | h | college_basketball | 2020 | Skinny seven-foot shot blocker drafted by Oklahoma City
+Jalen Williams | h |  | 2020 | Oklahoma City wing nicknamed J-Dub
+Bam Adebayo | h |  | 2020 | Defensive-minded Miami Heat big man
+Rudy Gobert | m |  | 2010,2020 | French center and four-time Defensive Player of the Year
+Ben Simmons | m |  | 2010 | Australian guard-forward known for avoiding jump shots
+Kyle Lowry | h |  | 2010 | Point guard on Toronto's 2019 championship team
+DeMar DeRozan | m |  | 2010 | Compton-born master of the mid-range jumper
+Jamal Murray | h |  | 2020 | Canadian guard on Denver's 2023 championship team
+De'Aaron Fox | h |  | 2020 | Speedy left-handed guard drafted by Sacramento
+Domantas Sabonis | h |  | 2020 | Lithuanian rebounding champion and son of a basketball legend
+Pascal Siakam | h |  | 2010,2020 | Cameroonian forward who won a title with Toronto
+Jrue Holiday | h |  | 2010,2020 | Defensive guard with titles in Milwaukee and Boston
+Andre Iguodala | m |  | 2010 | Golden State wing named 2015 Finals MVP
+Steve Kerr | e |  | 1990,2010,2020 | Chicago Bulls shooter who became Golden State's championship coach
+Phil Jackson | e |  | 1990,2000 | Zen Master coach with eleven championships
+Gregg Popovich | m |  | 2000,2010 | Longtime San Antonio Spurs coach with five titles
+Pat Riley | m |  | 1980,1990,2000 | Slick-haired coach of the Showtime Lakers and Miami Heat
+Red Auerbach | h |  | 1950,1960 | Cigar-smoking coach who built the Boston Celtics dynasty
+Doc Rivers | m |  | 2000,2010 | Coach who led the Celtics to the 2008 championship
+Erik Spoelstra | h |  | 2010,2020 | Miami Heat coach who won back-to-back titles with LeBron
+Isiah Thomas | m | college_basketball | 1980 | Point guard who led Detroit's Bad Boys to two titles
+Joe Dumars | h |  | 1980,1990 | Bad Boys guard and 1989 Finals MVP
+Clyde Drexler | m | olympics,college_basketball | 1980,1990 | Portland Trail Blazers guard nicknamed the Glide
+Dominique Wilkins | m |  | 1980 | Atlanta Hawks dunker nicknamed the Human Highlight Film
+Gary Payton | m |  | 1990 | Seattle SuperSonics guard and defender nicknamed the Glove
+Shawn Kemp | m |  | 1990 | Seattle SuperSonics dunker nicknamed the Reign Man
+Penny Hardaway | m |  | 1990 | Orlando guard whose shoe ads featured a tiny puppet
+Grant Hill | m | college_basketball | 1990 | Duke champion who starred for the Detroit Pistons
+Alonzo Mourning | m |  | 1990,2000 | Shot-blocking center who won a title with Miami in 2006
+Dikembe Mutombo | m |  | 1990 | Congolese shot blocker famous for his finger wag
+Chris Webber | m | college_basketball | 1990,2000 | Fab Five star at Michigan who led the Sacramento Kings
+Tim Hardaway | h |  | 1990 | Guard with a killer crossover for Golden State and Miami
+Muggsy Bogues | m |  | 1990 | Five-foot-three Charlotte Hornets point guard who appeared in Space Jam
+Spud Webb | m |  | 1980 | Guard under six feet who won the 1986 dunk contest
+Manute Bol | m |  | 1980,1990 | Shot blocker from Sudan, seven feet seven inches tall
+Robert Parish | h |  | 1980 | Boston Celtics center nicknamed the Chief
+Kevin McHale | h |  | 1980 | Long-armed Celtics forward who played alongside Larry Bird
+James Worthy | m | college_basketball | 1980 | Showtime Lakers forward nicknamed Big Game
+Moses Malone | h |  | 1970,1980 | Three-time MVP center who predicted "Fo', fo', fo'"
+George Gervin | h |  | 1970,1980 | San Antonio scorer nicknamed Iceman, famous for the finger roll
+Pete Maravich | m | college_basketball | 1970 | Record-setting LSU scorer nicknamed Pistol
+Walt Frazier | h |  | 1970 | Stylish Knicks guard nicknamed Clyde
+Willis Reed | h |  | 1970 | Knicks center who limped out for Game 7 in 1970
+Bill Walton | m | college_basketball,tv_personalities | 1970 | Tie-dye-loving UCLA center turned quirky broadcaster
+Elgin Baylor | h |  | 1960 | High-scoring Lakers forward who once scored 71 points
+Bob Cousy | h |  | 1950,1960 | Boston Celtics ball-handling pioneer nicknamed Houdini of the Hardwood
+John Havlicek | h |  | 1960,1970 | Celtics great who famously stole the ball in 1965
+George Mikan | h |  | 1950 | Bespectacled Minneapolis Lakers center and early superstar
+Rick Barry | h |  | 1960,1970 | High-scoring forward who shot free throws underhanded
+Bill Bradley | h | college_basketball,public_figures | 1960,1970 | Princeton and Knicks star who became a US senator
+Bernard King | h |  | 1980 | Brooklyn-born scoring champion for the Knicks
+Bill Laimbeer | h |  | 1980 | Rough Detroit Bad Boys center everyone loved to boo
+Toni Kukoc | h |  | 1990 | Croatian sixth man on the Chicago Bulls
+Robert Horry | m |  | 1990,2000 | Clutch role player with seven rings nicknamed Big Shot
+Derek Fisher | m |  | 2000 | Lakers guard who made a shot with 0.4 seconds left
+Lamar Odom | e | reality_tv | 2000 | Lakers forward once married to Khloe Kardashian
+Metta World Peace | m |  | 2000 | Defensive forward formerly known as Ron Artest
+Ben Wallace | m |  | 2000 | Undrafted Detroit Pistons defender known for his big afro
+Rajon Rondo | m |  | 2000,2010 | Crafty point guard with titles in Boston and Los Angeles
+Jeremy Lin | e |  | 2010 | Harvard graduate who sparked a 2012 Knicks craze
+JJ Redick | m | college_basketball | 2000,2020 | Duke sharpshooter who went from podcasting to coaching the Lakers
+Baron Davis | h |  | 2000 | Bearded guard on the "We Believe" Warriors
+Amar'e Stoudemire | h |  | 2000 | Explosive Phoenix Suns big man who later joined the Knicks
+Shawn Marion | h |  | 2000 | Phoenix Suns forward nicknamed the Matrix
+LaMarcus Aldridge | h |  | 2010 | Portland and San Antonio big man known for his jump shot
+JR Smith | m |  | 2010 | Streaky shooter who forgot the score in the 2018 Finals
+Nate Robinson | m |  | 2000 | Five-foot-nine guard who won three NBA dunk contests
+Tristan Thompson | m | reality_tv | 2010 | Cleveland Cavaliers big man often seen on The Kardashians
+Austin Reaves | m |  | 2020 | Undrafted Lakers guard from Arkansas nicknamed Hillbilly Kobe
+Kyle Kuzma | m |  | 2010,2020 | Fashion-loving forward who won the 2020 title with the Lakers
+Cooper Flagg | m | college_basketball | 2020 | Duke freshman from Maine drafted first by Dallas in 2025
+Boban Marjanovic | m |  | 2010 | Gentle Serbian giant who fought John Wick in a library
+Alex Caruso | m |  | 2010,2020 | Balding defensive guard and Lakers fan favorite
+Brandon Ingram | h |  | 2010,2020 | Slender Duke forward drafted second overall by the Lakers
+Scottie Barnes | h |  | 2020 | Toronto Raptors forward and 2022 Rookie of the Year
+Alperen Sengun | h |  | 2020 | Turkish center known for crafty passing in Houston
+Evan Mobley | h |  | 2020 | Cleveland big man and 2025 Defensive Player of the Year
+Brook Lopez | h |  | 2010,2020 | Disney-loving center who won the 2021 title with Milwaukee
+Tacko Fall | m | college_basketball | 2010 | Seven-foot-five UCF center who became a Celtics fan favorite
+Stephon Marbury | h |  | 2000 | Coney Island guard who became a superstar in China
+Latrell Sprewell | h |  | 1990 | Cornrowed Knicks guard famous for spinning rims
+Bronny James | m |  | 2020 | Guard who played alongside his famous father on the Lakers
+Kenny Smith | m | tv_personalities | 1990 | Houston Rockets champion and Inside the NBA analyst
+Rick Fox | m | actors | 1990,2000 | Lakers forward who became an actor
+John Starks | h |  | 1990 | Knicks guard famous for a baseline dunk on the Bulls
+Larry Johnson | h | college_basketball | 1990 | Hornets forward known in shoe ads as Grandmama
+Andrew Wiggins | m |  | 2010,2020 | Canadian wing who won the 2022 title with Golden State
+DeAndre Jordan | m |  | 2010 | Lob City center famous for alley-oop dunks
+Marcus Smart | h |  | 2010,2020 | Hustling Celtics guard named 2022 Defensive Player of the Year
+Kristaps Porzingis | m |  | 2010,2020 | Seven-foot Latvian shooter nicknamed the Unicorn
+
+@ wnba
+Caitlin Clark | e | college_basketball | 2020 | Iowa guard with record scoring and logo-range three-pointers
+Angel Reese | e | college_basketball | 2020 | LSU champion and rebounding forward nicknamed Bayou Barbie
+A'ja Wilson | e | olympics,college_basketball | 2010,2020 | Las Vegas Aces star with multiple MVP awards
+Breanna Stewart | m | olympics,college_basketball | 2010,2020 | UConn forward who won four straight college titles
+Sue Bird | e | olympics,college_basketball | 2000,2010 | Seattle Storm point guard with five Olympic gold medals
+Diana Taurasi | e | olympics,college_basketball | 2000,2010 | Phoenix Mercury guard with six Olympic gold medals
+Brittney Griner | e | olympics,college_basketball | 2010,2020 | Dunking center from Baylor who was detained in Russia
+Candace Parker | e | olympics,college_basketball,tv_personalities | 2000,2010 | Tennessee star who won MVP as a Los Angeles rookie
+Maya Moore | m | olympics,college_basketball | 2010 | Minnesota Lynx star who left basketball for justice reform
+Lisa Leslie | e | olympics | 1990,2000 | Los Angeles Sparks center who made the league's first dunk
+Sheryl Swoopes | m | olympics,college_basketball | 1990,2000 | Houston Comets star and first player signed by the WNBA
+Cynthia Cooper | h |  | 1990 | Four-time Finals MVP for the Houston Comets
+Rebecca Lobo | m | olympics,college_basketball,tv_personalities | 1990 | UConn star of the 1995 title team turned analyst
+Tamika Catchings | h | olympics | 2000,2010 | Indiana Fever forward who led the 2012 championship team
+Lauren Jackson | h | olympics | 2000 | Australian three-time MVP who played for Seattle
+Sabrina Ionescu | e | college_basketball | 2020 | Oregon triple-double queen who had a shootout with Stephen Curry
+Paige Bueckers | m | college_basketball | 2020 | UConn guard drafted first by Dallas in 2025
+Kelsey Plum | m | olympics,college_basketball | 2010,2020 | Left-handed Washington Huskies scorer who won titles in Las Vegas
+Jewell Loyd | h |  | 2010,2020 | Seattle Storm scoring guard nicknamed the Gold Mamba
+Skylar Diggins | m | college_basketball | 2010 | Notre Dame guard known for her headband
+Elena Delle Donne | m | college_basketball | 2010 | Delaware star who won the 2019 title with Washington
+Nneka Ogwumike | h |  | 2010,2020 | Los Angeles Sparks MVP and longtime players' union president
+Chiney Ogwumike | h | tv_personalities | 2010 | Stanford star drafted first in 2014 and ESPN analyst
+Sylvia Fowles | h | olympics | 2010 | Dominant rebounding center for the Minnesota Lynx
+Seimone Augustus | h | college_basketball | 2000,2010 | LSU scorer who won four titles with Minnesota
+Lindsay Whalen | h |  | 2000,2010 | Minnesota-born point guard who won four titles with the Lynx
+Tina Charles | h |  | 2010 | UConn center who won the 2012 MVP award
+Tina Thompson | h |  | 1990,2000 | Houston Comets forward known for bright red lipstick
+Swin Cash | h | college_basketball | 2000 | UConn forward who won titles with Detroit and Seattle
+Becky Hammon | m |  | 2000,2020 | San Antonio guard who coached the Las Vegas Aces to titles
+Teresa Weatherspoon | h |  | 1990 | New York Liberty guard famous for a half-court Finals shot
+Dawn Staley | m | olympics,college_basketball | 1990,2020 | Philadelphia point guard who built South Carolina into a powerhouse
+Nancy Lieberman | h | college_basketball | 1970,1980 | Old Dominion star nicknamed Lady Magic
+Chamique Holdsclaw | h | college_basketball | 1990 | Tennessee star who won three straight college championships
+Napheesa Collier | m |  | 2020 | Minnesota Lynx star who co-founded the Unrivaled league
+Jonquel Jones | h |  | 2020 | Bahamian center named 2024 Finals MVP with New York
+Arike Ogunbowale | h | college_basketball | 2010,2020 | Notre Dame guard who hit two 2018 Final Four buzzer-beaters
+Courtney Vandersloot | h |  | 2010,2020 | Gonzaga point guard who won the 2021 title with Chicago
+Chelsea Gray | h |  | 2020 | Las Vegas point guard known for clutch playoff shot-making
+Jackie Young | h | college_basketball | 2020 | Notre Dame guard drafted first by Las Vegas in 2019
+Aliyah Boston | m | college_basketball | 2020 | South Carolina champion drafted first by Indiana in 2023
+Cameron Brink | m | college_basketball | 2020 | Stanford shot blocker drafted second by the Sparks in 2024
+Kamilla Cardoso | h | college_basketball | 2020 | Brazilian center who won two titles at South Carolina
+Rhyne Howard | h |  | 2020 | Kentucky guard drafted first by Atlanta in 2022
+Alyssa Thomas | h |  | 2020 | Triple-double specialist who played with torn shoulder labrums
+Liz Cambage | h |  | 2010 | Australian center who once scored 53 points in a game
+Kelsey Mitchell | h |  | 2020 | Speedy left-handed Ohio State scorer drafted by Indiana
+Sophie Cunningham | m |  | 2020 | Indiana Fever guard known for defending Caitlin Clark
+Allisha Gray | h |  | 2020 | Atlanta Dream guard who swept two All-Star contests in 2024
+Natasha Cloud | h |  | 2010,2020 | Vocal defensive guard who won the 2019 title with Washington
+Satou Sabally | h |  | 2020 | German forward nicknamed the Unicorn who played at Oregon
+Lexie Hull | h |  | 2020 | Stanford champion and gritty Indiana Fever guard
+Kate Martin | h | college_basketball | 2020 | Iowa teammate of Caitlin Clark surprisingly drafted by Las Vegas
+Hailey Van Lith | h | college_basketball | 2020 | Guard who starred at Louisville, LSU, and TCU
+
+@ nfl
+Tom Brady | e | tv_personalities | 2000,2010,2020 | Quarterback with seven Super Bowl wins
+Patrick Mahomes | e |  | 2010,2020 | Kansas City Chiefs quarterback famous for no-look passes
+Travis Kelce | e |  | 2010,2020 | Kansas City tight end with three Super Bowl rings
+Jason Kelce | e | tv_personalities | 2010,2020 | Philadelphia Eagles center and New Heights podcast co-host
+Peyton Manning | e | college_football,tv_personalities | 2000,2010 | Quarterback for the Colts and Broncos who yelled "Omaha"
+Eli Manning | e | tv_personalities | 2000,2010 | Giants quarterback who beat the Patriots in two Super Bowls
+Aaron Rodgers | e |  | 2010,2020 | Four-time MVP quarterback who starred for Green Bay
+Drew Brees | e |  | 2000,2010 | Quarterback who led New Orleans to its first Super Bowl win
+Brett Favre | e |  | 1990,2000 | Gunslinging Green Bay Packers quarterback who kept unretiring
+Joe Montana | e | college_football | 1980 | San Francisco 49ers quarterback with four Super Bowl wins
+Jerry Rice | e |  | 1980,1990 | San Francisco 49ers receiver who holds career receiving records
+Dan Marino | e |  | 1980,1990 | Record-setting Miami Dolphins quarterback seen in Ace Ventura
+John Elway | e |  | 1980,1990 | Denver Broncos quarterback who won back-to-back Super Bowls
+Joe Namath | e | college_football | 1960,1970 | New York Jets quarterback who guaranteed a Super Bowl win
+Terry Bradshaw | e | tv_personalities | 1970 | Pittsburgh Steelers quarterback turned Fox football analyst
+Walter Payton | e |  | 1970,1980 | Chicago Bears running back nicknamed Sweetness
+Barry Sanders | e | college_football | 1990 | Elusive Detroit Lions running back who retired early
+Emmitt Smith | e | reality_tv | 1990 | Dallas Cowboys rushing king who won Dancing with the Stars
+Troy Aikman | e | tv_personalities | 1990 | Dallas quarterback with three Super Bowl wins turned broadcaster
+Michael Irvin | m | tv_personalities | 1990 | Dallas Cowboys receiver nicknamed the Playmaker
+Deion Sanders | e | mlb,college_football | 1990,2020 | Two-sport cornerback nicknamed Prime Time who coached Colorado
+Rob Gronkowski | e | tv_personalities | 2010 | Fun-loving Patriots tight end known for spiking the ball
+Josh Allen | e |  | 2020 | Buffalo Bills quarterback who won the 2024 season MVP
+Lamar Jackson | e | college_football | 2010,2020 | Fast-running Baltimore Ravens quarterback and multiple MVP winner
+Joe Burrow | e | college_football | 2020 | LSU champion quarterback drafted first by Cincinnati
+Jalen Hurts | e | college_football | 2020 | Philadelphia quarterback and MVP of Super Bowl LIX
+Dak Prescott | e |  | 2010,2020 | Dallas Cowboys quarterback from Mississippi State
+Justin Herbert | m |  | 2020 | Strong-armed Chargers quarterback who played at Oregon
+Brock Purdy | m |  | 2020 | "Mr. Irrelevant" pick who became San Francisco's starting quarterback
+CJ Stroud | m | college_football | 2020 | Ohio State quarterback drafted second by Houston in 2023
+Caleb Williams | e | college_football | 2020 | USC Heisman winner drafted first by Chicago in 2024
+Jayden Daniels | m | college_football | 2020 | LSU Heisman winner and star rookie quarterback in Washington
+Drake Maye | m |  | 2020 | North Carolina quarterback drafted third by New England in 2024
+Bo Nix | m | college_football | 2020 | Auburn and Oregon quarterback drafted by Denver
+Baker Mayfield | e | college_football | 2010,2020 | Oklahoma Heisman winner known for commercials set at a stadium
+Kyler Murray | m | college_football | 2010,2020 | Short, speedy Oklahoma Heisman winner drafted first by Arizona
+Jared Goff | m |  | 2010,2020 | Quarterback who revived the Detroit Lions after leaving the Rams
+Matthew Stafford | e |  | 2010,2020 | Quarterback who won a Super Bowl after leaving Detroit
+Russell Wilson | e |  | 2010 | Quarterback who won a Super Bowl with Seattle
+Cam Newton | e | college_football | 2010 | Carolina Panthers MVP known for his Superman celebration
+Tony Romo | e | tv_personalities | 2000,2010 | Dallas Cowboys quarterback turned play-predicting broadcaster
+Philip Rivers | e |  | 2000,2010 | Trash-talking Chargers quarterback who returned at age 44
+Andrew Luck | m | college_football | 2010 | Stanford quarterback who retired from the Colts at 29
+Kirk Cousins | m |  | 2010,2020 | Quarterback who shouted "You like that!"
+Matt Ryan | m |  | 2010 | Atlanta Falcons quarterback nicknamed Matty Ice
+Kurt Warner | m |  | 1990,2000 | Grocery stocker who became a Super Bowl MVP quarterback
+Steve Young | e |  | 1990 | Left-handed San Francisco quarterback who succeeded Joe Montana
+Michael Strahan | e | tv_personalities | 1990,2000 | Gap-toothed Giants sack artist and Good Morning America host
+Tiki Barber | m | tv_personalities | 2000 | New York Giants running back with an identical twin
+Odell Beckham Jr. | e |  | 2010 | Receiver famous for a one-handed catch against Dallas
+Randy Moss | e |  | 2000 | Deep-threat receiver for Minnesota and New England
+Terrell Owens | e |  | 2000 | Flamboyant receiver who did sit-ups in his driveway
+Chad Johnson | m | reality_tv | 2000 | Bengals receiver who changed his last name to Ochocinco
+Calvin Johnson | m |  | 2010 | Detroit Lions receiver nicknamed Megatron
+Larry Fitzgerald | m |  | 2000,2010 | Sure-handed receiver who spent 17 seasons with Arizona
+Julio Jones | m |  | 2010 | Star Atlanta Falcons receiver out of Alabama
+Davante Adams | m |  | 2010,2020 | Route-running receiver who starred with Aaron Rodgers
+Justin Jefferson | m |  | 2020 | Minnesota receiver known for dancing the Griddy
+Ja'Marr Chase | m |  | 2020 | Cincinnati receiver who also teamed with Burrow at LSU
+CeeDee Lamb | m |  | 2020 | Dallas Cowboys star receiver from Oklahoma
+AJ Brown | m |  | 2020 | Eagles receiver spotted reading a book on the sideline
+Cooper Kupp | m |  | 2020 | Receiver named MVP of Super Bowl LVI for the Rams
+DeAndre Hopkins | m |  | 2010 | Receiver who made the "Hail Murray" catch
+DK Metcalf | m |  | 2010,2020 | Muscular receiver drafted by Seattle out of Ole Miss
+Amon-Ra St. Brown | h |  | 2020 | Detroit Lions receiver who does headstand touchdown celebrations
+Saquon Barkley | e |  | 2010,2020 | Running back who leaped backward over a defender
+Derrick Henry | m | college_football | 2010,2020 | Bruising Alabama Heisman running back nicknamed King
+Christian McCaffrey | e |  | 2010,2020 | San Francisco running back also known for catching passes
+Marshawn Lynch | e | actors | 2010 | Seattle running back nicknamed Beast Mode who loves Skittles
+Ezekiel Elliott | m |  | 2010 | Dallas running back who jumped in a Salvation Army kettle
+Jonathan Taylor | h | college_football | 2020 | Indianapolis Colts rushing champion from Wisconsin
+Bijan Robinson | m |  | 2020 | Texas running back drafted eighth by Atlanta in 2023
+Jahmyr Gibbs | h |  | 2020 | Detroit Lions running back nicknamed Sonic
+Josh Jacobs | h |  | 2020 | Alabama running back who led the league in rushing in 2022
+Frank Gore | h |  | 2000,2010 | Durable San Francisco running back who played 16 seasons
+LaDainian Tomlinson | m |  | 2000 | Chargers running back who scored a record 31 touchdowns
+Marshall Faulk | m |  | 1990,2000 | Running back in the Rams' Greatest Show on Turf
+Jerome Bettis | m |  | 1990,2000 | Pittsburgh running back nicknamed the Bus
+Eric Dickerson | h |  | 1980 | Goggled Rams running back who ran for 2,105 yards
+Tony Dorsett | h | college_football | 1970,1980 | Dallas Cowboys back who had a 99-yard touchdown run
+Franco Harris | m |  | 1970 | Pittsburgh running back who made the Immaculate Reception
+Jim Brown | m | actors | 1950,1960 | Cleveland running back who retired to act in movies
+Gale Sayers | h |  | 1960 | Chicago Bears runner whose friendship inspired Brian's Song
+Earl Campbell | h | college_football | 1970,1980 | Bulldozing Houston Oilers back nicknamed the Tyler Rose
+Marcus Allen | h | college_football | 1980 | Raiders running back and MVP of Super Bowl XVIII
+Thurman Thomas | h |  | 1990 | Buffalo Bills back who misplaced his helmet before a Super Bowl
+Curtis Martin | h |  | 1990,2000 | Hall of Fame running back for the Patriots and Jets
+George Kittle | m |  | 2010,2020 | Goofy San Francisco tight end who loves blocking and wrestling
+Tony Gonzalez | m |  | 2000 | Tight end who dunked footballs over the crossbar
+Mike Ditka | e |  | 1980 | Mustached coach of the 1985 Chicago Bears
+JJ Watt | e |  | 2010 | Houston Texans pass rusher who raised millions after a hurricane
+TJ Watt | m |  | 2010,2020 | Pittsburgh Steelers sack leader with two football-playing brothers
+Aaron Donald | m |  | 2010,2020 | Dominant Rams defensive tackle from Pittsburgh
+Myles Garrett | m |  | 2010,2020 | Cleveland Browns pass rusher drafted first in 2017
+Micah Parsons | e |  | 2020 | Penn State pass rusher traded from Dallas to Green Bay
+Nick Bosa | m |  | 2010,2020 | San Francisco pass rusher whose brother Joey also played
+Khalil Mack | h |  | 2010 | University at Buffalo pass rusher traded from Raiders to Bears
+Maxx Crosby | h |  | 2020 | Heavily tattooed Las Vegas Raiders pass rusher
+Ray Lewis | e |  | 2000 | Baltimore Ravens linebacker famous for his entrance dance
+Dick Butkus | m |  | 1960,1970 | Fearsome Chicago Bears linebacker who has an award named for him
+Mean Joe Greene | m |  | 1970 | Steel Curtain lineman in a famous Coca-Cola commercial
+Reggie White | m |  | 1980,1990 | Eagles and Packers sack artist nicknamed Minister of Defense
+Bruce Smith | h |  | 1990 | Buffalo Bills defensive end with a record 200 sacks
+Brian Urlacher | m |  | 2000 | Bald middle linebacker for the Chicago Bears
+Troy Polamalu | e |  | 2000,2010 | Long-haired Steelers safety in shampoo commercials
+Ed Reed | m |  | 2000 | Ball-hawking Baltimore Ravens safety
+Richard Sherman | m |  | 2010 | Outspoken cornerback in Seattle's Legion of Boom
+Darrelle Revis | m |  | 2000,2010 | New York Jets cornerback who created his own "Island"
+Luke Kuechly | h |  | 2010 | Tackling-machine linebacker for the Carolina Panthers
+Ndamukong Suh | m | college_football | 2010 | Fierce Nebraska defensive tackle drafted by Detroit
+Clay Matthews | m |  | 2010 | Long-haired Green Bay linebacker who cameoed in Pitch Perfect 2
+Julian Edelman | e |  | 2010 | Patriots receiver known for a fingertip Super Bowl catch
+Wes Welker | m |  | 2000,2010 | Small slot receiver who caught passes from Tom Brady
+Adam Vinatieri | m |  | 2000 | Clutch kicker who won Super Bowls for New England
+William Perry | m |  | 1980 | Huge Chicago Bears lineman nicknamed the Refrigerator
+Johnny Unitas | m |  | 1950,1960 | Crew-cut Baltimore Colts quarterback in high-top shoes
+Bart Starr | m |  | 1960 | Packers quarterback who won the first two Super Bowls
+Fran Tarkenton | h |  | 1960,1970 | Scrambling Minnesota Vikings quarterback
+Roger Staubach | m | college_football | 1970 | Navy veteran who quarterbacked Dallas to two titles
+Ken Stabler | h |  | 1970 | Left-handed Oakland Raiders quarterback nicknamed Snake
+Jim Kelly | m |  | 1990 | Quarterback who led Buffalo to four straight Super Bowls
+Warren Moon | m |  | 1980,1990 | Houston Oilers quarterback who first starred in Canada
+Phil Simms | h | tv_personalities | 1980 | New York Giants quarterback and MVP of Super Bowl XXI
+Boomer Esiason | h | tv_personalities | 1980 | Left-handed Cincinnati quarterback turned morning radio host
+Doug Flutie | m | college_football | 1980 | Boston College quarterback who threw a famous Hail Mary
+Randall Cunningham | m |  | 1980,1990 | Scrambling Philadelphia quarterback nicknamed the Ultimate Weapon
+Donovan McNabb | m |  | 2000 | Philadelphia quarterback featured in Campbell's soup ads
+Doug Williams | h |  | 1980 | First Black quarterback to win a Super Bowl
+Nick Foles | m |  | 2010 | Backup who caught the Philly Special and won Super Bowl MVP
+Michael Oher | e |  | 2000,2010 | Lineman whose life inspired The Blind Side
+Colin Kaepernick | e | public_figures | 2010 | San Francisco quarterback who knelt during the national anthem
+Tim Tebow | e | college_football | 2000,2010 | Florida Heisman winner known for kneeling in prayer
+Howie Long | m | tv_personalities | 1980 | Raiders lineman with a flattop turned Fox analyst
+Merlin Olsen | h | actors | 1960,1970 | Rams lineman who acted on Little House on the Prairie
+Bill Belichick | e | college_football | 2000,2010 | Hoodie-wearing coach who won six Super Bowls with New England
+Vince Lombardi | e |  | 1960 | Green Bay coach whose name is on the Super Bowl trophy
+John Madden | e | tv_personalities | 1970 | Raiders coach and broadcaster behind a famous video game series
+Andy Reid | e |  | 2000,2010,2020 | Cheeseburger-loving coach of the Kansas City Chiefs
+Bill Walsh | h |  | 1980 | San Francisco coach who created the West Coast offense
+Don Shula | m |  | 1970,1980 | Coach of the undefeated 1972 Miami Dolphins
+Tom Landry | m |  | 1970,1980 | Fedora-wearing coach of the Dallas Cowboys
+Jimmy Johnson | m | college_football,tv_personalities | 1990 | Perfect-haired coach who won two Super Bowls with Dallas
+Mike Tomlin | m |  | 2000,2010,2020 | Pittsburgh Steelers coach who never had a losing season there
+Sean Payton | m |  | 2000,2010 | Coach who won a Super Bowl with New Orleans
+Dan Campbell | m |  | 2020 | Fiery Detroit coach who talked about biting kneecaps
+Sean McVay | m |  | 2010,2020 | Coach who won Super Bowl LVI with the Rams at 36
+Kyle Shanahan | m |  | 2010,2020 | San Francisco coach whose father also won Super Bowls
+Pete Carroll | m | college_football | 2000,2010 | Gum-chewing coach who won titles at USC and Seattle
+Tony Dungy | m | tv_personalities | 2000 | First Black head coach to win a Super Bowl
+Jim Harbaugh | e | college_football | 2010,2020 | Khaki-wearing coach who won a national title at Michigan
+John Harbaugh | m |  | 2010,2020 | Coach who beat his brother in Super Bowl XLVII
+Rex Ryan | m | tv_personalities | 2000,2010 | Brash New York Jets coach turned ESPN analyst
+Geno Smith | m |  | 2010,2020 | West Virginia quarterback who revived his career in Seattle
+Sam Darnold | m |  | 2010,2020 | USC quarterback who said he was "seeing ghosts" with the Jets
+Jimmy Garoppolo | m |  | 2010 | Handsome quarterback who once backed up Tom Brady
+Tua Tagovailoa | m | college_football | 2010,2020 | Left-handed quarterback from Hawaii who starred at Alabama
+Trevor Lawrence | m | college_football | 2010,2020 | Long-haired Clemson champion drafted first by Jacksonville
+Jordan Love | m |  | 2020 | Utah State quarterback who succeeded Aaron Rodgers in Green Bay
+Bryce Young | m | college_football | 2020 | Alabama Heisman winner drafted first by Carolina in 2023
+Cam Ward | h | college_football | 2020 | Miami Hurricanes quarterback drafted first by Tennessee in 2025
+Ryan Fitzpatrick | m |  | 2010 | Bearded Harvard quarterback who started for nine teams
+Devin Hester | m |  | 2000 | Chicago returner who opened a Super Bowl with a touchdown
+Anthony Munoz | h |  | 1980 | Hall of Fame left tackle for the Cincinnati Bengals
+Larry Csonka | h |  | 1970 | Bruising fullback on the undefeated 1972 Dolphins
+Lynn Swann | h |  | 1970 | Graceful Steelers receiver who took ballet lessons
+Steve Largent | h |  | 1980 | Seattle Seahawks receiver who became a congressman
+Cris Collinsworth | m | tv_personalities | 1980,2010 | Bengals receiver turned Sunday night broadcaster known for his slide
+Greg Olsen | m | tv_personalities | 2010 | Carolina Panthers tight end turned Fox broadcaster
+Vernon Davis | h |  | 2010 | Athletic 49ers tight end who made "The Catch III"
+Antonio Gates | h |  | 2000 | Chargers tight end who played only basketball in college
+Jason Witten | m |  | 2000,2010 | Longtime Dallas tight end who ran without his helmet
+Hines Ward | m | reality_tv | 2000 | Smiling Steelers receiver who won Dancing with the Stars
+Taysom Hill | m |  | 2010,2020 | Do-everything New Orleans quarterback, tight end, and runner
+Marvin Harrison | h |  | 1990,2000 | Quiet Indianapolis receiver and favorite Peyton Manning target
+Malik Nabers | h |  | 2020 | LSU receiver drafted sixth by the Giants in 2024
+Brock Bowers | h | college_football | 2020 | Georgia tight end who set rookie records with the Raiders
+Sauce Gardner | m |  | 2020 | Cornerback drafted by the Jets out of Cincinnati
+Charles Woodson | m | college_football | 1990,2000 | Michigan defensive back who won the Heisman Trophy
+Bo Jackson | e | mlb,college_football | 1980,1990 | Two-sport star who "knows" everything in Nike ads
+Herschel Walker | m | college_football,public_figures | 1980 | Georgia running back who later ran for the US Senate
+DeVonta Smith | m | college_football | 2020 | Slender Alabama receiver who won the 2020 Heisman
+Marcus Mariota | m | college_football | 2010 | Honolulu-born quarterback who won the Heisman at Oregon
+Robert Griffin III | m | college_football | 2010 | Baylor Heisman quarterback who was a Washington rookie sensation
+Ricky Williams | m | college_football | 1990,2000 | Dreadlocked Texas Heisman back New Orleans traded all its picks for
+
+@ college_football
+Nick Saban | e | tv_personalities | 2000,2010,2020 | Alabama coach with seven national championships
+Bear Bryant | e |  | 1960,1970 | Alabama coach in a houndstooth hat
+Urban Meyer | m |  | 2000,2010 | Coach who won national titles at Florida and Ohio State
+Dabo Swinney | m |  | 2010,2020 | Coach who led Clemson to two national titles
+Kirby Smart | m |  | 2010,2020 | Coach who won back-to-back national titles at Georgia
+Lou Holtz | e | tv_personalities | 1980,1990 | Lisping coach who won the 1988 title at Notre Dame
+Bobby Bowden | m |  | 1990 | Folksy coach who won two titles at Florida State
+Knute Rockne | m |  |  | Notre Dame coach of "Win one for the Gipper" fame
+Steve Spurrier | m |  | 1960,1990 | Visor-wearing Florida coach nicknamed the Head Ball Coach
+Tom Osborne | h |  | 1990 | Nebraska coach who won three titles and entered Congress
+Woody Hayes | h |  | 1960,1970 | Hot-tempered Ohio State coach who hated Michigan
+Barry Switzer | h | nfl | 1970,1980 | Oklahoma coach who also won a Super Bowl with Dallas
+Eddie Robinson | h |  | 1970,1980 | Grambling State coach who won 408 games
+Lane Kiffin | m |  | 2010,2020 | Coach who left Ole Miss for LSU
+Ryan Day | m |  | 2010,2020 | Coach who led Ohio State to the 2024 season title
+Marcus Freeman | m |  | 2020 | Notre Dame coach who reached the January 2025 title game
+Curt Cignetti | m |  | 2020 | Coach who turned Indiana into a champion: "Google me"
+Steve Sarkisian | h |  | 2020 | Texas coach nicknamed Sark
+Brian Kelly | h |  | 2010,2020 | Notre Dame coach mocked for a Southern accent at LSU
+Jimbo Fisher | h |  | 2010 | Florida State title-winning coach who got a huge Texas A&M buyout
+Mack Brown | h |  | 2000 | Coach who won the 2005 season title at Texas
+Ed Orgeron | m |  | 2010 | Gravelly-voiced Cajun coach of the 2019 LSU champions
+Lincoln Riley | h |  | 2010,2020 | Coach of three Heisman quarterbacks at Oklahoma and USC
+Mike Leach | m |  | 2000,2010 | Pirate-loving Air Raid coach famous for rambling interviews
+PJ Fleck | h |  | 2010,2020 | Minnesota coach whose slogan is "Row the Boat"
+Frank Beamer | h |  | 1990,2000 | Virginia Tech coach known for blocked kicks and special teams
+Red Grange | h | nfl |  | Illinois halfback of the 1920s nicknamed the Galloping Ghost
+Archie Griffin | h |  | 1970 | Ohio State running back who won two Heisman Trophies
+Johnny Manziel | e | nfl | 2010 | Texas A&M quarterback with a money-rubbing celebration
+Vince Young | m | nfl | 2000 | Texas quarterback hero of the 2006 Rose Bowl
+Reggie Bush | e | nfl | 2000 | USC running back whose Heisman was returned in 2024
+Matt Leinart | m | nfl | 2000 | Left-handed USC quarterback who won the 2004 Heisman
+Charlie Ward | h | nba | 1990 | Florida State Heisman quarterback who played for the Knicks
+Colt McCoy | m | nfl | 2000 | Winningest Texas quarterback who was hurt in a title game
+AJ McCarron | h | nfl | 2010 | Alabama quarterback who won back-to-back titles
+Mac Jones | m | nfl | 2020 | Alabama champion quarterback drafted by New England in 2021
+Stetson Bennett | m | nfl | 2020 | Former walk-on quarterback who won two titles at Georgia
+Rocket Ismail | h | nfl | 1990 | Notre Dame return man with a speedy nickname
+Desmond Howard | m | nfl,tv_personalities | 1990 | Michigan Heisman winner who struck the trophy pose
+Lee Corso | m | tv_personalities | 1990,2000,2010 | College GameDay host famous for putting on mascot heads
+Kirk Herbstreit | m | tv_personalities | 2000,2010,2020 | Ohio State quarterback turned announcer with traveling golden retrievers
+Rudy Ruettiger | e |  | 1970 | Tiny Notre Dame walk-on who inspired a 1993 movie
+Arch Manning | m |  | 2020 | Texas quarterback with two famous quarterback uncles
+Fernando Mendoza | m | nfl | 2020 | Indiana quarterback who won the 2025 Heisman Trophy
+Quinn Ewers | h | nfl | 2020 | Texas quarterback once known for his blond mullet
+Jeremiah Smith | h |  | 2020 | Ohio State receiver who starred as a freshman in 2024
+Diego Pavia | h |  | 2020 | Vanderbilt quarterback who upset Alabama
+Ashton Jeanty | m | nfl | 2020 | Boise State running back with a Michael Myers stance
+Travis Hunter | m | nfl | 2020 | Colorado Heisman winner who plays both offense and defense
+Shedeur Sanders | m | nfl | 2020 | Colorado quarterback coached in college by his famous father
+Cam Skattebo | h | nfl | 2020 | Bruising Arizona State running back drafted by the Giants
+Sam Bradford | h | nfl | 2000,2010 | Oklahoma Heisman quarterback drafted first by St. Louis
+Manti Te'o | m | nfl | 2010 | Notre Dame linebacker who was a 2012 Heisman runner-up
+Brian Bosworth | m | nfl,actors | 1980 | Oklahoma linebacker with a wild haircut nicknamed the Boz
+Paul Hornung | h | nfl | 1950,1960 | Notre Dame and Green Bay star nicknamed Golden Boy
+Doak Walker | h | nfl | 1950 | SMU star whose name honors top running backs
+Ernie Davis | h |  | 1960 | Syracuse star and first Black Heisman winner
+Billy Sims | h | nfl | 1970,1980 | Oklahoma Heisman winner who lent his name to barbecue restaurants
+Danny Wuerffel | h |  | 1990 | Florida Gators quarterback who won the 1996 Heisman
+
+@ college_basketball
+Mike Krzyzewski | e | olympics | 1990,2000,2010 | Longtime Duke coach with five national titles
+John Wooden | e |  | 1960,1970 | UCLA coach with ten titles and a Pyramid of Success
+Dean Smith | m |  | 1980,1990 | North Carolina coach who mentored Michael Jordan
+Bob Knight | e |  | 1970,1980,1990 | Fiery Indiana coach who famously threw a chair
+Roy Williams | m |  | 2000,2010 | North Carolina coach with three titles who said "dadgum"
+John Calipari | e | nba | 2000,2010,2020 | Coach who won the 2012 title at Kentucky
+Rick Pitino | m | nba | 1990,2010,2020 | White-suited coach who revived St. John's
+Geno Auriemma | m | olympics | 1990,2000,2010,2020 | UConn women's coach with a record number of titles
+Pat Summitt | e | olympics | 1980,1990,2000 | Tennessee women's coach with eight national titles
+Kim Mulkey | m |  | 2010,2020 | Coach known for sparkling outfits and an LSU title
+Jim Valvano | m |  | 1980 | NC State coach who said "Don't ever give up"
+Tom Izzo | m |  | 2000,2010,2020 | Longtime Michigan State coach who won the 2000 title
+Bill Self | m |  | 2000,2010,2020 | Coach who led Kansas to two national titles
+Jim Boeheim | m |  | 1980,2000 | Zone-defense coach who led Syracuse for 47 seasons
+Jay Wright | m |  | 2010 | Well-dressed coach who won two titles at Villanova
+Dan Hurley | m |  | 2020 | Fiery coach of back-to-back UConn men's championships
+Mark Few | h |  | 2000,2010,2020 | Coach who made Gonzaga a powerhouse
+Jerry Tarkanian | h |  | 1990 | UNLV coach who chewed on a towel
+Adolph Rupp | h |  | 1950 | Kentucky coach whose name is on the team's arena
+Lou Carnesecca | h |  | 1980 | St. John's coach famous for ugly sweaters
+John Thompson | h |  | 1980 | Towel-draped Georgetown coach who won the 1984 title
+Bruce Pearl | m |  | 2010,2020 | Energetic coach who took Auburn to two Final Fours
+Nolan Richardson | h |  | 1990 | Arkansas coach of "40 Minutes of Hell" defense
+Jim Calhoun | h |  | 1990,2000 | Coach who won three men's titles at UConn
+Billy Donovan | m | nba | 2000 | Coach who won back-to-back titles at Florida
+Shaka Smart | h |  | 2010 | Coach who took VCU to a surprise Final Four
+Tara VanDerveer | h |  | 1990,2020 | Stanford women's coach with three national titles
+Muffet McGraw | h |  | 2000,2010 | Coach who won two women's titles at Notre Dame
+Christian Laettner | m | nba,olympics | 1990 | Duke star who hit "The Shot" against Kentucky
+Bobby Hurley | h |  | 1990 | Duke point guard who won back-to-back national titles
+Adam Morrison | h | nba | 2000 | Mustached Gonzaga scorer who cried on the court
+Jimmer Fredette | m | nba | 2010 | BYU scorer with incredible shooting range
+Zach Edey | m | nba | 2020 | Seven-foot-four Canadian center who starred at Purdue
+Danny Manning | h | nba | 1980 | Star of the 1988 Kansas championship team with "the Miracles"
+Ralph Sampson | h | nba | 1980 | Seven-foot-four Virginia center and three-time player of the year
+Tyler Hansbrough | m | nba | 2000 | North Carolina forward nicknamed Psycho T
+Kemba Walker | m | nba | 2010 | Guard whose hot March led UConn to the 2011 title
+Shane Battier | m | nba | 2000 | Duke champion known for defense and taking charges
+Ed O'Bannon | h |  | 1990 | UCLA champion who sued the NCAA over player likenesses
+Frank Kaminsky | h | nba | 2010 | Wisconsin seven-footer nicknamed the Tank
+Buddy Hield | m | nba | 2010,2020 | Bahamian sharpshooter who starred at Oklahoma
+Cheryl Miller | m | olympics | 1980 | USC star who once scored 105 points in high school
+Ann Meyers Drysdale | h | olympics | 1970 | UCLA star who signed a contract with the Indiana Pacers
+David Thompson | h | nba | 1970 | NC State leaper nicknamed Skywalker
+Austin Rivers | m | nba | 2010 | Duke guard who beat North Carolina at the buzzer
+Grayson Allen | m | nba | 2010 | Duke guard known for tripping opponents
+Drew Timme | h |  | 2020 | Mustached Gonzaga big man with crafty post moves
+Gordon Hayward | m | nba | 2010 | Butler forward whose half-court heave nearly beat Duke
+Jay Williams | h | nba,tv_personalities | 2000 | Duke champion point guard turned ESPN analyst
+Jay Bilas | m | tv_personalities | 1980,2010 | Duke player turned analyst who quotes Young Jeezy
+Dick Vitale | e | tv_personalities | 1980,1990,2000 | Excitable announcer who shouts "Awesome, baby!"
+AJ Dybantsa | h |  | 2020 | Massachusetts-born forward who starred as a BYU freshman
+Cameron Boozer | h |  | 2020 | Duke freshman star with a twin brother and NBA father
+JuJu Watkins | m |  | 2020 | USC guard known for scoring and her signature bun
+Azzi Fudd | m |  | 2020 | UConn sharpshooter named 2025 Final Four Most Outstanding Player
+Flau'jae Johnson | m | rappers | 2020 | LSU champion guard who also raps
+
+@ mlb
+Babe Ruth | e |  |  | Yankees slugger who hit 714 home runs
+Jackie Robinson | e | historical | 1950 | Brooklyn Dodger who broke baseball's color barrier in 1947
+Derek Jeter | e |  | 1990,2000 | New York Yankees captain and shortstop who wore number 2
+Shohei Ohtani | e |  | 2020 | Japanese superstar who both pitches and hits home runs
+Aaron Judge | e |  | 2010,2020 | Towering Yankees slugger who hit 62 homers in 2022
+Mike Trout | e |  | 2010 | Angels center fielder with three MVP awards
+Hank Aaron | e |  | 1950,1960,1970 | Braves slugger who passed Babe Ruth's home run total
+Willie Mays | e |  | 1950,1960 | Giants center fielder nicknamed the Say Hey Kid
+Mickey Mantle | e |  | 1950,1960 | Switch-hitting Yankees center fielder from Oklahoma
+Barry Bonds | e |  | 1990,2000 | San Francisco slugger with 762 career home runs
+Alex Rodriguez | e | tv_personalities | 1990,2000 | Yankees third baseman once engaged to Jennifer Lopez
+David Ortiz | e |  | 2000,2010 | Boston Red Sox slugger nicknamed Big Papi
+Ken Griffey Jr. | e |  | 1990 | Sweet-swinging Mariners outfielder who wore his cap backward
+Lou Gehrig | e |  |  | Yankees "Iron Horse" with an illness named after him
+Joe DiMaggio | e |  |  | Yankees outfielder who married Marilyn Monroe
+Ted Williams | e |  | 1950 | Boston Red Sox legend who hit .406 in 1941
+Yogi Berra | e |  | 1950,1960 | Yankees catcher famous for funny, confusing quotes
+Pete Rose | e |  | 1960,1970,1980 | Cincinnati hit king banned for betting on baseball
+Nolan Ryan | e |  | 1970,1980,1990 | Texas fireballer with 5,714 strikeouts and seven no-hitters
+Cal Ripken Jr. | e |  | 1980,1990 | Baltimore shortstop who played 2,632 straight games
+Roberto Clemente | m |  | 1960,1970 | Pittsburgh right fielder from Puerto Rico known for humanitarian work
+Sandy Koufax | m |  | 1960 | Dodgers lefty who skipped a World Series game on Yom Kippur
+Reggie Jackson | e |  | 1970,1980 | Yankees slugger nicknamed Mr. October
+Johnny Bench | m |  | 1970 | Catcher for Cincinnati's Big Red Machine
+Cy Young | e |  |  | Pitcher with 511 wins and an award named for him
+Ty Cobb | e |  |  | Fierce Detroit outfielder nicknamed the Georgia Peach
+Satchel Paige | m |  | 1950 | Negro Leagues pitching legend who pitched into his fifties
+Honus Wagner | m |  |  | Pittsburgh shortstop on the most famous baseball card
+Stan Musial | m |  | 1950 | St. Louis Cardinals great nicknamed the Man
+Bob Gibson | h |  | 1960 | Intimidating Cardinals pitcher with a 1.12 ERA in 1968
+Rickey Henderson | m |  | 1980,1990 | Stolen base king who often spoke in third person
+Tony Gwynn | m |  | 1980,1990 | San Diego Padres hitter with eight batting titles
+Ozzie Smith | m |  | 1980 | Backflipping Cardinals shortstop nicknamed the Wizard
+George Brett | m |  | 1970,1980 | Kansas City Royals star of the Pine Tar Game
+Wade Boggs | m |  | 1980,1990 | Third baseman who ate chicken before every game
+Mike Schmidt | m |  | 1970,1980 | Slugging Philadelphia Phillies third baseman with 548 homers
+Frank Thomas | m |  | 1990 | Chicago White Sox slugger nicknamed the Big Hurt
+Greg Maddux | m |  | 1990 | Precise Atlanta Braves pitcher nicknamed the Professor
+Tom Glavine | h |  | 1990 | Left-handed Atlanta Braves ace and 300-game winner
+John Smoltz | m | tv_personalities | 1990 | Atlanta Braves starter and closer turned broadcaster
+Chipper Jones | m |  | 1990,2000 | Switch-hitting Atlanta Braves third baseman
+Randy Johnson | e |  | 1990,2000 | Towering lefty whose fastball once hit a bird
+Roger Clemens | e |  | 1980,1990,2000 | Seven-time Cy Young winner nicknamed Rocket
+Pedro Martinez | m | tv_personalities | 1990,2000 | Dominican ace who helped Boston win the 2004 title
+Mariano Rivera | e |  | 1990,2000 | Yankees closer who entered to "Enter Sandman"
+Andy Pettitte | h |  | 1990,2000 | Yankees lefty known for staring over his glove
+Mark McGwire | e |  | 1990 | Cardinals slugger who hit 70 homers in 1998
+Sammy Sosa | e |  | 1990 | Hopping Cubs slugger in the 1998 home run race
+Jose Canseco | m |  | 1980,1990 | Bash Brother whose head bounced a ball for a homer
+Ichiro Suzuki | e |  | 2000 | Seattle outfielder from Japan with 262 hits in 2004
+Albert Pujols | e |  | 2000,2010 | St. Louis slugger with over 700 home runs
+Miguel Cabrera | m |  | 2000,2010 | Detroit slugger who won the 2012 Triple Crown
+Manny Ramirez | m |  | 2000 | Dreadlocked Boston slugger known for quirky antics
+Chase Utley | h |  | 2000 | Phillies second baseman adored by Mac on It's Always Sunny
+Jimmy Rollins | h |  | 2000 | Philadelphia shortstop who won the 2007 NL MVP
+Clayton Kershaw | e |  | 2010,2020 | Dodgers lefty with a curveball and three Cy Youngs
+Justin Verlander | m |  | 2000,2010,2020 | Tigers and Astros ace with three Cy Young Awards
+Max Scherzer | m |  | 2010,2020 | Intense ace with one blue and one brown eye
+Mookie Betts | e |  | 2010,2020 | Dodgers star who is also an excellent bowler
+Bryce Harper | e |  | 2010,2020 | Bearded slugger who left Washington for Philadelphia
+Freddie Freeman | m |  | 2010,2020 | First baseman who hit a walk-off World Series grand slam
+Juan Soto | m |  | 2010,2020 | Outfielder with a batting shuffle and a $765 million deal
+Fernando Tatis Jr. | m |  | 2020 | Flashy San Diego Padres star with long dreadlocks
+Ronald Acuna Jr. | m |  | 2010,2020 | Atlanta outfielder with 40 homers and 70 steals in 2023
+Jose Altuve | m |  | 2010,2020 | Five-foot-six second baseman for the Houston Astros
+Manny Machado | m |  | 2010,2020 | Slick-fielding third baseman for Baltimore and San Diego
+Nolan Arenado | h |  | 2010,2020 | Third baseman with ten straight Gold Gloves
+Francisco Lindor | m |  | 2010,2020 | Smiling switch-hitting shortstop traded from Cleveland to the Mets
+Pete Alonso | m |  | 2010,2020 | Mets slugger nicknamed the Polar Bear
+Vladimir Guerrero Jr. | m |  | 2020 | Toronto slugger who shares his father's name
+Gerrit Cole | m |  | 2010,2020 | Hard-throwing ace who won the 2023 Cy Young
+Paul Skenes | m |  | 2020 | Mustached Pittsburgh ace who won the 2025 Cy Young
+Yoshinobu Yamamoto | m |  | 2020 | Japanese pitcher and MVP of the 2025 World Series
+Elly De La Cruz | h |  | 2020 | Tall, lightning-fast shortstop for Cincinnati
+Bobby Witt Jr. | m |  | 2020 | Kansas City Royals shortstop with speed and power
+Jacob deGrom | h |  | 2010 | Long-haired Mets ace who won two Cy Youngs
+Buster Posey | m |  | 2010 | Giants catcher with three titles who became team executive
+Madison Bumgarner | m |  | 2010 | Giants lefty hero of the 2014 World Series
+Tim Lincecum | h |  | 2000,2010 | Small, long-haired San Francisco pitcher nicknamed the Freak
+Joey Votto | h |  | 2010 | Witty Canadian first baseman for the Cincinnati Reds
+Joe Mauer | m |  | 2000 | Minnesota-born Twins catcher with three batting titles
+Yadier Molina | m |  | 2000,2010 | Longtime Cardinals catcher with two catching brothers
+Adrian Beltre | h |  | 2010 | Texas third baseman who hated having his head touched
+Dustin Pedroia | h |  | 2000,2010 | Small, scrappy Boston Red Sox second baseman
+Kris Bryant | m |  | 2010 | Third baseman who smiled making the Cubs' 2016 final out
+Anthony Rizzo | m |  | 2010 | Cubs first baseman who caught the 2016 final out
+Giancarlo Stanton | m |  | 2010,2020 | Muscular slugger who hit 59 homers for Miami
+CC Sabathia | m |  | 2000 | Big left-handed ace of the 2009 champion Yankees
+Bartolo Colon | m |  | 2000,2010 | Portly pitcher who hit his first homer at 42
+Cal Raleigh | m |  | 2020 | Seattle catcher nicknamed Big Dumper
+Corey Seager | h |  | 2010,2020 | World Series MVP for both the Dodgers and Rangers
+Kyle Schwarber | m |  | 2010,2020 | Burly Philadelphia home run hitter
+Jim Abbott | m | olympics | 1980,1990 | Pitcher born without a right hand who threw a no-hitter
+Ryne Sandberg | h |  | 1980 | Chicago Cubs second baseman and 1984 MVP
+Ernie Banks | m |  | 1950,1960 | Mr. Cub, who said "Let's play two!"
+Harmon Killebrew | h |  | 1960 | Minnesota Twins slugger with 573 home runs
+Carl Yastrzemski | h |  | 1960,1970 | Boston left fielder who won the 1967 Triple Crown
+Rod Carew | h |  | 1970 | Seven-time batting champion for the Twins and Angels
+Joe Morgan | h | tv_personalities | 1970 | Big Red Machine second baseman turned ESPN broadcaster
+Tom Seaver | m |  | 1960,1970 | Ace of the 1969 Miracle Mets
+Whitey Ford | h |  | 1950,1960 | Yankees left-handed pitcher nicknamed the Chairman of the Board
+Roger Maris | m |  | 1960 | Yankee who hit 61 home runs in 1961
+Fernando Valenzuela | m |  | 1980 | Mexican Dodgers pitcher who sparked a 1981 "mania"
+Darryl Strawberry | m |  | 1980 | Sweet-swinging Mets slugger who appeared on The Simpsons
+Dwight Gooden | h |  | 1980 | Teenage Mets pitching sensation nicknamed Doc
+Don Mattingly | m |  | 1980 | Yankees first baseman nicknamed Donnie Baseball
+Roy Halladay | h |  | 2000,2010 | Phillies ace who threw a playoff no-hitter in 2010
+Shoeless Joe Jackson | m |  |  | Black Sox outfielder portrayed in Field of Dreams
+Craig Biggio | h |  | 1990,2000 | Houston Astros star hit by pitches 285 times
+Jeff Bagwell | h |  | 1990 | Houston Astros first baseman with an extra-wide stance
+Ivan Rodriguez | h |  | 1990,2000 | Strong-armed Texas catcher nicknamed Pudge
+Mike Piazza | m |  | 1990,2000 | Slugging Mets catcher drafted in the 62nd round
+Hideki Matsui | m |  | 2000 | Yankees slugger nicknamed Godzilla
+Johnny Damon | m |  | 2000 | Shaggy-haired Boston "Idiot" who later joined the Yankees
+Jim Thome | h |  | 1990,2000 | Friendly Cleveland slugger with 612 home runs
+Joe Torre | m |  | 1990,2000 | Manager of the late 1990s Yankees dynasty
+Tommy Lasorda | m |  | 1980 | Dodgers manager who said he bled Dodger blue
+Casey Stengel | h |  | 1950,1960 | Yankees manager with seven titles who later managed the Mets
+Josh Gibson | h |  |  | Negro Leagues catcher nicknamed the Black Babe Ruth
+Bob Uecker | m | actors,tv_personalities | 1980 | Brewers announcer who said "Juuust a bit outside"
+
+@ nhl
+Wayne Gretzky | e |  | 1980,1990 | The Great One, with 894 goals and number 99
+Sidney Crosby | e | olympics | 2000,2010 | Pittsburgh Penguins captain nicknamed Sid the Kid
+Alex Ovechkin | e |  | 2000,2010,2020 | Washington Capitals sniper who broke Gretzky's goal record
+Connor McDavid | e |  | 2010,2020 | Lightning-fast Edmonton Oilers captain
+Mario Lemieux | e |  | 1980,1990 | Pittsburgh Penguins star who later owned the team
+Bobby Orr | e |  | 1960,1970 | Boston Bruins defenseman photographed flying through the air
+Gordie Howe | e |  | 1950,1960 | Detroit Red Wings legend nicknamed Mr. Hockey
+Jaromir Jagr | m |  | 1990,2000 | Czech winger with a legendary mullet
+Mark Messier | e |  | 1980,1990 | Rangers captain who guaranteed a win in 1994
+Patrick Roy | e |  | 1980,1990 | Butterfly goalie for Montreal and Colorado
+Martin Brodeur | m |  | 1990,2000 | New Jersey Devils goalie with the most career wins
+Dominik Hasek | h | olympics | 1990 | Flopping Czech goalie nicknamed the Dominator
+Steve Yzerman | m |  | 1990 | Longtime captain of the Detroit Red Wings
+Joe Sakic | h |  | 1990,2000 | Colorado Avalanche captain with a deadly wrist shot
+Brett Hull | h |  | 1990 | St. Louis sniper whose father was also a star
+Maurice Richard | h |  | 1950 | Montreal legend nicknamed the Rocket
+Jean Beliveau | h |  | 1950,1960 | Elegant Montreal Canadiens captain with ten Cups as player
+Guy Lafleur | h |  | 1970 | Montreal winger nicknamed the Flower
+Phil Esposito | h |  | 1970 | High-scoring Boston Bruins center who co-founded Tampa Bay's team
+Ken Dryden | h |  | 1970 | Montreal goalie who became a lawyer and author
+Mike Bossy | h |  | 1980 | New York Islanders sniper with nine straight 50-goal seasons
+Ray Bourque | m |  | 1980,1990 | Boston Bruins defenseman who finally won with Colorado
+Chris Chelios | h |  | 1990,2000 | Chicago-born defenseman who played until age 48
+Mike Modano | h |  | 1990,2000 | Michigan-born Dallas Stars forward with flowing jersey
+Eric Lindros | m |  | 1990 | Huge Philadelphia Flyers center in the Legion of Doom
+Teemu Selanne | h |  | 1990,2000 | Finnish winger who scored 76 goals as a rookie
+Pavel Bure | h |  | 1990 | Vancouver winger nicknamed the Russian Rocket
+Sergei Fedorov | h |  | 1990 | Russian star in white skates for Detroit
+Nicklas Lidstrom | h |  | 1990,2000 | Swedish Red Wings defenseman with seven Norris Trophies
+Peter Forsberg | h |  | 1990,2000 | Swedish star whose shootout goal became a postage stamp
+Jarome Iginla | h |  | 2000 | Calgary Flames captain and power forward
+Patrick Kane | m |  | 2000,2010 | Chicago Blackhawks winger from Buffalo with three Cups
+Jonathan Toews | m |  | 2010 | Serious captain of three Chicago championship teams
+Evgeni Malkin | h |  | 2000,2010 | Russian center who starred beside Crosby in Pittsburgh
+Henrik Lundqvist | m |  | 2000,2010 | Stylish Swedish goalie for the Rangers nicknamed the King
+PK Subban | m | tv_personalities | 2010 | Flashy defenseman turned ESPN analyst in bold suits
+Carey Price | h |  | 2010 | Montreal Canadiens goalie who won MVP in 2015
+Auston Matthews | m |  | 2010,2020 | Arizona-raised Toronto Maple Leafs goal scorer
+Nathan MacKinnon | m |  | 2010,2020 | Speedy Colorado center from Cole Harbour, Nova Scotia
+Leon Draisaitl | h |  | 2010,2020 | German star forward for the Edmonton Oilers
+Cale Makar | h |  | 2020 | Smooth Colorado Avalanche defenseman and 2022 playoff MVP
+Nikita Kucherov | h |  | 2010,2020 | High-scoring Russian winger for Tampa Bay
+Steven Stamkos | h |  | 2010 | Tampa Bay captain who won two straight Cups
+David Pastrnak | h |  | 2010,2020 | Czech Boston Bruins scorer nicknamed Pasta
+Brad Marchand | m |  | 2010,2020 | Pesky forward nicknamed the Rat who once licked opponents
+Zdeno Chara | m |  | 2000,2010 | Six-foot-nine Slovak defenseman who captained the Boston Bruins
+Patrice Bergeron | h |  | 2010 | Two-way Boston Bruins center with six Selke Trophies
+Jack Hughes | m | olympics | 2020 | New Jersey Devils center with two hockey-playing brothers
+Quinn Hughes | m | olympics | 2020 | Norris Trophy defenseman and oldest of three hockey brothers
+Connor Bedard | m |  | 2020 | Young Canadian center drafted first by Chicago in 2023
+Matthew Tkachuk | m | olympics | 2020 | Mouthguard-chewing winger who won two titles with Florida
+Brady Tkachuk | m | olympics | 2020 | Gritty Ottawa Senators captain whose brother also plays
+Jack Eichel | h |  | 2010,2020 | Massachusetts-born center who won the 2023 title in Vegas
+Marc-Andre Fleury | m |  | 2000,2010 | Smiling, prank-loving goalie nicknamed Flower
+Jonathan Quick | h |  | 2010 | Los Angeles Kings goalie who won 2012 playoff MVP
+Connor Hellebuyck | h | olympics | 2020 | Michigan-born Winnipeg Jets goalie with multiple Vezina Trophies
+Sergei Bobrovsky | h |  | 2010,2020 | Russian goalie nicknamed Bob who won titles with Florida
+Scotty Bowman | h |  | 1970,1990 | Coach with a record nine Stanley Cup wins
+Don Cherry | h | tv_personalities | 1980,1990 | Coach turned commentator known for loud suits
+John Tortorella | h |  | 2000,2010 | Hot-tempered coach who won the 2004 title in Tampa
+Willie O'Ree | m |  | 1950 | First Black player in the NHL
+Manon Rheaume | h |  | 1990 | Woman who tended goal in an NHL preseason game
+TJ Oshie | m | olympics | 2010 | Shootout hero for Team USA against Russia in 2014
+Phil Kessel | h |  | 2000,2010 | Ironman winger who put hot dogs in the Stanley Cup
+Herb Brooks | m | olympics | 1980 | Coach of the 1980 "Miracle on Ice" team
+
+@ soccer
+Lionel Messi | e | olympics | 2000,2010,2020 | Argentine World Cup champion who joined Inter Miami
+Cristiano Ronaldo | e |  | 2000,2010,2020 | Portuguese scorer famous for his "Siu" celebration
+Pele | e |  | 1950,1960,1970 | Brazilian star who won three World Cups
+David Beckham | e |  | 1990,2000 | English midfielder known for free kicks and a Spice Girl wife
+Diego Maradona | e |  | 1980 | Argentine who scored the "Hand of God" goal
+Neymar | e | olympics | 2010,2020 | Flashy Brazilian forward known for dramatic falls
+Kylian Mbappe | e |  | 2010,2020 | Fast French forward who scored a World Cup final hat trick
+Ronaldo Nazario | m |  | 1990,2000 | Brazilian striker with a strange 2002 World Cup haircut
+Ronaldinho | m |  | 2000 | Always-smiling Brazilian magician who starred for Barcelona
+Zinedine Zidane | m |  | 1990,2000 | French playmaker who headbutted an opponent in a World Cup final
+Thierry Henry | m | tv_personalities | 1990,2000 | Smooth French striker who became an Arsenal legend
+Zlatan Ibrahimovic | m |  | 2000,2010 | Boastful Swedish striker known for acrobatic goals
+Wayne Rooney | m |  | 2000,2010 | Fiery Manchester United and England striker
+Mohamed Salah | m |  | 2010,2020 | Egyptian winger who became a Liverpool hero
+Erling Haaland | m |  | 2020 | Tall blond Norwegian goal machine at Manchester City
+Kevin De Bruyne | h |  | 2010,2020 | Red-haired Belgian passing master at Manchester City
+Luka Modric | m |  | 2010 | Croatian midfielder who won the 2018 Ballon d'Or
+Robert Lewandowski | m |  | 2010,2020 | Polish striker who once scored five goals in nine minutes
+Karim Benzema | m |  | 2010,2020 | French striker who won the 2022 Ballon d'Or
+Sergio Ramos | m |  | 2010 | Tough Spanish defender who captained Real Madrid
+Andres Iniesta | h |  | 2000,2010 | Spanish midfielder who scored the 2010 World Cup winner
+Xavi | h |  | 2000,2010 | Barcelona passing master who later coached the club
+Luis Suarez | m |  | 2010 | Uruguayan striker infamous for biting opponents
+Gareth Bale | m |  | 2010 | Speedy Welsh winger who loves golf
+Harry Kane | m |  | 2010,2020 | England captain who left Tottenham for Bayern Munich
+Jude Bellingham | m |  | 2020 | English midfielder who celebrates with arms spread wide
+Bukayo Saka | h |  | 2020 | Beloved Arsenal and England winger nicknamed Starboy
+Phil Foden | h |  | 2020 | Homegrown Manchester City midfielder from Stockport
+Marcus Rashford | m |  | 2010,2020 | English forward who campaigned for free school meals
+Son Heung-min | m |  | 2010,2020 | South Korean forward who captained Tottenham
+Sadio Mane | h |  | 2010,2020 | Senegalese forward who starred at Liverpool
+Didier Drogba | m |  | 2000,2010 | Powerful Ivory Coast striker who starred for Chelsea
+Samuel Eto'o | h |  | 2000 | Cameroonian striker who starred at Barcelona and Inter Milan
+George Weah | h | world_leaders | 1990,2010 | Ballon d'Or striker who became president of Liberia
+Eden Hazard | h |  | 2010 | Belgian dribbler who starred for Chelsea
+Paul Pogba | m |  | 2010 | French midfielder known for dabbing and changing hairstyles
+N'Golo Kante | h |  | 2010 | Humble, tireless French midfielder who won with Leicester
+Antoine Griezmann | m |  | 2010,2020 | French forward who celebrates with Fortnite dances
+Vinicius Junior | m |  | 2020 | Dribbling Brazilian winger who starred for Real Madrid
+Kaka | m |  | 2000 | Brazilian playmaker who won the 2007 Ballon d'Or
+Roberto Carlos | h |  | 1990,2000 | Brazilian left back famous for a curving free kick
+Cafu | h |  | 1990,2000 | Brazilian right back who captained the 2002 champions
+Romario | h |  | 1990 | Brazilian striker who won the 1994 World Cup
+Zico | h |  | 1980 | Brazilian free-kick master nicknamed White Pele
+Johan Cruyff | h |  | 1970 | Dutch master of Total Football with a famous turn
+Franz Beckenbauer | h |  | 1970 | German defender nicknamed Der Kaiser
+George Best | h |  | 1960 | Glamorous Northern Irish winger for Manchester United
+Bobby Charlton | h |  | 1950,1960 | England World Cup winner with a comb-over and cannon shot
+Eusebio | h |  | 1960 | Mozambique-born Portuguese striker nicknamed Black Panther
+Ferenc Puskas | h |  | 1950 | Hungarian legend with an annual goal award named for him
+Lev Yashin | h |  | 1950,1960 | Soviet goalkeeper nicknamed the Black Spider
+Paolo Maldini | h |  | 1990,2000 | Italian defender who spent 25 seasons at AC Milan
+Roberto Baggio | h |  | 1990 | Ponytailed Italian who missed the 1994 final penalty
+Andrea Pirlo | h |  | 2000,2010 | Bearded, elegant Italian midfield playmaker
+Francesco Totti | h |  | 2000 | Italian playmaker who spent his whole career at Roma
+Gianluigi Buffon | m |  | 2000,2010 | Italian goalkeeper who won the 2006 World Cup
+Iker Casillas | h |  | 2000,2010 | Goalkeeper who captained Spain to the 2010 World Cup
+Manuel Neuer | h |  | 2010 | German goalkeeper famous for rushing out like a sweeper
+Virgil van Dijk | m |  | 2010,2020 | Towering Dutch defender and Liverpool captain
+Steven Gerrard | m |  | 2000,2010 | Longtime Liverpool captain and England midfielder
+Frank Lampard | m |  | 2000 | High-scoring Chelsea midfielder who became a coach
+John Terry | h |  | 2000 | Rugged defender who captained Chelsea
+Alan Shearer | h |  | 1990 | Premier League record goalscorer from Newcastle
+Michael Owen | h |  | 1990,2000 | Speedy English striker who won the 2001 Ballon d'Or
+Eric Cantona | h | actors | 1990 | French Manchester United star with an upturned collar
+Peter Schmeichel | h |  | 1990 | Danish goalkeeper who captained Manchester United's 1999 treble
+Arjen Robben | h |  | 2000,2010 | Bald Dutch winger known for cutting inside to shoot
+Thomas Muller | h |  | 2010 | Quirky Bayern Munich forward who won the 2014 World Cup
+Bastian Schweinsteiger | h |  | 2000,2010 | German midfielder who finished his career in Chicago
+Miroslav Klose | h |  | 2000,2010 | German striker with 16 World Cup goals
+Mesut Ozil | h |  | 2010 | German playmaker known for assists at Arsenal
+James Rodriguez | m |  | 2010 | Colombian star of the 2014 World Cup
+Javier Hernandez | m |  | 2010 | Mexican striker nicknamed Chicharito, meaning little pea
+Guillermo Ochoa | m |  | 2010,2020 | Curly-haired Mexican goalkeeper who shines at World Cups
+Hugo Sanchez | h |  | 1980,1990 | Mexican Real Madrid striker known for somersault celebrations
+Lamine Yamal | m |  | 2020 | Barcelona winger who won Euro 2024 at 17
+Pedri | h |  | 2020 | Smooth Barcelona midfielder from the Canary Islands
+Ousmane Dembele | m |  | 2010,2020 | French winger who won the 2025 Ballon d'Or
+Cole Palmer | h |  | 2020 | Chelsea forward who celebrates by pretending to shiver
+Declan Rice | h |  | 2020 | English midfielder who left West Ham for Arsenal
+Emiliano Martinez | h |  | 2020 | Argentine goalkeeper known for penalty-shootout mind games
+Angel Di Maria | h |  | 2010,2020 | Slender Argentine winger who scored in the 2022 final
+Sergio Aguero | h |  | 2010 | Argentine who won Manchester City a title in stoppage time
+Mia Hamm | e | olympics | 1990,2000 | American women's soccer pioneer and two-time World Cup winner
+Abby Wambach | e | olympics | 2000,2010 | American forward famous for headers and 184 goals
+Alex Morgan | e | olympics | 2010,2020 | American striker who celebrated a goal by sipping tea
+Megan Rapinoe | e | olympics | 2010 | Pink-haired winger who starred at the 2019 World Cup
+Hope Solo | m | olympics | 2000,2010 | Outspoken US goalkeeper who won the 2015 World Cup
+Brandi Chastain | m | olympics | 1990 | Tore off her jersey after a 1999 World Cup penalty
+Carli Lloyd | m | olympics | 2000,2010 | Scored a hat trick in the 2015 World Cup final
+Julie Ertz | m | olympics | 2010 | US midfielder married to a tight end named Zach
+Tobin Heath | h | olympics | 2010 | US winger known for dribbling and nutmegs
+Crystal Dunn | h | olympics | 2010,2020 | Versatile US player from Long Island who won the 2019 World Cup
+Rose Lavelle | m | olympics | 2010,2020 | US midfielder from Cincinnati who scored in the 2019 World Cup final
+Lindsey Horan | h | olympics | 2010,2020 | US midfielder who skipped college to play in Paris
+Kelley O'Hara | h | olympics | 2010 | US defender from Georgia who won two World Cups
+Becky Sauerbrunn | h | olympics | 2010 | Steady US center back and team captain from St. Louis
+Alyssa Naeher | m | olympics | 2010,2020 | US goalkeeper who saved England's penalty in 2019
+Trinity Rodman | m | olympics | 2020 | US forward and daughter of an NBA rebounder
+Sophia Smith | h | olympics | 2020 | US forward from Colorado who starred for Portland
+Mallory Swanson | h | olympics | 2020 | US forward who scored the 2024 Olympic final winner
+Naomi Girma | h | olympics | 2020 | US center back sold to Chelsea for a million dollars
+Michelle Akers | h | olympics | 1990 | US star who scored ten goals at the 1991 World Cup
+Julie Foudy | h | olympics,tv_personalities | 1990 | US midfield captain turned ESPN broadcaster
+Kristine Lilly | h | olympics | 1990,2000 | US midfielder with a record 354 international appearances
+Briana Scurry | m | olympics | 1990 | US goalkeeper who made the key save in 1999
+Marta | m | olympics | 2000,2010 | Brazilian six-time world player of the year
+Christine Sinclair | h | olympics | 2000,2010 | Canadian captain with 190 international goals
+Sam Kerr | h |  | 2010,2020 | Australian striker who celebrates with backflips
+Aitana Bonmati | h |  | 2020 | Spanish midfielder with multiple Ballon d'Or awards
+Lucy Bronze | h |  | 2010,2020 | English defender who won Euro 2025 with a fractured leg
+Chloe Kelly | h |  | 2020 | England winner who whirled her shirt at Euro 2022
+Christian Pulisic | e |  | 2010,2020 | US men's star from Hershey nicknamed Captain America
+Landon Donovan | m |  | 2000,2010 | US scorer of a dramatic 2010 goal against Algeria
+Clint Dempsey | m | rappers | 2000,2010 | Texan US forward who also recorded rap music
+Tim Howard | m |  | 2000,2010 | US goalkeeper with a record-setting save total against Belgium
+Weston McKennie | m |  | 2020 | Texan US midfielder with a celebratory wand gesture
+Tyler Adams | h |  | 2020 | US midfielder who captained the 2022 World Cup team
+Gio Reyna | h |  | 2020 | US midfielder whose father captained the national team
+Timothy Weah | h |  | 2020 | US winger whose father became president of Liberia
+Alexi Lalas | m | tv_personalities | 1990 | Red-bearded US defender of 1994 turned TV analyst
+Cobi Jones | h |  | 1990 | Dreadlocked US winger and LA Galaxy great
+Freddy Adu | m |  | 2000 | Prodigy who turned professional at 14
+Jozy Altidore | h |  | 2010 | Powerful US striker who scored over 40 international goals
+DaMarcus Beasley | h |  | 2000,2010 | First American man to play in four World Cups
+Pep Guardiola | m |  | 2010,2020 | Spanish coach who won trebles at Barcelona and Manchester City
+Jurgen Klopp | m |  | 2010,2020 | Hugging, grinning German coach who revived Liverpool
+Jose Mourinho | m |  | 2000,2010 | Portuguese coach who called himself the Special One
+Alex Ferguson | m |  | 1990,2000 | Gum-chewing Scottish manager of Manchester United
+Emma Hayes | h | olympics | 2020 | English coach who led US women to 2024 Olympic gold
+
+@ golf
+Tiger Woods | e |  | 1990,2000 | Fifteen-time major champion in Sunday red
+Jack Nicklaus | e |  | 1960,1970,1980 | Golden Bear who won 18 majors
+Arnold Palmer | e |  | 1950,1960 | Golf legend with a lemonade iced tea named after him
+Phil Mickelson | e |  | 2000,2010 | Left-handed star who won a major at 50
+Rory McIlroy | e |  | 2010,2020 | Northern Irishman who completed the career Grand Slam in 2025
+Scottie Scheffler | e | olympics | 2020 | Texan Masters champion with sliding feet
+Jordan Spieth | e |  | 2010 | Texan who won the Masters at 21
+Dustin Johnson | m |  | 2010,2020 | Long-hitting US Open and Masters champion who married Paulina Gretzky
+Brooks Koepka | m |  | 2010,2020 | Muscular Floridian with five major titles
+Bryson DeChambeau | e | youtubers | 2010,2020 | Bulked-up scientist of golf with a popular YouTube channel
+Rickie Fowler | m |  | 2010 | Fan favorite who wears bright orange on Sundays
+Justin Thomas | m |  | 2010,2020 | Kentucky-born two-time PGA Championship winner
+Jon Rahm | m |  | 2010,2020 | Burly Spanish winner of the Masters and US Open
+Collin Morikawa | h |  | 2020 | California iron player who won two majors by age 24
+Xander Schauffele | m | olympics | 2020 | Californian who won Olympic gold and two 2024 majors
+Max Homa | h |  | 2020 | Californian pro known for funny social media posts
+Viktor Hovland | h |  | 2020 | Smiling Norwegian who won the 2023 FedEx Cup
+Hideki Matsuyama | h |  | 2010,2020 | First Japanese man to win the Masters
+Justin Rose | m | olympics | 2010 | English US Open champion who won 2016 Olympic gold
+Jason Day | h |  | 2010 | Australian who won the 2015 PGA Championship
+Sergio Garcia | m |  | 2000,2010 | Spaniard who won the 2017 Masters after many close calls
+Bubba Watson | m |  | 2010 | Lefty with a pink driver and two Masters wins
+Patrick Reed | h |  | 2010 | 2018 Masters winner nicknamed Captain America
+John Daly | e |  | 1990 | Mulleted long hitter who loves loud pants
+Gary Player | m |  | 1960,1970 | Fitness-loving South African nicknamed the Black Knight
+Greg Norman | e | entrepreneurs | 1980,1990 | Blond Australian nicknamed the Shark
+Ernie Els | m |  | 1990,2000 | South African with a smooth swing nicknamed the Big Easy
+Vijay Singh | m |  | 2000 | Fijian major champion famous for endless practice
+Fred Couples | m |  | 1990 | Smooth-swinging 1992 Masters champion nicknamed Boom Boom
+Payne Stewart | m |  | 1990 | US Open champion who wore knickers and flat caps
+Tom Watson | m |  | 1970,1980 | Kansas City native with five British Open titles
+Lee Trevino | m |  | 1970 | Joking Texan nicknamed the Merry Mex
+Nick Faldo | h | tv_personalities | 1980,1990 | English winner of six majors turned broadcaster
+Seve Ballesteros | h |  | 1980 | Charismatic Spanish escape artist with five majors
+Ben Hogan | m |  | 1950 | Ball-striking legend who won after a near-fatal car crash
+Sam Snead | h |  | 1950 | Virginian with a sweet swing and 82 tour wins
+Bobby Jones | m |  |  | Amateur great who co-founded Augusta National and the Masters
+Byron Nelson | h |  |  | Texan who won 11 straight tournaments in 1945
+Chi Chi Rodriguez | m |  | 1960,1970 | Puerto Rican showman who waved his putter like a sword
+Davis Love III | h |  | 1990 | North Carolinian who won a PGA Championship under a rainbow
+Jim Furyk | h |  | 2000,2010 | Loopy-swinging American who once shot 58
+Zach Johnson | h |  | 2000,2010 | Iowan winner of the 2007 Masters and 2015 Open
+David Duval | h | tv_personalities | 1990,2000 | Sunglasses-wearing former number one who won the 2001 Open
+Ben Crenshaw | h |  | 1980,1990 | Texan putting great who won two Masters titles
+Johnny Miller | h | tv_personalities | 1970 | Shot a final-round 63 at the 1973 US Open
+Annika Sorenstam | m |  | 1990,2000 | Swedish star with ten majors who played a men's event
+Michelle Wie West | m |  | 2000,2010 | Hawaii-raised prodigy who won the 2014 US Women's Open
+Nancy Lopez | m |  | 1970,1980 | New Mexico-raised star who won nine times in 1978
+Nelly Korda | m | olympics | 2020 | American Olympic champion with a sister on tour
+Lexi Thompson | m |  | 2010 | Floridian who played in the US Women's Open at 12
+Paula Creamer | h |  | 2000,2010 | US Women's Open champion nicknamed the Pink Panther
+Se Ri Pak | h |  | 1990,2000 | South Korean pioneer who won the 1998 US Women's Open
+Lydia Ko | m | olympics | 2010,2020 | New Zealander with Olympic gold, silver, and bronze
+Babe Didrikson Zaharias | m | olympics | 1950 | Texan who won Olympic track golds and golf majors
+Tommy Fleetwood | m |  | 2010,2020 | Long-haired Englishman and beloved Ryder Cup player
+Shane Lowry | h |  | 2010,2020 | Bearded Irishman who won the 2019 Open
+Keegan Bradley | m |  | 2010,2020 | Vermont native who captained the 2025 US Ryder Cup team
+Cameron Smith | h |  | 2020 | Mulleted Australian who won the 2022 British Open
+
+@ tennis
+Serena Williams | e | olympics | 2000,2010 | American winner of 23 Grand Slam singles titles
+Venus Williams | e | olympics | 2000 | Five-time Wimbledon champion with an equally famous younger sister
+Roger Federer | e | olympics | 2000,2010 | Elegant Swiss star with 20 Grand Slam titles
+Rafael Nadal | e | olympics | 2000,2010 | Spanish king of clay with 14 French Open titles
+Novak Djokovic | e | olympics | 2010,2020 | Serbian star with 24 Grand Slam singles titles
+Andre Agassi | e | olympics | 1990,2000 | Las Vegas star who went from big hair to bald
+Pete Sampras | e |  | 1990 | American with 14 majors and a huge serve
+John McEnroe | e | tv_personalities | 1980 | Fiery New Yorker who yelled "You cannot be serious!"
+Billie Jean King | e |  | 1960,1970 | Champion who won the Battle of the Sexes
+Martina Navratilova | e |  | 1970,1980 | Czech-born lefty with nine Wimbledon singles titles
+Chris Evert | e | tv_personalities | 1970,1980 | Florida baseliner with a two-handed backhand and 18 majors
+Steffi Graf | m | olympics | 1980,1990 | German who won a Golden Slam and married Andre Agassi
+Arthur Ashe | e |  | 1960,1970 | First Black man to win Wimbledon, with a stadium named after him
+Jimmy Connors | e |  | 1970,1980 | Scrappy lefty who made a US Open run at 39
+Bjorn Borg | m |  | 1970,1980 | Headband-wearing Swede with five straight Wimbledon titles
+Boris Becker | m |  | 1980,1990 | German who won Wimbledon at 17
+Andy Murray | m | olympics | 2010 | Scot who ended Britain's 77-year Wimbledon men's drought
+Andy Roddick | e |  | 2000 | Big-serving American who won the 2003 US Open
+Maria Sharapova | e |  | 2000,2010 | Loudly grunting Russian who won Wimbledon at 17
+Anna Kournikova | e |  | 1990,2000 | Russian celebrity player and partner of Enrique Iglesias
+Naomi Osaka | e | olympics | 2010,2020 | Japanese star who lit the Tokyo Olympic cauldron
+Coco Gauff | e | olympics | 2010,2020 | American who won the 2023 US Open at 19
+Carlos Alcaraz | e |  | 2020 | Smiling Spaniard who won majors on grass, clay, and hard courts
+Jannik Sinner | m |  | 2020 | Red-haired Italian who won Wimbledon in 2025
+Althea Gibson | m |  | 1950 | First Black player to win a Grand Slam title
+Monica Seles | m |  | 1990 | Yugoslav-born star who won eight majors as a teenager
+Martina Hingis | m |  | 1990 | Swiss prodigy who was world number one at 16
+Lindsay Davenport | h |  | 1990,2000 | Tall Californian who won 1996 Olympic gold
+Jennifer Capriati | h |  | 1990,2000 | Teen prodigy who made a comeback winning three majors
+Kim Clijsters | h |  | 2000 | Belgian mom who won the 2009 US Open
+Justine Henin | h |  | 2000 | Belgian with a one-handed backhand and four French Opens
+Caroline Wozniacki | h |  | 2000,2010 | Danish former number one who ran the New York marathon
+Simona Halep | h |  | 2010 | Romanian who won the French Open and Wimbledon
+Ashleigh Barty | h |  | 2010,2020 | Australian who retired at 25 while ranked number one
+Iga Swiatek | m |  | 2020 | Polish star with multiple French Open titles
+Aryna Sabalenka | m |  | 2020 | Powerful Belarusian with a tiger tattoo
+Jessica Pegula | m |  | 2020 | American whose parents own the Buffalo Bills
+Madison Keys | m |  | 2010,2020 | Illinois-born power hitter who won the 2025 Australian Open
+Sloane Stephens | m |  | 2010 | American who won the 2017 US Open unseeded
+Emma Raducanu | m |  | 2020 | British qualifier who stunningly won the 2021 US Open
+Amanda Anisimova | h |  | 2020 | New Jersey-born player who reached two major finals in 2025
+Taylor Fritz | m |  | 2020 | Californian who reached the 2024 US Open final
+Frances Tiafoe | m |  | 2020 | Maryland showman whose father worked at a training center
+Ben Shelton | m |  | 2020 | Big-serving lefty with a phone hang-up celebration
+Nick Kyrgios | m |  | 2010,2020 | Hot-headed Australian known for trick shots
+Daniil Medvedev | h |  | 2010,2020 | Lanky Russian who won the 2021 US Open
+Stan Wawrinka | h |  | 2010 | Swiss with a mighty backhand and three majors
+Lleyton Hewitt | h |  | 2000 | Australian baseliner who shouted "Come on!"
+Michael Chang | m |  | 1980,1990 | American who served underhand and won Paris at 17
+Jim Courier | h | tv_personalities | 1990 | Ball-cap-wearing American with four majors turned commentator
+Ivan Lendl | h |  | 1980 | Stern Czech-born baseliner who later coached Andy Murray
+Stefan Edberg | h |  | 1980,1990 | Swedish serve-and-volley great with six majors
+Rod Laver | h |  | 1960 | Australian who won the calendar Grand Slam twice
+Margaret Court | h |  | 1960,1970 | Australian with 24 Grand Slam singles titles
+Evonne Goolagong | h |  | 1970 | Aboriginal Australian who won Wimbledon as a mother
+Bobby Riggs | m |  | 1970 | Hustler who lost the Battle of the Sexes
+Victoria Azarenka | h |  | 2010 | Belarusian who won back-to-back Australian Opens
+Li Na | h |  | 2010 | First Chinese player to win a Grand Slam singles title
+Elena Rybakina | h |  | 2020 | Calm, big-serving Wimbledon champion who represents Kazakhstan
+Juan Martin del Potro | h |  | 2000,2010 | Towering Argentine with a thunderous forehand
+John Isner | h |  | 2010 | Winner of an 11-hour match at Wimbledon
+Gael Monfils | h |  | 2010 | Acrobatic French showman married to Elina Svitolina
+
+@ olympics
+Simone Biles | e |  | 2010,2020 | American gymnast with multiple skills named after her
+Michael Phelps | e |  | 2000,2010 | Swimmer with 23 Olympic gold medals
+Usain Bolt | e |  | 2000,2010 | Jamaican sprinter with a lightning pose
+Katie Ledecky | e |  | 2010,2020 | American distance swimmer who wins by huge margins
+Shaun White | e |  | 2000,2010 | Red-haired snowboarder nicknamed the Flying Tomato
+Chloe Kim | e |  | 2010,2020 | California snowboarder who won halfpipe gold at 17
+Mikaela Shiffrin | e |  | 2010,2020 | American skier with over 100 World Cup wins
+Lindsey Vonn | e |  | 2000,2010 | American downhill skier who made a comeback after knee replacement
+Carl Lewis | e |  | 1980,1990 | American sprinter and long jumper with nine golds
+Jesse Owens | e | historical |  | Sprinter who won four golds at the 1936 Berlin Games
+Nadia Comaneci | e |  | 1970 | Romanian gymnast who scored the first perfect 10
+Mary Lou Retton | e |  | 1980 | American gymnast who won 1984 all-around gold
+Kerri Strug | e |  | 1990 | Gymnast who vaulted on an injured ankle in 1996
+Dominique Dawes | m |  | 1990 | Magnificent Seven gymnast nicknamed Awesome
+Shannon Miller | m |  | 1990 | Oklahoma gymnast on the 1996 Magnificent Seven
+Shawn Johnson | e | reality_tv,youtubers | 2000 | Iowa gymnast who won beam gold and Dancing with the Stars
+Nastia Liukin | m |  | 2000 | Moscow-born Texan who won 2008 all-around gymnastics gold
+Gabby Douglas | e |  | 2010 | First Black gymnast to win Olympic all-around gold
+Aly Raisman | e |  | 2010 | Captain of the 2012 and 2016 US gymnastics teams
+Laurie Hernandez | m | reality_tv | 2010 | Final Five gymnast who won Dancing with the Stars
+McKayla Maroney | m |  | 2010 | Vaulter whose "not impressed" face became a meme
+Suni Lee | e |  | 2020 | Hmong American gymnast who won 2020 all-around gold
+Jordan Chiles | m |  | 2020 | US gymnast in a disputed Paris floor medal
+Jade Carey | h |  | 2020 | Arizona gymnast who won floor gold in Tokyo
+Stephen Nedoroscik | m |  | 2020 | Bespectacled "Pommel Horse Guy" of the Paris Games
+Paul Hamm | h |  | 2000 | Wisconsin gymnast who won 2004 all-around gold
+Bart Conner | h |  | 1980 | Gymnast with a 1984 gold who married Nadia Comaneci
+Olga Korbut | h |  | 1970 | Soviet gymnast nicknamed the Sparrow from Minsk
+Rebeca Andrade | h |  | 2020 | Brazilian gymnast who beat Biles for 2024 floor gold
+Mark Spitz | e |  | 1970 | Mustached swimmer who won seven golds in 1972
+Ryan Lochte | e | reality_tv | 2000,2010 | Swimmer famous for saying "Jeah!"
+Dara Torres | m |  | 2000 | Swimmer who won three silver medals at 41
+Natalie Coughlin | h |  | 2000 | California backstroker with twelve Olympic medals
+Missy Franklin | m |  | 2010 | Colorado swimmer who won four golds at 17
+Caeleb Dressel | m |  | 2010,2020 | Tattooed Florida sprinter who won five Tokyo swimming golds
+Simone Manuel | m |  | 2010 | First Black woman to win individual Olympic swimming gold
+Lilly King | h |  | 2010,2020 | Finger-wagging Indiana breaststroker
+Janet Evans | m |  | 1980,1990 | Distance swimmer who handed Muhammad Ali the torch
+Summer McIntosh | h |  | 2020 | Canadian teenager who won three Paris swimming golds
+Leon Marchand | m |  | 2020 | French swimmer who won four golds in Paris
+Ian Thorpe | h |  | 2000 | Big-footed Australian swimmer nicknamed the Thorpedo
+Greg Louganis | e |  | 1980 | Diver who hit his head and still won gold
+Johnny Weissmuller | m | actors |  | Swimming champion who played Tarzan in the movies
+Florence Griffith Joyner | e |  | 1980 | Sprinter nicknamed Flo-Jo with famously long nails
+Jackie Joyner-Kersee | e |  | 1980,1990 | Heptathlon great from East St. Louis
+Michael Johnson | m |  | 1990 | Sprinter who wore gold shoes in Atlanta
+Allyson Felix | m |  | 2000,2010 | American sprinter with eleven Olympic medals
+Noah Lyles | e |  | 2010,2020 | Anime-loving sprinter who won 100m gold in Paris
+Sha'Carri Richardson | e |  | 2020 | Texas sprinter known for bright hair and long nails
+Sydney McLaughlin-Levrone | m |  | 2020 | New Jersey hurdler who repeatedly broke her own world record
+Gabby Thomas | m |  | 2020 | Harvard-educated sprinter who won 200m gold in Paris
+Wilma Rudolph | m |  | 1960 | Tennessee sprinter who overcame polio to win gold
+Marion Jones | m | wnba | 1990,2000 | Sprinter stripped of her Sydney medals for doping
+Justin Gatlin | h |  | 2000,2010 | American who beat Usain Bolt in his 2017 farewell
+Dan O'Brien | h |  | 1990 | 1996 decathlon champion from a famous Reebok ad campaign
+Caitlyn Jenner | e | reality_tv | 1970,2010 | 1976 decathlon champion and Keeping Up with the Kardashians star
+Edwin Moses | h |  | 1970,1980 | Hurdler who won 122 consecutive races
+Tommie Smith | h | historical | 1960 | Sprinter who raised a gloved fist on the 1968 podium
+John Carlos | h | historical | 1960 | 1968 bronze medalist who raised a fist on the podium
+Dick Fosbury | h |  | 1960 | High jumper who invented a backward "flop"
+Bob Beamon | h |  | 1960 | Long jumper who shattered the record in 1968
+Steve Prefontaine | m |  | 1970 | Mustached Oregon distance runner nicknamed Pre
+Mo Farah | h |  | 2010 | Somali-born British runner with the "Mobot" pose
+Eliud Kipchoge | m |  | 2010,2020 | Kenyan who ran a marathon distance under two hours
+Abebe Bikila | h |  | 1960 | Ethiopian who won the 1960 marathon barefoot
+Shelly-Ann Fraser-Pryce | h |  | 2000,2010,2020 | Tiny Jamaican sprinter nicknamed the Pocket Rocket
+Lolo Jones | m |  | 2000,2010 | Hurdler who also competed in bobsled
+Mondo Duplantis | m |  | 2020 | Louisiana-raised Swede who broke the pole vault record many times
+Tara Davis-Woodhall | m |  | 2020 | Cowboy-hat-wearing long jump champion married to a Paralympian
+Jim Thorpe | e | nfl,mlb,college_football |  | Native American star who won 1912 decathlon and pentathlon golds
+Apolo Ohno | e | reality_tv | 2000,2010 | Soul-patched speed skater who won Dancing with the Stars
+Michelle Kwan | e |  | 1990,2000 | Beloved American figure skater with five world titles
+Tara Lipinski | e | tv_personalities | 1990 | Figure skater who won gold at 15 in Nagano
+Nancy Kerrigan | e |  | 1990 | Skater who won silver weeks after a knee attack
+Kristi Yamaguchi | e | reality_tv | 1990 | California skater who won 1992 gold
+Peggy Fleming | m |  | 1960 | Graceful American skater who won gold in Grenoble
+Dorothy Hamill | e |  | 1970 | 1976 skating champion with a famous wedge haircut
+Scott Hamilton | m | tv_personalities | 1980 | Backflipping 1984 figure skating champion turned commentator
+Brian Boitano | m |  | 1980 | Skating champion mentioned in a South Park song
+Johnny Weir | m | tv_personalities | 2000,2010 | Flamboyant skater turned commentator with elaborate hair
+Adam Rippon | m | reality_tv | 2010 | Witty US figure skater who won Dancing with the Stars
+Nathan Chen | m |  | 2010,2020 | Yale student who won 2022 figure skating gold
+Ilia Malinin | m |  | 2020 | Virginia figure skater nicknamed the Quad God
+Alysa Liu | m |  | 2020 | California skater who retired at 16, then won gold
+Sasha Cohen | h |  | 2000 | Flexible American skater who won 2006 silver
+Sarah Hughes | h |  | 2000 | New York teen who won 2002 figure skating gold
+Gracie Gold | h |  | 2010 | Blond US figure skating champion with a fitting last name
+Katarina Witt | h |  | 1980 | East German skater who won with "Carmen" in 1988
+Sonja Henie | h | actors |  | Norwegian skater with three golds who became a film star
+Evan Lysacek | h |  | 2010 | Illinois skater who won gold in Vancouver
+Yuzuru Hanyu | h |  | 2010 | Japanese skater whose fans throw Winnie the Pooh toys
+Yuna Kim | h |  | 2010 | South Korean skating queen who won gold in Vancouver
+Tessa Virtue | h |  | 2010 | Canadian ice dancer paired with Scott Moir
+Surya Bonaly | h |  | 1990 | French skater who landed a backflip on one blade
+Bonnie Blair | m |  | 1980,1990 | Illinois speed skater with five gold medals
+Eric Heiden | h |  | 1980 | Speed skater who won five golds in Lake Placid
+Dan Jansen | h |  | 1980,1990 | Speed skater who finally won gold in 1994
+Jordan Stolz | m |  | 2020 | Wisconsin speed skater who learned on a backyard pond
+Eileen Gu | m |  | 2020 | San Francisco-born freestyle skier who competes for China
+Red Gerard | h |  | 2010,2020 | Snowboarder who overslept and then won gold at 17
+Jamie Anderson | h |  | 2010 | Tahoe snowboarder with two slopestyle golds
+Lindsey Jacobellis | h |  | 2000,2020 | Snowboardcross racer who won gold 16 years after a fall
+Bode Miller | m |  | 2000,2010 | Reckless New Hampshire ski racer with six medals
+Picabo Street | m |  | 1990 | Idaho skier who won 1998 super-G gold
+Eddie the Eagle | m |  | 1980 | Bespectacled British ski jumper of the 1988 Games
+Gus Kenworthy | m | actors | 2010 | Freestyle skier who rescued stray dogs in Sochi
+Jonny Moseley | h |  | 1990,2000 | Moguls skier who invented the Dinner Roll trick
+Hilary Knight | m |  | 2010,2020 | Longtime captain and scorer of US women's hockey
+Kendall Coyne Schofield | h |  | 2010,2020 | Speedy forward who skated at the NHL All-Star event
+Jessie Diggins | m |  | 2010,2020 | Glitter-wearing Minnesota cross-country skier
+Elana Meyers Taylor | h |  | 2010,2020 | American bobsledder and mother of two
+John Shuster | h |  | 2010 | Minnesota curler who led the 2018 "Miracurl"
+Erin Jackson | h |  | 2020 | Florida speed skater who won 500m gold in Beijing
+Meryl Davis | h | reality_tv | 2010 | Ice dance champion who won Dancing with the Stars
+Kerri Walsh Jennings | e |  | 2000,2010 | Beach volleyball star with three golds alongside Misty
+Misty May-Treanor | m |  | 2000,2010 | Beach volleyball champion who won three golds with Kerri
+Karch Kiraly | h |  | 1980,1990 | Pink-hatted volleyball legend with indoor and beach golds
+Ilona Maher | m | influencers,reality_tv | 2020 | Rugby star known for body-positive social media videos
+Jennie Finch | m |  | 2000 | Blond Arizona softball pitcher who struck out major leaguers
+Dan Gable | h |  | 1970,1980 | Iowa wrestling champion and legendary college coach
+Rulon Gardner | m |  | 2000 | Wyoming wrestler who upset Russia's Karelin
+Jordan Burroughs | h |  | 2010 | Nebraska wrestler who won 2012 gold
+Ibtihaj Muhammad | h |  | 2010 | US fencer who competed in a hijab
+Raygun | m |  | 2020 | Australian breakdancer who went viral in Paris
+Mike Eruzione | m |  | 1980 | Captain who scored the Miracle on Ice winner
+Jim Craig | h |  | 1980 | Goalie draped in a flag after the Miracle on Ice
+
+@ combat
+Muhammad Ali | e | olympics,historical | 1960,1970 | Boxer who said "Float like a butterfly, sting like a bee"
+Mike Tyson | e |  | 1980,1990 | Heavyweight with a face tattoo who bit an ear
+Floyd Mayweather Jr. | e | olympics | 2000,2010 | Undefeated 50-0 boxer nicknamed Money
+Manny Pacquiao | e | public_figures | 2000,2010 | Filipino boxing champion who became a senator
+George Foreman | e | olympics,entrepreneurs | 1970,1990 | Heavyweight champ who sold millions of grills
+Evander Holyfield | e | olympics | 1990 | Heavyweight whose ear was bitten in the ring
+Joe Frazier | e | olympics | 1970 | Philadelphia heavyweight nicknamed Smokin'
+Sugar Ray Leonard | e | olympics | 1970,1980 | Charismatic boxer who beat Duran in "No Mas"
+Sugar Ray Robinson | m |  | 1950 | Boxer often called the greatest pound for pound
+Oscar De La Hoya | e | olympics | 1990,2000 | East Los Angeles boxer nicknamed the Golden Boy
+Canelo Alvarez | m |  | 2010,2020 | Red-haired Mexican boxing champion
+Joe Louis | e |  |  | Heavyweight nicknamed the Brown Bomber who beat Max Schmeling
+Rocky Marciano | e |  | 1950 | Undefeated 49-0 heavyweight from Brockton
+Jack Dempsey | h |  |  | 1920s heavyweight champion nicknamed the Manassa Mauler
+Deontay Wilder | m | olympics | 2010 | Alabama knockout artist who yells "Bomb squad!"
+Tyson Fury | m |  | 2010,2020 | Giant British heavyweight nicknamed the Gypsy King
+Anthony Joshua | m | olympics | 2010,2020 | British heavyweight who won gold in London
+Oleksandr Usyk | m | olympics | 2010,2020 | Ukrainian who became undisputed heavyweight champion
+Terence Crawford | m |  | 2010,2020 | Omaha boxer nicknamed Bud who beat Canelo
+Lennox Lewis | m | olympics | 1990,2000 | British heavyweight champion who knocked out Mike Tyson
+Larry Holmes | h |  | 1970,1980 | Easton Assassin who beat an aging Ali
+Sonny Liston | h |  | 1960 | Feared heavyweight photographed lying beneath Ali
+Ken Norton | h | actors | 1970 | Heavyweight who broke Muhammad Ali's jaw
+Marvin Hagler | h |  | 1980 | Bald middleweight champion called Marvelous
+Thomas Hearns | h |  | 1980 | Detroit boxer nicknamed the Hitman
+Roberto Duran | h |  | 1970,1980 | Panamanian "Hands of Stone" who said "No mas"
+Julio Cesar Chavez | m |  | 1980,1990 | Mexican boxing idol who started 89-0-1
+Roy Jones Jr. | m | olympics | 1990,2000 | Flashy Pensacola boxer who also released rap music
+Bernard Hopkins | h |  | 1990,2000 | Philadelphia boxer who held titles into his late forties
+Micky Ward | m |  | 1990,2000 | Lowell boxer whose story became The Fighter
+Buster Douglas | m |  | 1990 | Underdog who knocked out Mike Tyson in Tokyo
+Leon Spinks | h | olympics | 1970 | Gap-toothed heavyweight who upset Muhammad Ali in 1978
+Ryan Garcia | m |  | 2020 | Quick-handed California boxer with a huge social media following
+Andy Ruiz Jr. | h |  | 2010 | Heavyset boxer who shocked Anthony Joshua in 2019
+Gennady Golovkin | h | olympics | 2010 | Kazakh middleweight nicknamed Triple G
+Butterbean | m |  | 1990 | Bald, 300-plus-pound king of the four-rounders
+Laila Ali | e | tv_personalities | 2000 | Undefeated boxer whose father was the Greatest
+Claressa Shields | m | olympics | 2010,2020 | Flint boxer with two golds who inspired The Fire Inside
+Katie Taylor | m | olympics | 2010,2020 | Irish boxer in a famous Madison Square Garden trilogy
+Amanda Serrano | m |  | 2020 | Brooklyn-based Puerto Rican boxer with titles in seven divisions
+Christy Martin | h |  | 1990 | Pioneering pink-clad boxer called the Coal Miner's Daughter
+James Braddock | m |  |  | Depression-era boxer nicknamed Cinderella Man
+Jake LaMotta | h |  | 1950 | Bronx boxer portrayed in Raging Bull
+Ray Mancini | h |  | 1980 | Youngstown lightweight nicknamed Boom Boom
+Jake Paul | e | youtubers | 2020 | YouTuber turned boxer who fought Mike Tyson
+Logan Paul | e | youtubers | 2010,2020 | YouTuber turned WWE wrestler who co-founded Prime
+Ronda Rousey | e | olympics,actors | 2010 | Judo medalist who made women's UFC famous
+Khabib Nurmagomedov | m |  | 2010,2020 | Undefeated 29-0 Dagestani who once wrestled bears
+Jon Jones | m |  | 2010,2020 | Long-armed UFC champion nicknamed Bones
+Georges St-Pierre | m | actors | 2000,2010 | Polite Canadian UFC legend known as GSP
+Anderson Silva | m |  | 2000,2010 | Brazilian UFC middleweight king nicknamed the Spider
+Brock Lesnar | e |  | 2000,2010 | Massive wrestler nicknamed the Beast who won UFC gold
+Daniel Cormier | m | olympics,tv_personalities | 2010 | Two-division UFC champion turned commentator
+Amanda Nunes | m |  | 2010,2020 | Brazilian two-division UFC champion called the Lioness
+Holly Holm | m |  | 2010 | Preacher's Daughter who head-kicked Ronda Rousey
+Miesha Tate | h |  | 2010 | Cupcake, a UFC champion and rival of Rousey
+Gina Carano | m | actors | 2000,2010 | MMA pioneer who acted in The Mandalorian
+Chuck Liddell | m |  | 2000 | Mohawked UFC star nicknamed the Iceman
+Randy Couture | m | actors | 1990,2000 | UFC champion nicknamed the Natural who acted in The Expendables
+Tito Ortiz | m |  | 2000 | Bleached-blond UFC star nicknamed Huntington Beach Bad Boy
+Royce Gracie | h |  | 1990 | Slim Brazilian jiu-jitsu winner of the first UFC
+Nate Diaz | m |  | 2010 | Stockton fighter who choked out Conor McGregor
+Nick Diaz | h |  | 2000,2010 | Trash-talking Stockton fighter with a fighting younger brother
+Dustin Poirier | m |  | 2010,2020 | Louisiana fighter who sells hot sauce
+Justin Gaethje | m |  | 2010,2020 | Arizona brawler nicknamed the Highlight
+Max Holloway | m |  | 2010,2020 | Hawaiian fighter nicknamed Blessed who points to the ground
+Israel Adesanya | m |  | 2010,2020 | Anime-loving Nigerian-born New Zealand UFC champion
+Kamaru Usman | h |  | 2010,2020 | Welterweight champion called the Nigerian Nightmare
+Alex Pereira | m |  | 2020 | Brazilian knockout artist who shouts "Chama"
+Islam Makhachev | h |  | 2020 | Dagestani lightweight champion and Khabib protege
+Sean O'Malley | m |  | 2020 | Rainbow-haired UFC bantamweight nicknamed Sugar
+Ilia Topuria | h |  | 2020 | Georgian-Spanish UFC champion nicknamed El Matador
+Francis Ngannou | m |  | 2020 | Cameroonian heavyweight nicknamed the Predator
+Stipe Miocic | h |  | 2010 | Ohio firefighter who became UFC heavyweight champion
+Forrest Griffin | h |  | 2000 | First Ultimate Fighter winner after an epic Bonnar fight
+Urijah Faber | h |  | 2000,2010 | Chin-dimpled fighter nicknamed the California Kid
+Jose Aldo | h |  | 2010 | Brazilian featherweight king knocked out in 13 seconds
+Michael Bisping | h |  | 2000,2010 | British UFC champion who fought with one good eye
+Valentina Shevchenko | h |  | 2010,2020 | Kyrgyz UFC flyweight champion nicknamed Bullet
+Zhang Weili | h |  | 2010,2020 | First UFC champion from China
+Rose Namajunas | h |  | 2010,2020 | Short-haired strawweight champion nicknamed Thug
+Cris Cyborg | h |  | 2000,2010 | Powerful Brazilian women's featherweight champion
+Kimbo Slice | m |  | 2000 | Bearded backyard brawler who became internet famous
+Paddy Pimblett | m |  | 2020 | Mop-haired Liverpool fighter nicknamed the Baddy
+Derrick Lewis | h |  | 2010,2020 | Funny Houston knockout artist nicknamed the Black Beast
+Fedor Emelianenko | h |  | 2000 | Stoic Russian heavyweight nicknamed the Last Emperor
+Kayla Harrison | h | olympics | 2010,2020 | Two-time judo gold medalist who became UFC champion
+Dwayne Johnson | e | movie_stars,actors | 1990,2000,2010 | WWE star known as The Rock turned movie star
+John Cena | e | actors | 2000,2010 | "You can't see me" WWE champion turned actor
+Hulk Hogan | e | reality_tv | 1980,1990 | Blond mustached wrestler who tore his shirts
+The Undertaker | e |  | 1990,2000 | WWE's Deadman with a WrestleMania winning streak
+Stone Cold Steve Austin | e |  | 1990 | Beer-smashing Texas Rattlesnake of WWE's Attitude Era
+Andre the Giant | e | actors | 1970,1980 | Huge French wrestler who played Fezzik
+Ric Flair | e |  | 1970,1980,1990 | Robe-wearing wrestler who yells "Wooo!"
+Randy Savage | e |  | 1980,1990 | "Macho Man" wrestler who sold Slim Jims
+Triple H | e |  | 1990,2000 | Sledgehammer-swinging wrestler who became a WWE executive
+Shawn Michaels | m |  | 1990 | Heartbreak Kid of WWE and D-Generation X
+Bret Hart | m |  | 1990 | Hitman, a Canadian wrestler in pink and black
+Roddy Piper | m | actors | 1980 | Kilt-wearing "Rowdy" wrestler who starred in They Live
+Ultimate Warrior | m |  | 1980,1990 | Face-painted wrestler who sprinted in and shook the ropes
+Rey Mysterio | e |  | 1990,2000 | Small, high-flying masked wrestler with the 619 move
+Randy Orton | e |  | 2000,2010 | Viper of WWE who hits the RKO
+Kane | e | public_figures | 1990,2000 | Masked WWE "Big Red Machine" who became a mayor
+Mick Foley | m |  | 1990 | Wrestler also known as Mankind, Cactus Jack, and Dude Love
+Big Show | m |  | 1990,2000 | Seven-foot WWE giant known for knockout punches
+Dave Bautista | e | actors,movie_stars | 2000,2010 | WWE champion who played Drax
+Bill Goldberg | e |  | 1990 | Spear-throwing WCW star with a huge winning streak
+Eddie Guerrero | m |  | 2000 | Low-riding wrestler who would "lie, cheat, and steal"
+Booker T | m |  | 1990,2000 | WCW and WWE champion with the Spinaroonie
+Chris Jericho | m |  | 1990,2000,2010 | Y2J, a wrestler who sings in the band Fozzy
+Edge | m | actors | 2000 | Rated-R Superstar known for spears and ladder matches
+CM Punk | m |  | 2010,2020 | Tattooed, straight-edge Chicago wrestler
+Daniel Bryan | m |  | 2010 | Bearded wrestler who made crowds chant "Yes!"
+Roman Reigns | e |  | 2010,2020 | WWE's Tribal Chief and Head of the Table
+Seth Rollins | m |  | 2010,2020 | WWE champion with outrageous outfits and a singalong entrance
+Becky Lynch | m |  | 2010,2020 | Orange-haired Irish WWE champion called the Man
+Charlotte Flair | m |  | 2010,2020 | WWE's Queen, daughter of the Nature Boy
+Sasha Banks | m | actors | 2010 | Blue-haired wrestler who appeared in The Mandalorian
+Bianca Belair | m |  | 2020 | WWE champion with a very long braid called the EST
+Rhea Ripley | m |  | 2020 | Gothic Australian WWE champion known as Mami
+Cody Rhodes | m |  | 2010,2020 | WWE's American Nightmare who "finished the story"
+The Miz | m | reality_tv | 2000,2010 | Real World cast member who became a WWE champion
+AJ Styles | h |  | 2000,2010 | Phenomenal wrestler from Georgia with a flying forearm
+Kofi Kingston | h |  | 2010 | Ghana-born New Day wrestler with Royal Rumble escapes
+Jey Uso | m |  | 2010,2020 | WWE twin whose entrance has fans yelling "Yeet"
+Trish Stratus | m |  | 2000 | Canadian fitness model turned WWE women's champion
+Lita | m |  | 2000 | Red-haired WWE high flyer who rode with the Hardys
+Chyna | m |  | 1990 | Ninth Wonder of the World in D-Generation X
+Nikki Bella | e | reality_tv | 2010 | WWE champion twin who starred on Total Divas
+Brie Bella | m | reality_tv | 2010 | Wrestling twin who starred on Total Divas
+Stephanie McMahon | m |  | 2000,2010 | WWE executive and performer married to Triple H
+Dusty Rhodes | m |  | 1970,1980 | Polka-dotted American Dream of "Hard Times" fame
+Jake Roberts | m |  | 1980,1990 | Wrestler nicknamed the Snake who carried a python
+Ted DiBiase | h |  | 1980 | Million Dollar Man of WWF with an evil laugh
+Sgt. Slaughter | m |  | 1980,1990 | Drill instructor wrestler who joined the G.I. Joe toy line
+The Iron Sheik | m |  | 1980 | Iranian villain who lost his title to Hulk Hogan
+Jesse Ventura | e | actors,public_figures | 1980,1990 | Wrestler in Predator who became governor of Minnesota
+Jerry Lawler | h | tv_personalities | 1980,1990 | Memphis "King" who feuded with Andy Kaufman
+Kevin Nash | h | actors | 1990 | Tall nWo founder also known as Diesel
+Jeff Hardy | m |  | 1990,2000 | Face-painted daredevil who performs the Swanton Bomb
+Rob Van Dam | h |  | 1990,2000 | ECW star who points thumbs at himself
+Kurt Angle | m | olympics | 2000 | Olympic gold medalist wrestler who became a WWE champion
+Bruno Sammartino | h |  | 1960,1970 | Longest-reigning WWWF champion, born in Italy
+Gorgeous George | h |  | 1950 | Early TV wrestler with blond curls and perfume
+Captain Lou Albano | h | actors | 1980 | Rubber-banded manager who played Mario on TV
+Liv Morgan | h |  | 2020 | New Jersey WWE champion with a revenge tour
+Drew McIntyre | h |  | 2010,2020 | Sword-carrying Scottish WWE champion
+Bray Wyatt | h |  | 2010 | Lantern-carrying WWE cult leader also called the Fiend
+Mark Henry | h | olympics | 1990,2000,2010 | Weightlifter billed as the World's Strongest Man in WWE
+Ricky Steamboat | h |  | 1980 | Dragon who had a classic match with Randy Savage
+Jim Ross | m | tv_personalities | 1990,2000 | Cowboy-hatted announcer who shouted "Bah gawd!"
+
+@ all_athletes
+Dale Earnhardt | e |  | 1980,1990 | Seven-time NASCAR champion nicknamed the Intimidator
+Dale Earnhardt Jr. | e | tv_personalities | 2000,2010 | NASCAR's longtime most popular driver and broadcaster
+Jeff Gordon | e |  | 1990,2000 | NASCAR champion with the rainbow number 24 car
+Richard Petty | e |  | 1960,1970,1980 | NASCAR King in cowboy hat and sunglasses
+Jimmie Johnson | e |  | 2000,2010 | NASCAR driver who won five straight championships
+Tony Stewart | e |  | 2000,2010 | Fiery Indiana NASCAR champion nicknamed Smoke
+Kyle Busch | m |  | 2000,2010 | NASCAR champion nicknamed Rowdy, known for bowing after wins
+Kyle Larson | m |  | 2020 | NASCAR champion who also raced the Indianapolis 500
+Chase Elliott | m |  | 2010,2020 | Georgia NASCAR champion whose father Bill also won
+Danica Patrick | e | tv_personalities | 2000,2010 | First woman to win an IndyCar race
+Bubba Wallace | e |  | 2020 | NASCAR driver from Alabama who raced for Michael Jordan's team
+Joey Logano | m |  | 2010,2020 | Connecticut NASCAR champion nicknamed Sliced Bread
+Kevin Harvick | m | tv_personalities | 2000,2010 | NASCAR champion who took over for Dale Earnhardt
+Denny Hamlin | m |  | 2000,2010,2020 | Three-time Daytona 500 winner who co-owned a team with Michael Jordan
+Darrell Waltrip | m | tv_personalities | 1980 | NASCAR champion who yelled "Boogity, boogity, boogity!"
+Rusty Wallace | h | tv_personalities | 1980,1990 | Missouri NASCAR champion in the Miller Lite car
+Mario Andretti | e |  | 1960,1970 | Italian-born driver who won Indy, Daytona, and Formula One
+AJ Foyt | m |  | 1960,1970 | Texan and first four-time Indianapolis 500 winner
+Helio Castroneves | m | reality_tv | 2000,2020 | Fence-climbing Brazilian with four Indianapolis 500 wins
+Al Unser | h |  | 1970,1980 | Four-time Indy 500 winner from an Albuquerque racing family
+Lewis Hamilton | e |  | 2000,2010,2020 | British seven-time Formula One champion and fashion lover
+Max Verstappen | m |  | 2010,2020 | Dutch Formula One champion with Red Bull
+Michael Schumacher | m |  | 1990,2000 | German seven-time Formula One champion with Ferrari
+Ayrton Senna | m |  | 1980,1990 | Brazilian Formula One legend in a yellow helmet
+Charles Leclerc | m |  | 2010,2020 | Piano-playing Formula One driver from Monaco
+Lando Norris | m |  | 2020 | British McLaren driver who won the 2025 title
+Daniel Ricciardo | m |  | 2010 | Grinning Australian driver who drank from his shoe
+Oscar Piastri | h |  | 2020 | Calm Australian McLaren Formula One driver
+Carlos Sainz | h |  | 2010,2020 | Spanish Formula One driver nicknamed Smooth Operator
+Fernando Alonso | h |  | 2000,2010,2020 | Spanish two-time Formula One champion with Renault
+Sebastian Vettel | h |  | 2010 | German who won four straight Formula One titles
+Niki Lauda | h |  | 1970,1980 | Austrian champion portrayed in the movie Rush
+Alain Prost | h |  | 1980,1990 | French Formula One champion nicknamed the Professor
+John Force | h | reality_tv | 1990,2000 | Talkative drag racer with 16 Funny Car titles
+Travis Pastrana | m |  | 2000 | Nitro Circus daredevil who landed a motorcycle double backflip
+Valentino Rossi | h |  | 2000 | Italian MotoGP legend who rode number 46
+Evel Knievel | e |  | 1970 | Motorcycle daredevil who tried jumping Snake River Canyon
+Tony Hawk | e | entrepreneurs | 1990,2000 | Skateboarder who landed the first 900
+Rodney Mullen | h |  | 1980,1990 | Freestyle skateboarder who invented the flat-ground ollie
+Nyjah Huston | m | olympics | 2010,2020 | Tattooed California street skateboarder with X Games golds
+Rob Dyrdek | e | reality_tv,tv_personalities | 2000,2010 | Skateboarder who hosts Ridiculousness
+Ryan Sheckler | m | reality_tv | 2000 | Skateboarder who starred in his own MTV reality show
+Dave Mirra | h |  | 1990,2000 | BMX star with his own video game series
+Kelly Slater | e |  | 1990,2000,2010 | Surfer with eleven world titles
+Bethany Hamilton | e |  | 2000 | Surfer who lost an arm to a shark
+Laird Hamilton | m |  | 1990,2000 | Big wave surfer who popularized tow-in surfing
+Carissa Moore | h | olympics | 2010,2020 | Hawaiian who won the first Olympic women's surfing gold
+Duke Kahanamoku | m | olympics |  | Hawaiian swimming champion who popularized surfing
+Lance Armstrong | e |  | 1990,2000 | Cyclist stripped of seven Tour de France titles
+Greg LeMond | h |  | 1980,1990 | First American to win the Tour de France
+Tadej Pogacar | h |  | 2020 | Slovenian cyclist with multiple Tour de France wins
+Eddy Merckx | h |  | 1960,1970 | Belgian cyclist nicknamed the Cannibal
+Alex Honnold | e |  | 2010,2020 | Climber who scaled El Capitan without ropes
+Willie Shoemaker | h |  | 1950,1960,1970,1980 | Tiny jockey who won the Kentucky Derby at 54
+Sachin Tendulkar | h |  | 1990,2000 | Indian cricket legend nicknamed the Little Master
+Virat Kohli | h |  | 2010,2020 | Indian cricket superstar and former captain
+Luke Littler | h |  | 2020 | English darts prodigy who became world champion at 17
+Pete Weber | m |  | 1990,2000,2010 | Bowler who shouted "Who do you think you are? I am!"
+Joey Chestnut | e |  | 2000,2010,2020 | Fourth of July hot dog eating champion
+Takeru Kobayashi | m |  | 2000 | Japanese eater who revolutionized the hot dog contest
+Hafthor Bjornsson | m | actors | 2010 | Icelandic strongman who played the Mountain
+Eddie Hall | h |  | 2010 | British strongman who deadlifted 500 kilograms
+Brian Shaw | h | youtubers | 2010 | Colorado giant and four-time World's Strongest Man
+Ronnie Coleman | m |  | 2000 | Bodybuilder who yelled "Yeah buddy! Light weight!"
+Chris Bumstead | h | influencers | 2010,2020 | Canadian bodybuilder nicknamed CBum
+Lou Ferrigno | e | actors | 1970,1980 | Bodybuilder who played the Incredible Hulk on TV
+David Goggins | m | influencers | 2010,2020 | Ultra-runner and ex-Navy SEAL who says "Stay hard"
+Kathrine Switzer | m |  | 1960 | Runner an official tried to push out of Boston
+Diana Nyad | m |  | 1970,2010 | Long-distance swimmer who went from Cuba to Florida
+Jack LaLanne | m | tv_personalities | 1950,1960 | Jumpsuited TV fitness guru who towed boats
+Gabrielle Reece | m |  | 1990 | Beach volleyball player and model married to Laird Hamilton
+Felix Baumgartner | m |  | 2010 | Austrian skydiver who jumped from the stratosphere
+Jeanette Lee | h |  | 1990,2000 | Pool player nicknamed the Black Widow
+Minnesota Fats | m |  | 1960,1970 | Boastful pool hustler who shared a movie character's name
+Meadowlark Lemon | m |  | 1960,1970 | Clown Prince of the Harlem Globetrotters
+Curly Neal | m |  | 1970 | Bald dribbling star of the Harlem Globetrotters
+Roger Bannister | m |  | 1950 | British doctor who first ran a sub-four-minute mile
+Ben Johns | h |  | 2020 | Maryland pickleball champion and longtime number one
