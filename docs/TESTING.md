@@ -1,6 +1,6 @@
 # Test report
 
-Last full run: 26 December 2026, on Linux, against a local Supabase created from the migrations in this repository.
+Last full run: 27 December 2026, on Linux, against a local Supabase created from the migrations in this repository.
 
 | Suite | Result | Command |
 | --- | --- | --- |
@@ -10,9 +10,28 @@ Last full run: 26 December 2026, on Linux, against a local Supabase created from
 | End to end, whole games in a browser | 18 of 18 passed | `npm run test:e2e` |
 | iPhone and Android JavaScript bundles | Both built | `npx expo export` |
 | Native project generation | Both built. Android targets API 36, iPhone needs iOS 16.4 | `npx expo prebuild` |
+| Android release build and Play bundle | Both built: 64-bit phones and emulator | `./gradlew assembleRelease bundleRelease` |
 | Expo Doctor | 19 of 20 passed. The last one looks packages up on reactnative.directory, which was blocked | `npx expo-doctor` |
 
-**No native app has been compiled or run.** That needs a Mac with Xcode, the Android SDK, or EAS. The end-to-end tests run the app's web version, which shares its screens, game logic and networking with the phone apps but not their native parts.
+The end-to-end tests run the app's web version, which shares its screens, game logic and networking with the phone apps.
+
+**The iPhone app has not been compiled or run.** That needs a Mac with Xcode, or EAS. **No real phone has been used yet.**
+
+## Android
+
+On 27 December 2026 the release build and the Google Play bundle were compiled, and the release build was used on an Android 11 emulator, against the local backend.
+
+Worked: launch; Quick Play in airplane mode; card upright and sideways; screen kept awake at full brightness; back button and locking the phone both hide the name; creating a room, a browser player joining it and a full round together; opening an invitation link; closing the app mid-session and rejoining as host; the file picker, importing a list, the share sheet; light mode; larger text; deleting all data, confirmed on the server.
+
+Found and fixed:
+
+- **The release build crashed at every launch.** Shrinking removed constructors that Google's ads library needs. The rules in `app.config.ts` under `expo-build-properties` keep them. Always try a release build, not only a development one, after changing native packages
+- The keyboard covered the Join button and parts of dialogs
+- The tails of letters were cut off in large titles
+- Android's navigation buttons stayed on screen under the secret card
+- Libraries added fingerprint and advertising ID permissions that the app does not use
+
+Not covered by the emulator: vibration, real brightness, speed, Google Play services, ads, purchases, newer Android versions, tablets and TalkBack.
 
 ## What the tests cover
 

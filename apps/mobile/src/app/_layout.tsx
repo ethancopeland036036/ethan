@@ -7,6 +7,7 @@ import { BarlowCondensed_800ExtraBold } from '@expo-google-fonts/barlow-condense
 import { Bitter_800ExtraBold } from '@expo-google-fonts/bitter/800ExtraBold';
 import { Nunito_900Black } from '@expo-google-fonts/nunito/900Black';
 import { useFonts } from 'expo-font';
+import { NavigationBar } from 'expo-navigation-bar';
 import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
@@ -62,6 +63,7 @@ export default function RootLayout() {
   return (
     <SafeAreaProvider style={{ backgroundColor: theme.bg }}>
       <StatusBar style={theme.mode === 'dark' ? 'light' : 'dark'} />
+      <NavigationBar style={theme.mode === 'dark' ? 'light' : 'dark'} />
       <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: theme.bg }, animation: still ? 'none' : 'fade_from_bottom', animationDuration: 180 }}>
         <Stack.Screen name="quick/play" options={{ gestureEnabled: false }} />
         <Stack.Screen name="room/index" options={{ gestureEnabled: false }} />

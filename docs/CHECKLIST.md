@@ -1,6 +1,6 @@
 # Checklist
 
-Updated 26 December 2026. Test details: [TESTING.md](TESTING.md).
+Updated 27 December 2026. Test details: [TESTING.md](TESTING.md).
 
 ## Finished and tested in a browser and against a real local database
 
@@ -24,12 +24,12 @@ Updated 26 December 2026. Test details: [TESTING.md](TESTING.md).
 
 These need a phone or an outside account.
 
-- [ ] Compiling the Android app. The tools need Google's Android SDK license accepted, which is yours to approve
-- [ ] The app running on a real iPhone or Android phone. Only the web version has been run
-- [ ] Vibration, brightness, keep-awake, rotation lock, file picking and saving on a phone
+- [ ] The iPhone app. It has never been compiled, because that needs a Mac or EAS
+- [ ] Any real phone. The Android release build works on an emulator: see [TESTING.md](TESTING.md)
+- [ ] Vibration, and saving a deck to a file
 - [ ] Google ads and the consent form
 - [ ] Buying and restoring Premium through Apple and Google
-- [ ] Links that open the app from a message
+- [ ] Website invitation links opening the app. The app's own link type works on Android
 - [ ] The live Supabase project
 
 ## Not built

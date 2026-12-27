@@ -41,7 +41,7 @@ export default function QuickPlayScreen() {
 
   return (
     <View style={{ flex: 1 }}>
-      <Screen onBack={guessed.length || q.skipped ? null : close} right={<View style={{ flexDirection: 'row', alignItems: 'center' }}><IconButton icon="edit" label="Card appearance" onPress={() => router.push('/display')} /><Button label="Finish" kind="plain" onPress={finish} /></View>}>
+      <Screen covered={showing} onBack={guessed.length || q.skipped ? null : close} right={<View style={{ flexDirection: 'row', alignItems: 'center' }}><IconButton icon="edit" label="Card appearance" onPress={() => router.push('/display')} /><Button label="Finish" kind="plain" onPress={finish} /></View>}>
         {c ? (
           <View style={{ flex: 1, justifyContent: 'center', gap: space.m }}>
             {!q.revealed ? (

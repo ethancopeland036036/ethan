@@ -13,8 +13,8 @@ const useFill = () => { const t = useTheme(); return useContext(InDialog) ? t.ra
 
 type Variant = 'title' | 'heading' | 'body' | 'strong' | 'small' | 'label';
 const VARIANTS = {
-  title: { fontFamily: font.display, fontSize: 40, lineHeight: 42 },
-  heading: { fontFamily: font.display, fontSize: 25, lineHeight: 29 },
+  title: { fontFamily: font.display, fontSize: 40, lineHeight: 48 },
+  heading: { fontFamily: font.display, fontSize: 25, lineHeight: 31 },
   body: { fontFamily: font.body, fontSize: 17, lineHeight: 24 },
   strong: { fontFamily: font.bold, fontSize: 17, lineHeight: 23 },
   small: { fontFamily: font.body, fontSize: 15, lineHeight: 21 },
@@ -28,13 +28,14 @@ export function Text({ v = 'body', color, center, style, ...p }: TextProps & { v
   return <RNText accessibilityRole={heading ? 'header' : undefined} maxFontSizeMultiplier={heading ? 1.4 : 2} {...p} style={[VARIANTS[v], { color: color ?? (muted ? t.muted : t.text) }, center && { textAlign: 'center' }, style]} />;
 }
 
-export function Screen({ title, children, footer, onBack, right, scroll = true }: { title?: string; children: ReactNode; footer?: ReactNode; onBack?: (() => void) | null; right?: ReactNode; scroll?: boolean }) {
+export function Screen({ title, children, footer, onBack, right, scroll = true, covered = false }: { title?: string; children: ReactNode; footer?: ReactNode; onBack?: (() => void) | null; right?: ReactNode; scroll?: boolean; covered?: boolean }) {
   const t = useTheme();
   const back = onBack === undefined ? () => (router.canGoBack() ? router.back() : router.dismissTo('/')) : onBack;
   const col: ViewStyle = { width: '100%', maxWidth: MAX_WIDTH, alignSelf: 'center', paddingHorizontal: space.l };
   return (
-    <SafeAreaView style={{ flex: 1, backgroundColor: t.bg }}>
-      <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+    // `covered`: the secret card is on top, so a screen reader must not reach what is behind it.
+    <SafeAreaView style={{ flex: 1, backgroundColor: t.bg }} importantForAccessibility={covered ? 'no-hide-descendants' : 'auto'}>
+      <KeyboardAvoidingView style={{ flex: 1 }} behavior="padding">
         {(back || right) && (
           <View style={[col, { flexDirection: 'row', justifyContent: 'space-between', minHeight: 48, alignItems: 'center' }]}>
             {back ? <IconButton icon="back" label="Back" onPress={back} style={{ marginLeft: -12 }} /> : <View />}
@@ -182,6 +183,7 @@ export function Dialog({ visible, title, message, children, onClose }: { visible
   const t = useTheme();
   return (
     <Modal visible={visible} transparent animationType="fade" onRequestClose={onClose} supportedOrientations={['portrait', 'landscape']} statusBarTranslucent navigationBarTranslucent>
+      <KeyboardAvoidingView style={{ flex: 1 }} behavior="padding">
       <Pressable onPress={onClose} accessible={false} style={{ flex: 1, backgroundColor: t.scrim, justifyContent: 'center', alignItems: 'center', padding: space.xl }}>
         <Pressable accessible={false} accessibilityViewIsModal style={{ backgroundColor: t.surface, borderRadius: 24, padding: space.xl, gap: space.m, width: '100%', maxWidth: 420, maxHeight: '92%' }}>
           <Text v="heading">{title}</Text>
@@ -189,6 +191,7 @@ export function Dialog({ visible, title, message, children, onClose }: { visible
           <InDialog.Provider value>{children}</InDialog.Provider>
         </Pressable>
       </Pressable>
+      </KeyboardAvoidingView>
     </Modal>
   );
 }

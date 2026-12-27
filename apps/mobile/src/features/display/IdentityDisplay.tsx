@@ -1,6 +1,7 @@
 import * as Brightness from 'expo-brightness';
 import { Image } from 'expo-image';
 import { activateKeepAwakeAsync, deactivateKeepAwake } from 'expo-keep-awake';
+import { NavigationBar } from 'expo-navigation-bar';
 import * as ScreenOrientation from 'expo-screen-orientation';
 import { StatusBar } from 'expo-status-bar';
 import { useCallback, useEffect, useRef, useState } from 'react';
@@ -90,6 +91,7 @@ export function IdentityDisplay({ load, errorText, onShown, onHide }: Props) {
   return (
     <View style={[StyleSheet.absoluteFill, { backgroundColor: style.bg, zIndex: 10 }]} accessibilityViewIsModal>
       <StatusBar hidden />
+      <NavigationBar hidden />
       {error && left <= 0 && !shown ? (
         <SafeAreaView style={styles.center}>
           <RNText style={[styles.note, { color: style.fg }]}>{error}</RNText>

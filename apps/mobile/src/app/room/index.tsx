@@ -44,7 +44,7 @@ export default function RoomScreen() {
 
   return (
     <View style={{ flex: 1 }}>
-      <Screen onBack={quit} right={
+      <Screen covered={open} onBack={quit} right={
         <View style={{ flexDirection: 'row', alignItems: 'center' }}>
           {link === 'reconnecting' ? <Text v="small" accessibilityLiveRegion="polite">Reconnecting…</Text> : null}
           <IconButton icon="more" label="Room options" onPress={() => setMenu(true)} />

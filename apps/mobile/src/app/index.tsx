@@ -17,7 +17,7 @@ function Option({ label, onPress, primary, testID }: { label: string; onPress: (
   return (
     <Pressable testID={testID} accessibilityRole="button" accessibilityLabel={label} onPress={() => { tick(); onPress(); }}
       style={({ pressed }) => ({ minHeight: 72, borderRadius: radius.pill, alignItems: 'center', justifyContent: 'center', paddingHorizontal: space.xl, backgroundColor: primary ? (pressed ? t.goldSoft : t.gold) : pressed ? t.raised : t.surface, transform: [{ scale: pressed ? 0.985 : 1 }] })}>
-      <Text v="heading" accessibilityRole="none" color={primary ? t.onGold : t.text} style={{ fontSize: 28, lineHeight: 32 }}>{label}</Text>
+      <Text v="heading" accessibilityRole="none" color={primary ? t.onGold : t.text} style={{ fontSize: 28, lineHeight: 34 }}>{label}</Text>
     </Pressable>
   );
 }
