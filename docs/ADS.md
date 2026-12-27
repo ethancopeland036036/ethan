@@ -27,6 +27,10 @@ A release build with no ad ids shows no Google ads. It never falls back to test 
 
 Google Play [does not allow](https://support.google.com/googleplay/android-developer/answer/9857753) unexpected full-screen ads, and names the start of a level as an example. Ads after the score screen are its example of a good place. So **After a game** is the safe placement. **Lobby** is a grey area: the app announces it and the player chooses Watch or Skip this time, but Google's written exception is for ads watched in exchange for a reward. The safest launch has Lobby off for Google ads.
 
+## The advertising ID
+
+The Android app removes the permission for Google's advertising ID, since the app promises non-personalized ads. This may lower ad income a little. To change it, take `AD_ID` out of `blockedPermissions` in `apps/mobile/app.config.ts`, then update the privacy policy and the Play Console answers before you release.
+
 ## The rules built into the app
 
 - No ads on the card, in the countdown or in a round. If a round starts while a sponsor ad is open, the ad closes.

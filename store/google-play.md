@@ -16,7 +16,7 @@ Draft. Limits and rules were read from Google's own help pages on 26 December 20
 - **Target audience:** 13 to 15, 16 to 17, 18 and over. Not designed for children. Choosing any younger group brings in the Families policy, which this app and its ad setup were not built for
 - **Content rating questionnaire:** no violence, sex, drugs, gambling or bad language. Users can interact: **Yes** (nicknames and shared decks). Shares location: No. Digital purchases: Yes, if Premium is on
 - **News, health, finance, government:** No
-- **Advertising ID:** Yes if AdMob is included in the build, even though ads are non-personalized. Reason: advertising
+- **Advertising ID:** No. The app removes Android's advertising ID permission, because every ad is non-personalized
 
 ## Data safety
 

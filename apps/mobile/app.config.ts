@@ -51,13 +51,23 @@ const config: ExpoConfig = {
     package: id,
     adaptiveIcon: { foregroundImage: './assets/adaptive-foreground.png', monochromeImage: './assets/adaptive-monochrome.png', backgroundColor: '#000000' },
     // The game never records, films, locates or reads contacts, so no library may add these.
-    blockedPermissions: ['RECORD_AUDIO', 'CAMERA', 'ACCESS_FINE_LOCATION', 'ACCESS_COARSE_LOCATION', 'READ_CONTACTS', 'READ_EXTERNAL_STORAGE', 'WRITE_EXTERNAL_STORAGE', 'READ_MEDIA_IMAGES', 'READ_MEDIA_VIDEO', 'WRITE_SETTINGS', 'SYSTEM_ALERT_WINDOW'].map((p) => `android.permission.${p}`),
+    blockedPermissions: ['RECORD_AUDIO', 'CAMERA', 'ACCESS_FINE_LOCATION', 'ACCESS_COARSE_LOCATION', 'READ_CONTACTS', 'READ_EXTERNAL_STORAGE', 'WRITE_EXTERNAL_STORAGE', 'READ_MEDIA_IMAGES', 'READ_MEDIA_VIDEO', 'WRITE_SETTINGS', 'SYSTEM_ALERT_WINDOW',
+      // Added by libraries and never used here: fingerprints, and Android's advertising ID, topics and attribution. All ads are non-personalized.
+      'USE_BIOMETRIC', 'USE_FINGERPRINT', 'ACCESS_ADSERVICES_AD_ID', 'ACCESS_ADSERVICES_TOPICS', 'ACCESS_ADSERVICES_ATTRIBUTION'].map((p) => `android.permission.${p}`)
+      .concat('com.google.android.gms.permission.AD_ID'),
     allowBackup: false,
     intentFilters: domain ? [{ action: 'VIEW', autoVerify: true, data: ['/r', '/d'].map((pathPrefix) => ({ scheme: 'https', host: domain, pathPrefix })), category: ['BROWSABLE', 'DEFAULT'] }] : undefined,
   },
   web: { bundler: 'metro', output: 'single', favicon: './assets/favicon.png' },
   plugins: [
     'expo-router',
+    // Google's ads library brings an old Room and WorkManager that lose their constructors when a release build is shrunk.
+    // Without these rules the Android app crashes at launch.
+    ['expo-build-properties', { android: { extraProguardRules: [
+      '-keep class * extends androidx.room.RoomDatabase { <init>(); }',
+      '-keep class * extends androidx.work.InputMerger { <init>(); }',
+      '-keep class * extends androidx.work.ListenableWorker { <init>(android.content.Context, androidx.work.WorkerParameters); }',
+    ].join('\n') } }],
     'expo-font',
     'expo-image',
     'expo-video',
